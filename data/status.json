@@ -1,17 +1,17 @@
 {
- "lastRun": "2026-12-15T03:53:57+00:00",
- "total": 0,
- "free": 38,
+ "lastRun": "2026-12-15T04:04:23+00:00",
+ "total": 376,
+ "free": 70,
  "sources": [
   {
    "source": "Wikidata hollywood",
    "ok": true,
-   "count": 0
+   "count": 250
   },
   {
    "source": "Wikidata bollywood",
    "ok": true,
-   "count": 0
+   "count": 16
   },
   {
    "source": "Wikidata pakistani",
@@ -21,12 +21,12 @@
   {
    "source": "Wikidata international",
    "ok": true,
-   "count": 0
+   "count": 250
   },
   {
    "source": "Free legal movies",
    "ok": true,
-   "count": 38
+   "count": 70
   }
  ]
 }
