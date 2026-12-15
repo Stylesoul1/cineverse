@@ -34,10 +34,9 @@ def qid(uri): return uri.rsplit("/", 1)[-1]
 def find(extra):
     start, end = TODAY - dt.timedelta(days=150), TODAY + dt.timedelta(days=365)
     rows = sparql(f'''SELECT ?f (MIN(?d) AS ?date) WHERE {{
-      ?f wdt:P31 wd:Q11424; p:P577/psv:P577 ?v. {extra}
-      ?v wikibase:timeValue ?d; wikibase:timePrecision 11.
+      ?f wdt:P577 ?d.
       FILTER(?d >= "{start}T00:00:00Z"^^xsd:dateTime && ?d <= "{end}T00:00:00Z"^^xsd:dateTime)
-      FILTER NOT EXISTS {{ ?f wdt:P577 ?old. FILTER(?old < "{start}T00:00:00Z"^^xsd:dateTime) }}
+      ?f wdt:P31 wd:Q11424. {extra}
     }} GROUP BY ?f ORDER BY DESC(?date) LIMIT 250''')
     return {qid(r["f"]): r["date"][:10] for r in rows}
 
