@@ -1,7 +1,7 @@
 {
- "lastRun": "2026-12-23T08:46:59+00:00",
- "total": 400,
- "free": 189,
+ "lastRun": "2026-12-24T08:51:07+00:00",
+ "total": 402,
+ "free": 195,
  "sources": [
   {
    "source": "Wikidata hollywood",
@@ -20,13 +20,13 @@
   },
   {
    "source": "Wikidata international",
-   "ok": false,
-   "error": "HTTP Error 500: Internal Server Error"
+   "ok": true,
+   "count": 250
   },
   {
    "source": "Free legal movies",
    "ok": true,
-   "count": 189
+   "count": 195
   }
  ]
 }
