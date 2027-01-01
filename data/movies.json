@@ -1,18 +1,106 @@
 [
  {
+  "id": "Q136908276",
+  "category": "hollywood",
+  "added": "2027-01-01T09:46:23+00:00",
+  "title": "untitled Ringo Starr film",
+  "description": "upcoming film directed by Sam Mendes",
+  "genre": [
+   "biographical film",
+   "musical film"
+  ],
+  "director": [
+   "Sam Mendes"
+  ],
+  "country": [
+   "United Kingdom",
+   "United States"
+  ],
+  "language": [
+   "English"
+  ],
+  "article": "https://en.wikipedia.org/wiki/Untitled_Ringo_Starr_film",
+  "date": "2028-01-01",
+  "year": 2028,
+  "lastUpdated": "2027-01-01T09:46:23+00:00",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Untitled_Ringo_Starr_film"
+ },
+ {
+  "id": "Q141450576",
+  "category": "international",
+  "added": "2027-01-01T09:46:23+00:00",
+  "title": "Water of Immortality",
+  "description": "2028 Taiwanese movie",
+  "genre": [
+   "biographical film"
+  ],
+  "director": [
+   "Lin Chun-yang"
+  ],
+  "cast": [
+   "Tseng Jing-hua",
+   "Suri Lin"
+  ],
+  "country": [
+   "Taiwan"
+  ],
+  "language": [
+   "Standard Taiwanese Mandarin"
+  ],
+  "date": "2028-01-01",
+  "year": 2028,
+  "lastUpdated": "2027-01-01T09:46:23+00:00",
+  "sourceUrl": "https://www.wikidata.org/wiki/Q141450576"
+ },
+ {
+  "id": "Q136713767",
+  "category": "international",
+  "added": "2027-01-01T09:46:23+00:00",
+  "title": "Hello Kitty (film)",
+  "article": "https://en.wikipedia.org/wiki/Hello_Kitty_(film)",
+  "date": "2028-01-01",
+  "year": 2028,
+  "lastUpdated": "2027-01-01T09:46:23+00:00",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Hello_Kitty_(film)"
+ },
+ {
+  "id": "Q139890571",
+  "category": "international",
+  "added": "2027-01-01T09:46:23+00:00",
+  "title": "Main Bhi Arjun",
+  "description": "2028 Hindi biographical film about the changemaker Dr. Krupesh Thacker",
+  "genre": [
+   "biographical film"
+  ],
+  "director": [
+   "Pooja Thacker",
+   "Krupesh Thacker"
+  ],
+  "cast": [
+   "Krupesh Thacker",
+   "Pooja Thacker",
+   "Parv Thacker",
+   "Vacha Thacker"
+  ],
+  "date": "2028-01-01",
+  "year": 2028,
+  "lastUpdated": "2027-01-01T09:46:23+00:00",
+  "sourceUrl": "https://www.wikidata.org/wiki/Q139890571"
+ },
+ {
   "id": "Q141762309",
   "category": "hollywood",
   "added": "2026-12-15T04:04:23+00:00",
   "title": "The Haunting of Hotel Transylvania",
   "genre": [
+   "fantasy film",
    "horror film",
-   "adventure film",
-   "vampire film",
-   "monster film",
-   "family film",
-   "werewolf film",
    "comedy film",
-   "fantasy film"
+   "adventure film",
+   "monster film",
+   "vampire film",
+   "family film",
+   "werewolf film"
   ],
   "director": [
    "Jennifer Kluska"
@@ -25,7 +113,7 @@
   ],
   "date": "2027-10-08",
   "year": 2027,
-  "lastUpdated": "2026-12-31T09:25:25+00:00",
+  "lastUpdated": "2027-01-01T09:46:23+00:00",
   "sourceUrl": "https://www.wikidata.org/wiki/Q141762309"
  },
  {
@@ -52,7 +140,7 @@
   ],
   "date": "2027-08-27",
   "year": 2027,
-  "lastUpdated": "2026-12-31T09:25:25+00:00",
+  "lastUpdated": "2027-01-01T09:46:23+00:00",
   "sourceUrl": "https://en.wikipedia.org/wiki/Molepeople"
  },
  {
@@ -65,8 +153,8 @@
    "Susanne Heinrich"
   ],
   "cast": [
-   "Rosa Landers",
-   "Marie Rathscheck"
+   "Marie Rathscheck",
+   "Rosa Landers"
   ],
   "country": [
    "Germany"
@@ -76,8 +164,32 @@
   ],
   "date": "2027-06-17",
   "year": 2027,
-  "lastUpdated": "2026-12-31T09:25:25+00:00",
+  "lastUpdated": "2027-01-01T09:46:23+00:00",
   "sourceUrl": "https://www.wikidata.org/wiki/Q142441818"
+ },
+ {
+  "id": "Q143444135",
+  "category": "bollywood",
+  "added": "2027-01-01T09:46:23+00:00",
+  "title": "Monster",
+  "description": "2027 hindi film directed by Vamshi Paidipally",
+  "article": "https://en.wikipedia.org/wiki/Monster_(2027_film)",
+  "genre": [
+   "action film"
+  ],
+  "cast": [
+   "Salman Khan"
+  ],
+  "country": [
+   "India"
+  ],
+  "language": [
+   "Hindi"
+  ],
+  "date": "2027-05-27",
+  "year": 2027,
+  "lastUpdated": "2027-01-01T09:46:23+00:00",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Monster_(2027_film)"
  },
  {
   "id": "Q123367920",
@@ -111,7 +223,7 @@
   ],
   "date": "2027-04-30",
   "year": 2027,
-  "lastUpdated": "2026-12-31T09:25:25+00:00",
+  "lastUpdated": "2027-01-01T09:46:23+00:00",
   "sourceUrl": "https://en.wikipedia.org/wiki/The_Legend_of_Zelda_(film)"
  },
  {
@@ -123,9 +235,9 @@
    "drama film"
   ],
   "cast": [
+   "Tseng Pei-yu",
    "Zhang Han",
    "Ying Tsai-Ling",
-   "Tseng Pei-yu",
    "Tuan Chun-hao"
   ],
   "country": [
@@ -136,8 +248,81 @@
   ],
   "date": "2027-04-02",
   "year": 2027,
-  "lastUpdated": "2026-12-31T09:25:25+00:00",
+  "lastUpdated": "2027-01-01T09:46:23+00:00",
   "sourceUrl": "https://www.wikidata.org/wiki/Q142124841"
+ },
+ {
+  "id": "Q143447093",
+  "category": "international",
+  "added": "2027-01-01T09:46:23+00:00",
+  "title": "Pause",
+  "description": "2027 film",
+  "genre": [
+   "drama film",
+   "comedy film",
+   "romance film"
+  ],
+  "director": [
+   "Yaroslav Lodyhin"
+  ],
+  "cast": [
+   "Natalya Vasko",
+   "Andrii Burym",
+   "Volodymyr Dantes",
+   "Anastasiia Nesterenko"
+  ],
+  "country": [
+   "Ukraine"
+  ],
+  "language": [
+   "Ukrainian"
+  ],
+  "date": "2027-04-01",
+  "year": 2027,
+  "lastUpdated": "2027-01-01T09:46:23+00:00",
+  "sourceUrl": "https://www.wikidata.org/wiki/Q143447093"
+ },
+ {
+  "id": "Q136673075",
+  "category": "hollywood",
+  "added": "2027-01-01T09:46:23+00:00",
+  "title": "Road House 2",
+  "description": "upcoming film directed by Ilya Naishuller",
+  "genre": [
+   "action film"
+  ],
+  "director": [
+   "Ilya Naishuller"
+  ],
+  "cast": [
+   "Dave Bautista",
+   "Jake Gyllenhaal",
+   "Michael Chandler",
+   "Peter Sarsgaard",
+   "Dustin Poirier",
+   "Tyron Woodley",
+   "Hidetoshi Nishijima",
+   "Rob Delaney",
+   "Aldis Hodge",
+   "Iko Uwais",
+   "Jay Hieron",
+   "Michael Page",
+   "Rico Verhoeven",
+   "Stephen Thompson",
+   "Leila George",
+   "Andrew Bachelor"
+  ],
+  "country": [
+   "United States"
+  ],
+  "language": [
+   "English"
+  ],
+  "article": "https://en.wikipedia.org/wiki/Road_House_2_(2027_film)",
+  "date": "2027-03-31",
+  "year": 2027,
+  "lastUpdated": "2027-01-01T09:46:23+00:00",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Road_House_2_(2027_film)"
  },
  {
   "id": "Q142235567",
@@ -157,7 +342,7 @@
   ],
   "date": "2027-03-25",
   "year": 2027,
-  "lastUpdated": "2026-12-31T09:25:25+00:00",
+  "lastUpdated": "2027-01-01T09:46:23+00:00",
   "sourceUrl": "https://www.wikidata.org/wiki/Q142235567"
  },
  {
@@ -170,13 +355,13 @@
    "Katharina Rabl"
   ],
   "cast": [
+   "Marie-Therese Futterknecht",
+   "Johanna Orsini-Rosenberg",
    "Linde Prelog",
    "Dominik Warta",
    "Julia Windischbauer",
    "Sophia Mercedes Burtscher",
-   "Lukas Walcher",
-   "Johanna Orsini-Rosenberg",
-   "Marie-Therese Futterknecht"
+   "Lukas Walcher"
   ],
   "country": [
    "Germany",
@@ -187,7 +372,7 @@
   ],
   "date": "2027-03-18",
   "year": 2027,
-  "lastUpdated": "2026-12-31T09:25:25+00:00",
+  "lastUpdated": "2027-01-01T09:46:23+00:00",
   "sourceUrl": "https://www.wikidata.org/wiki/Q140164296"
  },
  {
@@ -213,7 +398,7 @@
   ],
   "date": "2027-03-18",
   "year": 2027,
-  "lastUpdated": "2026-12-31T09:25:25+00:00",
+  "lastUpdated": "2027-01-01T09:46:23+00:00",
   "sourceUrl": "https://www.wikidata.org/wiki/Q139575516"
  },
  {
@@ -240,7 +425,7 @@
   ],
   "date": "2027-03-18",
   "year": 2027,
-  "lastUpdated": "2026-12-31T09:25:25+00:00",
+  "lastUpdated": "2027-01-01T09:46:23+00:00",
   "sourceUrl": "https://www.wikidata.org/wiki/Q141681370"
  },
  {
@@ -261,14 +446,14 @@
    "Italy"
   ],
   "language": [
-   "German",
    "French",
+   "German",
    "Spanish",
    "English"
   ],
   "date": "2027-03-04",
   "year": 2027,
-  "lastUpdated": "2026-12-31T09:25:25+00:00",
+  "lastUpdated": "2027-01-01T09:46:23+00:00",
   "sourceUrl": "https://en.wikipedia.org/wiki/The_Girl_with_the_Leica"
  },
  {
@@ -295,7 +480,7 @@
   ],
   "date": "2027-03-04",
   "year": 2027,
-  "lastUpdated": "2026-12-31T09:25:25+00:00",
+  "lastUpdated": "2027-01-01T09:46:23+00:00",
   "sourceUrl": "https://en.wikipedia.org/wiki/Two_Mountains_Weighing_Down_My_Chest"
  },
  {
@@ -313,9 +498,9 @@
   ],
   "cast": [
    "Ada Rohovtseva",
-   "Nataliia Sumska",
+   "Olesia Zhurakivska",
    "Olena Kravets",
-   "Olesia Zhurakivska"
+   "Nataliia Sumska"
   ],
   "country": [
    "Ukraine"
@@ -325,7 +510,7 @@
   ],
   "date": "2027-03-04",
   "year": 2027,
-  "lastUpdated": "2026-12-31T09:25:25+00:00",
+  "lastUpdated": "2027-01-01T09:46:23+00:00",
   "sourceUrl": "https://www.wikidata.org/wiki/Q141163782"
  },
  {
@@ -355,7 +540,7 @@
   ],
   "date": "2027-03-04",
   "year": 2027,
-  "lastUpdated": "2026-12-31T09:25:25+00:00",
+  "lastUpdated": "2027-01-01T09:46:23+00:00",
   "sourceUrl": "https://en.wikipedia.org/wiki/Adult_Supervision"
  },
  {
@@ -375,7 +560,7 @@
   ],
   "date": "2027-03-01",
   "year": 2027,
-  "lastUpdated": "2026-12-31T09:25:25+00:00",
+  "lastUpdated": "2027-01-01T09:46:23+00:00",
   "sourceUrl": "https://www.wikidata.org/wiki/Q142382993"
  },
  {
@@ -390,8 +575,31 @@
   ],
   "date": "2027-02-26",
   "year": 2027,
-  "lastUpdated": "2026-12-31T09:25:25+00:00",
+  "lastUpdated": "2027-01-01T09:46:23+00:00",
   "sourceUrl": "https://en.wikipedia.org/wiki/Zenbu_of_World"
+ },
+ {
+  "id": "Q136312997",
+  "category": "international",
+  "added": "2027-01-01T09:46:23+00:00",
+  "title": "Bloodsuckers",
+  "description": "2027 film",
+  "genre": [
+   "horror film"
+  ],
+  "director": [
+   "Elin Grönblom"
+  ],
+  "country": [
+   "Sweden"
+  ],
+  "language": [
+   "Swedish"
+  ],
+  "date": "2027-02-26",
+  "year": 2027,
+  "lastUpdated": "2027-01-01T09:46:23+00:00",
+  "sourceUrl": "https://www.wikidata.org/wiki/Q136312997"
  },
  {
   "id": "Q141733654",
@@ -407,7 +615,7 @@
   ],
   "date": "2027-02-25",
   "year": 2027,
-  "lastUpdated": "2026-12-31T09:25:25+00:00",
+  "lastUpdated": "2027-01-01T09:46:23+00:00",
   "sourceUrl": "https://www.wikidata.org/wiki/Q141733654"
  },
  {
@@ -428,11 +636,11 @@
   "cast": [
    "Will Chase",
    "Jamie Foxx",
-   "Shea Whigham",
    "Adrian Martinez",
    "Tre McBride",
-   "Algee Smith",
-   "Dan Perrault"
+   "Dan Perrault",
+   "Shea Whigham",
+   "Algee Smith"
   ],
   "country": [
    "United States"
@@ -442,7 +650,7 @@
   ],
   "date": "2027-02-19",
   "year": 2027,
-  "lastUpdated": "2026-12-31T09:25:25+00:00",
+  "lastUpdated": "2027-01-01T09:46:23+00:00",
   "sourceUrl": "https://en.wikipedia.org/wiki/Fight_for_%2784"
  },
  {
@@ -467,7 +675,7 @@
   ],
   "date": "2027-02-19",
   "year": 2027,
-  "lastUpdated": "2026-12-31T09:25:25+00:00",
+  "lastUpdated": "2027-01-01T09:46:23+00:00",
   "sourceUrl": "https://www.wikidata.org/wiki/Q142524828",
   "cast": [
    "Lan Phương"
@@ -486,15 +694,15 @@
   "cast": [
    "Adam Jezierski",
    "Eduard Fernández",
-   "Francesco Carril",
-   "Meritxell Calvo"
+   "Meritxell Calvo",
+   "Francesco Carril"
   ],
   "country": [
    "Spain"
   ],
   "date": "2027-02-11",
   "year": 2027,
-  "lastUpdated": "2026-12-31T09:25:25+00:00",
+  "lastUpdated": "2027-01-01T09:46:23+00:00",
   "sourceUrl": "https://en.wikipedia.org/wiki/The_Bad_Father",
   "genre": [
    "drama film",
@@ -521,7 +729,7 @@
   ],
   "date": "2027-02-11",
   "year": 2027,
-  "lastUpdated": "2026-12-31T09:25:25+00:00",
+  "lastUpdated": "2027-01-01T09:46:23+00:00",
   "sourceUrl": "https://www.wikidata.org/wiki/Q139794078"
  },
  {
@@ -538,16 +746,16 @@
    "Jonathan Elbers"
   ],
   "cast": [
-   "Martin van Waardenberg",
-   "Donnie",
+   "Kim-Lian",
+   "Georgina Verbaan",
    "Maarten Heijmans",
    "Thomas van Luyn",
    "Soundos El Ahmadi",
    "Paul R. Kooij",
    "Raymonde de Kuyper",
-   "John Buijsman",
-   "Kim-Lian",
-   "Georgina Verbaan"
+   "Martin van Waardenberg",
+   "Donnie",
+   "John Buijsman"
   ],
   "country": [
    "Netherlands"
@@ -557,7 +765,7 @@
   ],
   "date": "2027-02-10",
   "year": 2027,
-  "lastUpdated": "2026-12-31T09:25:25+00:00",
+  "lastUpdated": "2027-01-01T09:46:23+00:00",
   "sourceUrl": "https://www.wikidata.org/wiki/Q143313950"
  },
  {
@@ -571,8 +779,8 @@
    "Mercedes Bryce Morgan"
   ],
   "cast": [
-   "Ken Jeong",
    "Jimmi Simpson",
+   "Ken Jeong",
    "Zosia Mamet",
    "Awkwafina",
    "Anthony Ramos",
@@ -583,7 +791,7 @@
   ],
   "date": "2027-02-08",
   "year": 2027,
-  "lastUpdated": "2026-12-31T09:25:25+00:00",
+  "lastUpdated": "2027-01-01T09:46:23+00:00",
   "sourceUrl": "https://en.wikipedia.org/wiki/Kate_Might_Die"
  },
  {
@@ -600,7 +808,7 @@
   ],
   "date": "2027-02-07",
   "year": 2027,
-  "lastUpdated": "2026-12-31T09:25:25+00:00",
+  "lastUpdated": "2027-01-01T09:46:23+00:00",
   "sourceUrl": "https://en.wikipedia.org/wiki/Thirstygirl",
   "country": [
    "United States"
@@ -618,7 +826,7 @@
   ],
   "date": "2027-02-06",
   "year": 2027,
-  "lastUpdated": "2026-12-31T09:25:25+00:00",
+  "lastUpdated": "2027-01-01T09:46:23+00:00",
   "sourceUrl": "https://en.wikipedia.org/wiki/The_Wandering_Earth_3"
  },
  {
@@ -633,8 +841,8 @@
   ],
   "cast": [
    "Amanda Seyfried",
-   "Jonathan Groff",
    "Sheryl Lee Ralph",
+   "Jonathan Groff",
    "Phillipa Soo",
    "Gaten Matarazzo",
    "Tramell Tillman",
@@ -648,7 +856,7 @@
   ],
   "date": "2027-02-05",
   "year": 2027,
-  "lastUpdated": "2026-12-31T09:25:25+00:00",
+  "lastUpdated": "2027-01-01T09:46:23+00:00",
   "sourceUrl": "https://en.wikipedia.org/wiki/Octet_(film)"
  },
  {
@@ -662,14 +870,14 @@
    "Antonia Campbell-Hughes"
   ],
   "cast": [
-   "Guy Pearce",
    "Andrea Riseborough",
+   "Guy Pearce",
    "Alessandro Nivola",
    "Raffey Cassidy"
   ],
   "date": "2027-02-05",
   "year": 2027,
-  "lastUpdated": "2026-12-31T09:25:25+00:00",
+  "lastUpdated": "2027-01-01T09:46:23+00:00",
   "sourceUrl": "https://en.wikipedia.org/wiki/Violence_Violence_(film)"
  },
  {
@@ -687,7 +895,7 @@
   ],
   "date": "2027-02-05",
   "year": 2027,
-  "lastUpdated": "2026-12-31T09:25:25+00:00",
+  "lastUpdated": "2027-01-01T09:46:23+00:00",
   "sourceUrl": "https://en.wikipedia.org/wiki/Daughter_of_Eden"
  },
  {
@@ -701,13 +909,13 @@
    "Chloë Sevigny",
    "Will Oldham",
    "Jake Weary",
-   "FKA twigs",
    "Sturgill Simpson",
+   "FKA twigs",
    "Martyna Maja"
   ],
   "date": "2027-02-05",
   "year": 2027,
-  "lastUpdated": "2026-12-31T09:25:25+00:00",
+  "lastUpdated": "2027-01-01T09:46:23+00:00",
   "sourceUrl": "https://en.wikipedia.org/wiki/The_Lonely_Woman_(2027_film)",
   "country": [
    "United States"
@@ -719,11 +927,11 @@
   "added": "2026-12-27T08:49:27+00:00",
   "title": "The World is Split in Two",
   "description": "2027 documentary film",
-  "article": "https://en.wikipedia.org/wiki/The_World_is_Split_in_Two",
+  "article": "https://en.wikipedia.org/wiki/The_World_Is_Split_in_Two",
   "date": "2027-02-05",
   "year": 2027,
-  "lastUpdated": "2026-12-31T09:25:25+00:00",
-  "sourceUrl": "https://en.wikipedia.org/wiki/The_World_is_Split_in_Two"
+  "lastUpdated": "2027-01-01T09:46:23+00:00",
+  "sourceUrl": "https://en.wikipedia.org/wiki/The_World_Is_Split_in_Two"
  },
  {
   "id": "Q142997582",
@@ -733,14 +941,14 @@
   "description": "2027 American comedy-drama film",
   "article": "https://en.wikipedia.org/wiki/The_Incredible_Heist_of_Hallelujah_Jones",
   "cast": [
-   "Common",
-   "Marianne Jean-Baptiste",
    "Taika Waititi",
-   "Vince Staples"
+   "Vince Staples",
+   "Common",
+   "Marianne Jean-Baptiste"
   ],
   "date": "2027-02-05",
   "year": 2027,
-  "lastUpdated": "2026-12-31T09:25:25+00:00",
+  "lastUpdated": "2027-01-01T09:46:23+00:00",
   "sourceUrl": "https://en.wikipedia.org/wiki/The_Incredible_Heist_of_Hallelujah_Jones",
   "country": [
    "United States"
@@ -761,7 +969,7 @@
   ],
   "date": "2027-02-04",
   "year": 2027,
-  "lastUpdated": "2026-12-31T09:25:25+00:00",
+  "lastUpdated": "2027-01-01T09:46:23+00:00",
   "sourceUrl": "https://www.wikidata.org/wiki/Q140770903"
  },
  {
@@ -783,7 +991,7 @@
   ],
   "date": "2027-02-04",
   "year": 2027,
-  "lastUpdated": "2026-12-31T09:25:25+00:00",
+  "lastUpdated": "2027-01-01T09:46:23+00:00",
   "sourceUrl": "https://www.wikidata.org/wiki/Q142619090"
  },
  {
@@ -802,7 +1010,7 @@
   ],
   "date": "2027-02-04",
   "year": 2027,
-  "lastUpdated": "2026-12-31T09:25:25+00:00",
+  "lastUpdated": "2027-01-01T09:46:23+00:00",
   "sourceUrl": "https://www.wikidata.org/wiki/Q142619093"
  },
  {
@@ -815,15 +1023,15 @@
   "cast": [
    "Amy Smart",
    "Gaby Hoffmann",
-   "Derek Luh",
-   "Chiara Aurelia"
+   "Chiara Aurelia",
+   "Derek Luh"
   ],
   "country": [
    "United States"
   ],
   "date": "2027-02-04",
   "year": 2027,
-  "lastUpdated": "2026-12-31T09:25:25+00:00",
+  "lastUpdated": "2027-01-01T09:46:23+00:00",
   "sourceUrl": "https://en.wikipedia.org/wiki/Little_One_(2027_film)"
  },
  {
@@ -840,7 +1048,7 @@
   ],
   "date": "2027-02-04",
   "year": 2027,
-  "lastUpdated": "2026-12-31T09:25:25+00:00",
+  "lastUpdated": "2027-01-01T09:46:23+00:00",
   "sourceUrl": "https://en.wikipedia.org/wiki/Deathmatch_(film)",
   "cast": [
    "Halloween",
@@ -863,7 +1071,7 @@
   ],
   "date": "2027-02-04",
   "year": 2027,
-  "lastUpdated": "2026-12-31T09:25:25+00:00",
+  "lastUpdated": "2027-01-01T09:46:23+00:00",
   "sourceUrl": "https://en.wikipedia.org/wiki/Girl_Beast"
  },
  {
@@ -888,7 +1096,7 @@
   ],
   "date": "2027-02-04",
   "year": 2027,
-  "lastUpdated": "2026-12-31T09:25:25+00:00",
+  "lastUpdated": "2027-01-01T09:46:23+00:00",
   "sourceUrl": "https://www.wikidata.org/wiki/Q141002097"
  },
  {
@@ -899,15 +1107,15 @@
   "description": "2027 American drama film",
   "article": "https://en.wikipedia.org/wiki/Verano_(2027_film)",
   "cast": [
-   "Mariana Treviño",
-   "Alejandro Edda"
+   "Alejandro Edda",
+   "Mariana Treviño"
   ],
   "country": [
    "United States"
   ],
   "date": "2027-02-03",
   "year": 2027,
-  "lastUpdated": "2026-12-31T09:25:25+00:00",
+  "lastUpdated": "2027-01-01T09:46:23+00:00",
   "sourceUrl": "https://en.wikipedia.org/wiki/Verano_(2027_film)"
  },
  {
@@ -918,11 +1126,11 @@
   "description": "2027 American comedy-drama film",
   "article": "https://en.wikipedia.org/wiki/Transcendent_(film)",
   "cast": [
+   "Catherine Cohen",
+   "Rebecca Henderson",
    "Heléne Yorke",
    "Gus Birney",
-   "Rebecca Henderson",
    "Ben Sinclair",
-   "Catherine Cohen",
    "Alex Moffat"
   ],
   "country": [
@@ -930,7 +1138,7 @@
   ],
   "date": "2027-02-03",
   "year": 2027,
-  "lastUpdated": "2026-12-31T09:25:25+00:00",
+  "lastUpdated": "2027-01-01T09:46:23+00:00",
   "sourceUrl": "https://en.wikipedia.org/wiki/Transcendent_(film)"
  },
  {
@@ -948,7 +1156,7 @@
   ],
   "date": "2027-02-03",
   "year": 2027,
-  "lastUpdated": "2026-12-31T09:25:25+00:00",
+  "lastUpdated": "2027-01-01T09:46:23+00:00",
   "sourceUrl": "https://en.wikipedia.org/wiki/The_Empire_of_Ebony"
  },
  {
@@ -968,7 +1176,7 @@
   ],
   "date": "2027-02-03",
   "year": 2027,
-  "lastUpdated": "2026-12-31T09:25:25+00:00",
+  "lastUpdated": "2027-01-01T09:46:23+00:00",
   "sourceUrl": "https://en.wikipedia.org/wiki/Wild_Bird_(2027_film)"
  },
  {
@@ -993,7 +1201,7 @@
   ],
   "date": "2027-02-01",
   "year": 2027,
-  "lastUpdated": "2026-12-31T09:25:25+00:00",
+  "lastUpdated": "2027-01-01T09:46:23+00:00",
   "sourceUrl": "https://en.wikipedia.org/wiki/She_Gets_It_from_Me"
  },
  {
@@ -1025,7 +1233,7 @@
   ],
   "date": "2027-02-01",
   "year": 2027,
-  "lastUpdated": "2026-12-31T09:25:25+00:00",
+  "lastUpdated": "2027-01-01T09:46:23+00:00",
   "sourceUrl": "https://en.wikipedia.org/wiki/Dying_to_Love_(film)"
  },
  {
@@ -1056,7 +1264,7 @@
   ],
   "date": "2027-01-29",
   "year": 2027,
-  "lastUpdated": "2026-12-31T09:25:25+00:00",
+  "lastUpdated": "2027-01-01T09:46:23+00:00",
   "sourceUrl": "https://en.wikipedia.org/wiki/Drag_(2026_film)"
  },
  {
@@ -1069,8 +1277,8 @@
   "cast": [
    "Josh Duhamel",
    "Josh Lucas",
-   "Tim Blake Nelson",
    "Spencer Treat Clark",
+   "Tim Blake Nelson",
    "Brandon Sklenar"
   ],
   "country": [
@@ -1078,7 +1286,7 @@
   ],
   "date": "2027-01-29",
   "year": 2027,
-  "lastUpdated": "2026-12-31T09:25:25+00:00",
+  "lastUpdated": "2027-01-01T09:46:23+00:00",
   "sourceUrl": "https://en.wikipedia.org/wiki/The_Rescue_(2027_film)",
   "genre": [
    "thriller",
@@ -1102,8 +1310,8 @@
    "Maha Harada"
   ],
   "cast": [
-   "Eita Nagayama",
    "Yu Aoi",
+   "Eita Nagayama",
    "Issey Ogata",
    "Eriko Watanabe"
   ],
@@ -1115,7 +1323,7 @@
   ],
   "date": "2027-01-29",
   "year": 2027,
-  "lastUpdated": "2026-12-31T09:25:25+00:00",
+  "lastUpdated": "2027-01-01T09:46:23+00:00",
   "sourceUrl": "https://en.wikipedia.org/wiki/In_My_Father%27s_Room"
  },
  {
@@ -1134,11 +1342,11 @@
   "cast": [
    "Idina Menzel",
    "Margo Martindale",
+   "Brec Bassinger",
    "Julian Dennison",
    "Amrit Kaur",
-   "Brec Bassinger",
-   "Gabriel LaBelle",
-   "Anthony Keyvan"
+   "Anthony Keyvan",
+   "Gabriel LaBelle"
   ],
   "country": [
    "United States"
@@ -1148,7 +1356,7 @@
   ],
   "date": "2027-01-29",
   "year": 2027,
-  "lastUpdated": "2026-12-31T09:25:25+00:00",
+  "lastUpdated": "2027-01-01T09:46:23+00:00",
   "sourceUrl": "https://en.wikipedia.org/wiki/Just_Picture_It"
  },
  {
@@ -1171,7 +1379,7 @@
   ],
   "date": "2027-01-28",
   "year": 2027,
-  "lastUpdated": "2026-12-31T09:25:25+00:00",
+  "lastUpdated": "2027-01-01T09:46:23+00:00",
   "sourceUrl": "https://www.wikidata.org/wiki/Q138009165"
  },
  {
@@ -1188,14 +1396,14 @@
    "İlker Çatak"
   ],
   "cast": [
-   "Şiir Eloğlu",
    "Özgü Namal",
-   "Yusuf Akgün",
-   "Ayçıl Yeltan",
-   "Tansu Biçer",
-   "Aziz Çapkurt",
+   "Şiir Eloğlu",
    "Kerem Can",
-   "Elit İşcan"
+   "Elit İşcan",
+   "Ayçıl Yeltan",
+   "Yusuf Akgün",
+   "Tansu Biçer",
+   "Aziz Çapkurt"
   ],
   "country": [
    "Germany",
@@ -1207,7 +1415,7 @@
   ],
   "date": "2027-01-28",
   "year": 2027,
-  "lastUpdated": "2026-12-31T09:25:25+00:00",
+  "lastUpdated": "2027-01-01T09:46:23+00:00",
   "sourceUrl": "https://en.wikipedia.org/wiki/Yellow_Letters"
  },
  {
@@ -1227,7 +1435,7 @@
   ],
   "date": "2027-01-28",
   "year": 2027,
-  "lastUpdated": "2026-12-31T09:25:25+00:00",
+  "lastUpdated": "2027-01-01T09:46:23+00:00",
   "sourceUrl": "https://www.wikidata.org/wiki/Q106717992"
  },
  {
@@ -1244,7 +1452,7 @@
   ],
   "date": "2027-01-28",
   "year": 2027,
-  "lastUpdated": "2026-12-31T09:25:25+00:00",
+  "lastUpdated": "2027-01-01T09:46:23+00:00",
   "sourceUrl": "https://www.wikidata.org/wiki/Q142434796"
  },
  {
@@ -1264,7 +1472,7 @@
   ],
   "date": "2027-01-28",
   "year": 2027,
-  "lastUpdated": "2026-12-31T09:25:25+00:00",
+  "lastUpdated": "2027-01-01T09:46:23+00:00",
   "sourceUrl": "https://www.wikidata.org/wiki/Q142434797"
  },
  {
@@ -1288,7 +1496,7 @@
   ],
   "date": "2027-01-28",
   "year": 2027,
-  "lastUpdated": "2026-12-31T09:25:25+00:00",
+  "lastUpdated": "2027-01-01T09:46:23+00:00",
   "sourceUrl": "https://www.wikidata.org/wiki/Q139564930"
  },
  {
@@ -1307,12 +1515,12 @@
   ],
   "cast": [
    "Morgan Oey",
-   "Whani Darmawan",
+   "Sahila Hisyam",
+   "Khiva Iskak",
    "Yuki Kato",
    "Ifa Isfansyah",
-   "Ismail Basbeth",
-   "Sahila Hisyam",
-   "Khiva Iskak"
+   "Whani Darmawan",
+   "Ismail Basbeth"
   ],
   "country": [
    "Indonesia"
@@ -1322,7 +1530,7 @@
   ],
   "date": "2027-01-28",
   "year": 2027,
-  "lastUpdated": "2026-12-31T09:25:25+00:00",
+  "lastUpdated": "2027-01-01T09:46:23+00:00",
   "sourceUrl": "https://www.wikidata.org/wiki/Q142859442"
  },
  {
@@ -1343,26 +1551,26 @@
   ],
   "date": "2027-01-28",
   "year": 2027,
-  "lastUpdated": "2026-12-31T09:25:25+00:00",
+  "lastUpdated": "2027-01-01T09:46:23+00:00",
   "sourceUrl": "https://www.wikidata.org/wiki/Q143235250",
   "cast": [
+   "Laus Steenbeeke",
    "Bas Keijzer",
    "Hendrik Jan Bökkers",
-   "Anouk Maas",
-   "Henk Poort",
-   "Laus Steenbeeke",
    "Peggy Vrijens",
    "Anne-Mieke Ruyten",
+   "Anouk Maas",
+   "Henk Poort",
+   "Stefania",
    "Juultje Tieleman",
    "Joep Paddenburg",
    "Linde Tijhof",
    "Fedja Louman",
-   "Stefania",
    "Lucas Hamming"
   ],
   "genre": [
-   "drama film",
-   "comedy film"
+   "comedy film",
+   "drama film"
   ]
  },
  {
@@ -1374,9 +1582,9 @@
   "article": "https://en.wikipedia.org/wiki/Imaginal_Disk_(film)",
   "genre": [
    "science fiction film",
+   "romance film",
    "experimental film",
-   "musical film",
-   "romance film"
+   "musical film"
   ],
   "director": [
    "Amanda Kramer"
@@ -1389,7 +1597,7 @@
   ],
   "date": "2027-01-27",
   "year": 2027,
-  "lastUpdated": "2026-12-31T09:25:25+00:00",
+  "lastUpdated": "2027-01-01T09:46:23+00:00",
   "sourceUrl": "https://en.wikipedia.org/wiki/Imaginal_Disk_(film)"
  },
  {
@@ -1401,7 +1609,7 @@
   "article": "https://en.wikipedia.org/wiki/Nosso_Lar_3:_Vida_Eterna",
   "date": "2027-01-27",
   "year": 2027,
-  "lastUpdated": "2026-12-31T09:25:25+00:00",
+  "lastUpdated": "2027-01-01T09:46:23+00:00",
   "sourceUrl": "https://en.wikipedia.org/wiki/Nosso_Lar_3:_Vida_Eterna",
   "country": [
    "Brazil"
@@ -1421,20 +1629,20 @@
    "Julius Onah"
   ],
   "cast": [
-   "Kathryn Newton",
-   "Thomas Kretschmann",
-   "Antony Starr",
-   "Jeffrey Wright",
-   "Charlene Amoia",
-   "Lucy Fry",
    "Dane DeHaan",
+   "Antony Starr",
+   "Lucy Fry",
+   "Charlene Amoia",
    "Lukas Gage",
    "Danny Ramirez",
+   "Kelvin Harrison Jr.",
    "Yolonda Ross",
-   "Michael Angelo Covino",
    "Priah Ferguson",
+   "Michael Angelo Covino",
    "Chase Sui Wonders",
-   "Kelvin Harrison Jr."
+   "Kathryn Newton",
+   "Thomas Kretschmann",
+   "Jeffrey Wright"
   ],
   "country": [
    "United States"
@@ -1444,7 +1652,7 @@
   ],
   "date": "2027-01-23",
   "year": 2027,
-  "lastUpdated": "2026-12-31T09:25:25+00:00",
+  "lastUpdated": "2027-01-01T09:46:23+00:00",
   "sourceUrl": "https://en.wikipedia.org/wiki/Samo_Lives"
  },
  {
@@ -1457,7 +1665,7 @@
   ],
   "date": "2027-01-22",
   "year": 2027,
-  "lastUpdated": "2026-12-31T09:25:25+00:00",
+  "lastUpdated": "2027-01-01T09:46:23+00:00",
   "sourceUrl": "https://www.wikidata.org/wiki/Q136271711"
  },
  {
@@ -1472,9 +1680,9 @@
    "thriller film"
   ],
   "cast": [
+   "Yul Vazquez",
    "Charlie Barnett",
-   "Jessica Rothe",
-   "Yul Vazquez"
+   "Jessica Rothe"
   ],
   "country": [
    "United States"
@@ -1485,7 +1693,7 @@
   "article": "https://en.wikipedia.org/wiki/Imposters_(film)",
   "date": "2027-01-22",
   "year": 2027,
-  "lastUpdated": "2026-12-31T09:25:25+00:00",
+  "lastUpdated": "2027-01-01T09:46:23+00:00",
   "sourceUrl": "https://en.wikipedia.org/wiki/Imposters_(film)"
  },
  {
@@ -1506,21 +1714,21 @@
   "cast": [
    "Marion Cotillard",
    "Ornella Muti",
-   "Isabella Ferrari",
    "Franco Nero",
-   "Maurizio Lombardi",
-   "Noémie Merlant"
+   "Noémie Merlant",
+   "Isabella Ferrari",
+   "Maurizio Lombardi"
   ],
   "country": [
-   "Italy",
-   "France"
+   "France",
+   "Italy"
   ],
   "language": [
    "French"
   ],
   "date": "2027-01-21",
   "year": 2027,
-  "lastUpdated": "2026-12-31T09:25:25+00:00",
+  "lastUpdated": "2027-01-01T09:46:23+00:00",
   "sourceUrl": "https://en.wikipedia.org/wiki/Roma_Elastica"
  },
  {
@@ -1541,7 +1749,7 @@
   ],
   "date": "2027-01-21",
   "year": 2027,
-  "lastUpdated": "2026-12-31T09:25:25+00:00",
+  "lastUpdated": "2027-01-01T09:46:23+00:00",
   "sourceUrl": "https://www.wikidata.org/wiki/Q141663130"
  },
  {
@@ -1551,8 +1759,8 @@
   "title": "House Spirit",
   "description": "2027 film",
   "genre": [
-   "melodrama",
    "fantasy film",
+   "melodrama",
    "romantic comedy"
   ],
   "director": [
@@ -1566,7 +1774,7 @@
   ],
   "date": "2027-01-21",
   "year": 2027,
-  "lastUpdated": "2026-12-31T09:25:25+00:00",
+  "lastUpdated": "2027-01-01T09:46:23+00:00",
   "sourceUrl": "https://www.wikidata.org/wiki/Q142166477"
  },
  {
@@ -1591,7 +1799,7 @@
   ],
   "date": "2027-01-21",
   "year": 2027,
-  "lastUpdated": "2026-12-31T09:25:25+00:00",
+  "lastUpdated": "2027-01-01T09:46:23+00:00",
   "sourceUrl": "https://en.wikipedia.org/wiki/Rehearsals_for_a_Revolution"
  },
  {
@@ -1611,7 +1819,7 @@
   ],
   "date": "2027-01-21",
   "year": 2027,
-  "lastUpdated": "2026-12-31T09:25:25+00:00",
+  "lastUpdated": "2027-01-01T09:46:23+00:00",
   "sourceUrl": "https://www.wikidata.org/wiki/Q142434795"
  },
  {
@@ -1627,8 +1835,8 @@
    "Caroline Peters",
    "Judy Davis",
    "Samuel Streiff",
-   "Malaya Stern Takeda",
-   "Florence Hunt"
+   "Florence Hunt",
+   "Malaya Stern Takeda"
   ],
   "country": [
    "United Kingdom",
@@ -1636,7 +1844,7 @@
   ],
   "date": "2027-01-20",
   "year": 2027,
-  "lastUpdated": "2026-12-31T09:25:25+00:00",
+  "lastUpdated": "2027-01-01T09:46:23+00:00",
   "sourceUrl": "https://www.wikidata.org/wiki/Q141682465"
  },
  {
@@ -1653,11 +1861,11 @@
   ],
   "cast": [
    "Vivian Hsu",
-   "Kenzy",
-   "Lee Da-hye",
    "Chi Chin",
    "Lee Lee-zen",
-   "Samuel Koo"
+   "Samuel Koo",
+   "Kenzy",
+   "Lee Da-hye"
   ],
   "country": [
    "Taiwan"
@@ -1668,7 +1876,7 @@
   ],
   "date": "2027-01-20",
   "year": 2027,
-  "lastUpdated": "2026-12-31T09:25:25+00:00",
+  "lastUpdated": "2027-01-01T09:46:23+00:00",
   "sourceUrl": "https://www.wikidata.org/wiki/Q143416821"
  },
  {
@@ -1686,10 +1894,10 @@
   ],
   "cast": [
    "Robert Pattinson",
-   "Justin Kirk",
    "Moisés Arias",
-   "Sean Harris",
    "Danai Gurira",
+   "Justin Kirk",
+   "Sean Harris",
    "Daisy Edgar-Jones"
   ],
   "country": [
@@ -1700,7 +1908,7 @@
   ],
   "date": "2027-01-15",
   "year": 2027,
-  "lastUpdated": "2026-12-31T09:25:25+00:00",
+  "lastUpdated": "2027-01-01T09:46:23+00:00",
   "sourceUrl": "https://en.wikipedia.org/wiki/The_Take_(2027_film)"
  },
  {
@@ -1719,9 +1927,9 @@
    "Walton Goggins",
    "Claes Bang",
    "Matthew Needham",
-   "Florian Munteanu",
+   "Amber Midthunder",
    "Joshua Orpin",
-   "Amber Midthunder"
+   "Florian Munteanu"
   ],
   "country": [
    "United States"
@@ -1731,7 +1939,7 @@
   ],
   "date": "2027-01-15",
   "year": 2027,
-  "lastUpdated": "2026-12-31T09:25:25+00:00",
+  "lastUpdated": "2027-01-01T09:46:23+00:00",
   "sourceUrl": "https://en.wikipedia.org/wiki/Painter_(2027_film)"
  },
  {
@@ -1755,7 +1963,7 @@
   ],
   "date": "2027-01-15",
   "year": 2027,
-  "lastUpdated": "2026-12-31T09:25:25+00:00",
+  "lastUpdated": "2027-01-01T09:46:23+00:00",
   "sourceUrl": "https://www.wikidata.org/wiki/Q141680496"
  },
  {
@@ -1787,7 +1995,7 @@
   ],
   "date": "2027-01-14",
   "year": 2027,
-  "lastUpdated": "2026-12-31T09:25:25+00:00",
+  "lastUpdated": "2027-01-01T09:46:23+00:00",
   "sourceUrl": "https://www.wikidata.org/wiki/Q138522175"
  },
  {
@@ -1809,7 +2017,7 @@
   ],
   "date": "2027-01-14",
   "year": 2027,
-  "lastUpdated": "2026-12-31T09:25:25+00:00",
+  "lastUpdated": "2027-01-01T09:46:23+00:00",
   "sourceUrl": "https://en.wikipedia.org/wiki/Low_Expectations"
  },
  {
@@ -1829,7 +2037,7 @@
   ],
   "date": "2027-01-14",
   "year": 2027,
-  "lastUpdated": "2026-12-31T09:25:25+00:00",
+  "lastUpdated": "2027-01-01T09:46:23+00:00",
   "sourceUrl": "https://www.wikidata.org/wiki/Q141603676"
  },
  {
@@ -1849,7 +2057,7 @@
   ],
   "date": "2027-01-14",
   "year": 2027,
-  "lastUpdated": "2026-12-31T09:25:25+00:00",
+  "lastUpdated": "2027-01-01T09:46:23+00:00",
   "sourceUrl": "https://www.wikidata.org/wiki/Q142281860"
  },
  {
@@ -1868,7 +2076,7 @@
   ],
   "date": "2027-01-14",
   "year": 2027,
-  "lastUpdated": "2026-12-31T09:25:25+00:00",
+  "lastUpdated": "2027-01-01T09:46:23+00:00",
   "sourceUrl": "https://www.wikidata.org/wiki/Q142281870"
  },
  {
@@ -1883,6 +2091,7 @@
    "Elastinen",
    "Ilona Chevakova",
    "Kerttu Rissanen",
+   "Jukka Rasila",
    "Konsta Saajanto",
    "Mandimai Sundberg",
    "Olli Litmanen",
@@ -1890,15 +2099,14 @@
    "Niko Meuronen",
    "Santeri Hänninen",
    "Helmi Kantola",
-   "Ella Hautajärvi",
-   "Jukka Rasila"
+   "Ella Hautajärvi"
   ],
   "country": [
    "Finland"
   ],
   "date": "2027-01-13",
   "year": 2027,
-  "lastUpdated": "2026-12-31T09:25:25+00:00",
+  "lastUpdated": "2027-01-01T09:46:23+00:00",
   "sourceUrl": "https://www.wikidata.org/wiki/Q140561924"
  },
  {
@@ -1920,11 +2128,11 @@
    "Leopold Witte",
    "Bianca Krijgsman",
    "Tina de Bruin",
+   "Kees Hulst",
    "Barbara Sloesen",
    "Nils Verkooijen",
    "Stephanie van Eer",
-   "Esther Scheldwacht",
-   "Kees Hulst"
+   "Esther Scheldwacht"
   ],
   "country": [
    "Netherlands"
@@ -1934,7 +2142,7 @@
   ],
   "date": "2027-01-11",
   "year": 2027,
-  "lastUpdated": "2026-12-31T09:25:25+00:00",
+  "lastUpdated": "2027-01-01T09:46:23+00:00",
   "sourceUrl": "https://www.wikidata.org/wiki/Q143292677"
  },
  {
@@ -1950,10 +2158,10 @@
    "Isidor Karadimov"
   ],
   "cast": [
+   "Ivayla Bakalova",
    "Milen Keremedchiev",
    "Zlatka Raykova",
-   "Tsetso Andreev",
-   "Ivayla Bakalova"
+   "Tsetso Andreev"
   ],
   "country": [
    "Bulgaria"
@@ -1963,7 +2171,7 @@
   ],
   "date": "2027-01-08",
   "year": 2027,
-  "lastUpdated": "2026-12-31T09:25:25+00:00",
+  "lastUpdated": "2027-01-01T09:46:23+00:00",
   "sourceUrl": "https://www.wikidata.org/wiki/Q141765352"
  },
  {
@@ -1980,7 +2188,7 @@
   ],
   "date": "2027-01-07",
   "year": 2027,
-  "lastUpdated": "2026-12-31T09:25:25+00:00",
+  "lastUpdated": "2027-01-01T09:46:23+00:00",
   "sourceUrl": "https://www.wikidata.org/wiki/Q142356215",
   "language": [
    "German"
@@ -2001,9 +2209,9 @@
   ],
   "cast": [
    "Hana Vagnerová",
+   "Václav Neužil",
    "Jiří Langmajer",
-   "Michal Suchánek",
-   "Václav Neužil"
+   "Michal Suchánek"
   ],
   "country": [
    "Czech Republic"
@@ -2013,7 +2221,7 @@
   ],
   "date": "2027-01-07",
   "year": 2027,
-  "lastUpdated": "2026-12-31T09:25:25+00:00",
+  "lastUpdated": "2027-01-01T09:46:23+00:00",
   "sourceUrl": "https://www.wikidata.org/wiki/Q140513919"
  },
  {
@@ -2034,7 +2242,7 @@
   ],
   "date": "2027-01-01",
   "year": 2027,
-  "lastUpdated": "2026-12-31T09:25:25+00:00",
+  "lastUpdated": "2027-01-01T09:46:23+00:00",
   "sourceUrl": "https://en.wikipedia.org/wiki/Lizard_Music"
  },
  {
@@ -2047,8 +2255,8 @@
    "drama film"
   ],
   "cast": [
-   "David Jonsson",
-   "Taylor Russell"
+   "Taylor Russell",
+   "David Jonsson"
   ],
   "country": [
    "Mexico",
@@ -2059,7 +2267,7 @@
   ],
   "date": "2027-01-01",
   "year": 2027,
-  "lastUpdated": "2026-12-31T09:25:25+00:00",
+  "lastUpdated": "2027-01-01T09:46:23+00:00",
   "sourceUrl": "https://www.wikidata.org/wiki/Q141845193"
  },
  {
@@ -2075,7 +2283,7 @@
   ],
   "date": "2027-01-01",
   "year": 2027,
-  "lastUpdated": "2026-12-31T09:25:25+00:00",
+  "lastUpdated": "2027-01-01T09:46:23+00:00",
   "sourceUrl": "https://www.wikidata.org/wiki/Q142441151"
  },
  {
@@ -2104,7 +2312,7 @@
   ],
   "date": "2027-01-01",
   "year": 2027,
-  "lastUpdated": "2026-12-31T09:25:25+00:00",
+  "lastUpdated": "2027-01-01T09:46:23+00:00",
   "sourceUrl": "https://en.wikipedia.org/wiki/Trust_the_Man_(2027_film)"
  },
  {
@@ -2122,9 +2330,9 @@
    "Boyd Holbrook",
    "Bill Camp",
    "Teyonah Parris",
+   "Paul Walter Hauser",
    "Veronika Slowikowska",
    "Connor Storrie",
-   "Paul Walter Hauser",
    "Will Brill"
   ],
   "country": [
@@ -2135,7 +2343,7 @@
   ],
   "date": "2027-01-01",
   "year": 2027,
-  "lastUpdated": "2026-12-31T09:25:25+00:00",
+  "lastUpdated": "2027-01-01T09:46:23+00:00",
   "sourceUrl": "https://en.wikipedia.org/wiki/Turpentine_(film)"
  },
  {
@@ -2161,7 +2369,7 @@
   ],
   "date": "2027-01-01",
   "year": 2027,
-  "lastUpdated": "2026-12-31T09:25:25+00:00",
+  "lastUpdated": "2027-01-01T09:46:23+00:00",
   "sourceUrl": "https://en.wikipedia.org/wiki/Eddie_and_the_Beanstalk"
  },
  {
@@ -2189,7 +2397,7 @@
   ],
   "date": "2027-01-01",
   "year": 2027,
-  "lastUpdated": "2026-12-31T09:25:25+00:00",
+  "lastUpdated": "2027-01-01T09:46:23+00:00",
   "sourceUrl": "https://www.wikidata.org/wiki/Q141626467"
  },
  {
@@ -2209,8 +2417,8 @@
   ],
   "cast": [
    "Joseph Gordon-Levitt",
-   "Jacki Weaver",
    "Jena Malone",
+   "Jacki Weaver",
    "Anna Deavere Smith",
    "Norman Reedus",
    "Phoebe Dynevor"
@@ -2223,7 +2431,7 @@
   ],
   "date": "2027-01-01",
   "year": 2027,
-  "lastUpdated": "2026-12-31T09:25:25+00:00",
+  "lastUpdated": "2027-01-01T09:46:23+00:00",
   "sourceUrl": "https://en.wikipedia.org/wiki/Pendulum_(2026_film)"
  },
  {
@@ -2243,13 +2451,13 @@
    "United States"
   ],
   "language": [
-   "Yucatec Maya",
+   "Nahuatl",
    "Castilian Spanish",
-   "Nahuatl"
+   "Yucatec Maya"
   ],
   "date": "2027-01-01",
   "year": 2027,
-  "lastUpdated": "2026-12-31T09:25:25+00:00",
+  "lastUpdated": "2027-01-01T09:46:23+00:00",
   "sourceUrl": "https://www.wikidata.org/wiki/Q141774352"
  },
  {
@@ -2273,7 +2481,7 @@
   ],
   "date": "2027-01-01",
   "year": 2027,
-  "lastUpdated": "2026-12-31T09:25:25+00:00",
+  "lastUpdated": "2027-01-01T09:46:23+00:00",
   "sourceUrl": "https://www.wikidata.org/wiki/Q104895986"
  },
  {
@@ -2290,9 +2498,9 @@
    "Carlos López Estrada"
   ],
   "cast": [
-   "Carlos López Estrada",
    "Arcelia Ramírez",
    "Eugenio Derbez",
+   "Carlos López Estrada",
    "Camila Mendes"
   ],
   "country": [
@@ -2301,7 +2509,7 @@
   ],
   "date": "2027-01-01",
   "year": 2027,
-  "lastUpdated": "2026-12-31T09:25:25+00:00",
+  "lastUpdated": "2027-01-01T09:46:23+00:00",
   "sourceUrl": "https://en.wikipedia.org/wiki/DED_(film)"
  },
  {
@@ -2317,33 +2525,33 @@
    "Tomáš Krejčí"
   ],
   "cast": [
-   "Jiří Dvořák",
-   "Hana Vagnerová",
    "Susan May Pratt",
+   "Hana Vagnerová",
    "Tami Stronach",
-   "Jana Pidrmanová",
+   "Jiří Dvořák",
    "Bořivoj Navrátil",
-   "Filip Cíl",
-   "Tomáš Klus",
+   "Jana Pidrmanová",
+   "Petr Forman",
+   "Tereza Tobiášová",
    "Jana Podlipná",
+   "Tomáš Klus",
+   "Filip Cíl",
    "Michal Zelenka",
+   "Nela Boudová",
    "Ondřej Malý",
    "Viktor Dvořák",
    "Lukáš Jůza",
-   "Nela Boudová",
    "Jan Meduna",
    "Zdeněk Velen",
    "Naděžda Prchalová-Vicenová",
    "Marcela Holubcová",
    "Petr Lněnička",
    "Josef Kuhn",
+   "Michal Slaný",
    "Eduard Jenický",
    "David Vobořil",
-   "Michal Slaný",
    "Ester Honysová",
-   "Veronika Kadeřábková",
-   "Petr Forman",
-   "Tereza Tobiášová"
+   "Veronika Kadeřábková"
   ],
   "country": [
    "Czech Republic"
@@ -2353,7 +2561,7 @@
   ],
   "date": "2027-01-01",
   "year": 2027,
-  "lastUpdated": "2026-12-31T09:25:25+00:00",
+  "lastUpdated": "2027-01-01T09:46:23+00:00",
   "sourceUrl": "https://www.wikidata.org/wiki/Q12046481"
  },
  {
@@ -2364,9 +2572,9 @@
   "description": "2021 film directed by Alex Vladimír Pieter",
   "genre": [
    "comedy film",
-   "family film",
    "animated film",
-   "cinematic fairy tale"
+   "cinematic fairy tale",
+   "family film"
   ],
   "director": [
    "Alex Vladimír Pieter",
@@ -2378,7 +2586,7 @@
   ],
   "date": "2027-01-01",
   "year": 2027,
-  "lastUpdated": "2026-12-31T09:25:25+00:00",
+  "lastUpdated": "2027-01-01T09:46:23+00:00",
   "sourceUrl": "https://www.wikidata.org/wiki/Q104898016"
  },
  {
@@ -2389,25 +2597,25 @@
   "description": "film",
   "genre": [
    "drama film",
-   "historical film",
-   "war film"
+   "war film",
+   "historical film"
   ],
   "director": [
    "Tomáš Hoffman"
   ],
   "cast": [
-   "Ondřej Vetchý",
    "Martin Hofmann",
    "Hynek Čermák",
-   "Michal Dlouhý",
-   "Petr Vaněk"
+   "Petr Vaněk",
+   "Ondřej Vetchý",
+   "Michal Dlouhý"
   ],
   "country": [
    "Czech Republic"
   ],
   "date": "2027-01-01",
   "year": 2027,
-  "lastUpdated": "2026-12-31T09:25:25+00:00",
+  "lastUpdated": "2027-01-01T09:46:23+00:00",
   "sourceUrl": "https://www.wikidata.org/wiki/Q104898458"
  },
  {
@@ -2427,7 +2635,7 @@
   ],
   "date": "2027-01-01",
   "year": 2027,
-  "lastUpdated": "2026-12-31T09:25:25+00:00",
+  "lastUpdated": "2027-01-01T09:46:23+00:00",
   "sourceUrl": "https://www.wikidata.org/wiki/Q138212007"
  },
  {
@@ -2437,27 +2645,27 @@
   "title": "Cheburashka 3",
   "description": "2027 Russian film",
   "genre": [
-   "fantasy",
    "comedy",
-   "family film",
-   "adventure film"
+   "fantasy",
+   "adventure film",
+   "family film"
   ],
   "director": [
    "Dmitry Dyachenko"
   ],
   "cast": [
    "Elena Yakovleva",
-   "Viktor Dobronravov",
-   "Fyodor Dobronravov",
+   "Natalya Shchukina",
+   "Polina Maksimova",
    "Matvey Lykov",
    "Artem Bystrov",
-   "Marina Sergeevna Konjasjkina",
-   "Aleksandr Lykov",
-   "Polina Maksimova",
    "Sergey Lavygin",
    "Sergei Garmash",
-   "Dmitry Lysenkov",
-   "Natalya Shchukina"
+   "Viktor Dobronravov",
+   "Fyodor Dobronravov",
+   "Marina Sergeevna Konjasjkina",
+   "Aleksandr Lykov",
+   "Dmitry Lysenkov"
   ],
   "country": [
    "Russia"
@@ -2467,7 +2675,7 @@
   ],
   "date": "2027-01-01",
   "year": 2027,
-  "lastUpdated": "2026-12-31T09:25:25+00:00",
+  "lastUpdated": "2027-01-01T09:46:23+00:00",
   "sourceUrl": "https://www.wikidata.org/wiki/Q140197585"
  },
  {
@@ -2490,7 +2698,7 @@
   ],
   "date": "2027-01-01",
   "year": 2027,
-  "lastUpdated": "2026-12-31T09:25:25+00:00",
+  "lastUpdated": "2027-01-01T09:46:23+00:00",
   "sourceUrl": "https://www.wikidata.org/wiki/Q138349008"
  },
  {
@@ -2519,7 +2727,7 @@
   ],
   "date": "2027-01-01",
   "year": 2027,
-  "lastUpdated": "2026-12-31T09:25:25+00:00",
+  "lastUpdated": "2027-01-01T09:46:23+00:00",
   "sourceUrl": "https://www.wikidata.org/wiki/Q139997339"
  },
  {
@@ -2535,8 +2743,8 @@
    "Steven Fairman"
   ],
   "cast": [
-   "Steven Berkoff",
    "Saffron Burrows",
+   "Steven Berkoff",
    "Michael Landes",
    "Alexander Johnson"
   ],
@@ -2548,7 +2756,7 @@
   ],
   "date": "2027-01-01",
   "year": 2027,
-  "lastUpdated": "2026-12-31T09:25:25+00:00",
+  "lastUpdated": "2027-01-01T09:46:23+00:00",
   "sourceUrl": "https://www.wikidata.org/wiki/Q141249434"
  },
  {
@@ -2562,13 +2770,13 @@
    "family film"
   ],
   "cast": [
-   "Irma Vitovska",
-   "Yevheniia Miakenka",
-   "Vitaliy Saliy",
-   "Volodymyr Kravchuk",
-   "Yevhenii Lisnychyi",
    "Oleksandr Yarema",
-   "Lesya Nikityuk"
+   "Lesya Nikityuk",
+   "Yevheniia Miakenka",
+   "Irma Vitovska",
+   "Vitaliy Saliy",
+   "Yevhenii Lisnychyi",
+   "Volodymyr Kravchuk"
   ],
   "country": [
    "Ukraine"
@@ -2578,7 +2786,7 @@
   ],
   "date": "2027-01-01",
   "year": 2027,
-  "lastUpdated": "2026-12-31T09:25:25+00:00",
+  "lastUpdated": "2027-01-01T09:46:23+00:00",
   "sourceUrl": "https://www.wikidata.org/wiki/Q142382960"
  },
  {
@@ -2594,26 +2802,26 @@
    "Dan Wlodarczyk"
   ],
   "cast": [
-   "Zdeněk Koubek",
-   "Marek Daniel",
    "Eva Podzimková",
+   "Marek Daniel",
    "Václav Jílek",
+   "Zdeněk Koubek",
    "Ondřej Malý",
    "Yvona Stolařová",
    "Přemysl Bureš",
    "Václav Matějovský",
+   "Michal Dalecký",
    "Matěj Havelka",
    "Andrea Berecková",
+   "Elizaveta Maximová",
+   "Filip Březina",
    "Petr Uhlík",
    "Lesana Krausková",
    "Ema Klangová Businská",
-   "Michal Dalecký",
-   "Elizaveta Maximová",
-   "Otto Dušek",
-   "Josef Trojan",
-   "Filip Březina",
    "Kristýna Ryška",
-   "Marek Lambora"
+   "Marek Lambora",
+   "Josef Trojan",
+   "Otto Dušek"
   ],
   "country": [
    "Czech Republic"
@@ -2624,7 +2832,7 @@
   "article": "https://en.wikipedia.org/wiki/Rekordwoman",
   "date": "2027-01-01",
   "year": 2027,
-  "lastUpdated": "2026-12-31T09:25:25+00:00",
+  "lastUpdated": "2027-01-01T09:46:23+00:00",
   "sourceUrl": "https://en.wikipedia.org/wiki/Rekordwoman"
  },
  {
@@ -2641,24 +2849,24 @@
   ],
   "cast": [
    "Zuzana Bydžovská",
-   "Petra Špalková",
    "Kryštof Hádek",
-   "Jaroslav Dušek",
+   "Petra Špalková",
    "Taťjana Medvecká",
-   "Jan Hájek",
-   "Martin Dejdar",
-   "Jan Vlasák",
+   "Jaroslav Dušek",
    "Pavla Beretová",
+   "Martin Dejdar",
+   "Jan Hájek",
+   "Jan Vlasák",
    "Michal Isteník",
-   "Martin Matejka",
-   "Petr Lněnička",
    "Jenovéfa Boková",
    "Tomáš Jeřábek",
+   "Martin Matejka",
+   "Petr Lněnička",
    "Denisa Barešová",
+   "Filip Březina",
    "Vavřinec Kratochvíl",
    "Karel Martinec",
-   "Michaela Krylová",
-   "Filip Březina"
+   "Michaela Krylová"
   ],
   "country": [
    "Czech Republic"
@@ -2669,7 +2877,7 @@
   "article": "https://en.wikipedia.org/wiki/De%C5%A1%C5%A5ov%C3%A1_h%C5%AFl",
   "date": "2027-01-01",
   "year": 2027,
-  "lastUpdated": "2026-12-31T09:25:25+00:00",
+  "lastUpdated": "2027-01-01T09:46:23+00:00",
   "sourceUrl": "https://en.wikipedia.org/wiki/De%C5%A1%C5%A5ov%C3%A1_h%C5%AFl"
  },
  {
@@ -2693,7 +2901,7 @@
   ],
   "date": "2027-01-01",
   "year": 2027,
-  "lastUpdated": "2026-12-31T09:25:25+00:00",
+  "lastUpdated": "2027-01-01T09:46:23+00:00",
   "sourceUrl": "https://www.wikidata.org/wiki/Q138447908"
  },
  {
@@ -2707,23 +2915,23 @@
   ],
   "cast": [
    "Eva Podzimková",
+   "Anna Fialová",
    "Michal Kern",
+   "Judit Bárdos",
    "Marta Maťová",
    "Vojtěch Vodochodský",
    "Alžběta Malá",
-   "Anna Fialová",
-   "Judit Bárdos",
-   "Veronika Dobešová",
    "Tereza Marečková",
    "Antonie Formanová",
-   "Josef Trojan"
+   "Josef Trojan",
+   "Veronika Dobešová"
   ],
   "country": [
    "Czech Republic"
   ],
   "date": "2027-01-01",
   "year": 2027,
-  "lastUpdated": "2026-12-31T09:25:25+00:00",
+  "lastUpdated": "2027-01-01T09:46:23+00:00",
   "sourceUrl": "https://www.wikidata.org/wiki/Q130739680"
  },
  {
@@ -2739,22 +2947,22 @@
    "Aurel Klimt"
   ],
   "cast": [
-   "Csongor Kassai",
    "Lazar Ristovski",
-   "Jaroslav Dušek",
+   "Csongor Kassai",
    "Robert Nebřenský",
+   "Jaroslav Dušek",
    "Petr Čtvrtníček"
   ],
   "country": [
-   "Serbia",
    "Croatia",
+   "Serbia",
    "Slovakia",
    "Czech Republic"
   ],
   "article": "https://en.wikipedia.org/wiki/War_with_the_Salamanders_(film)",
   "date": "2027-01-01",
   "year": 2027,
-  "lastUpdated": "2026-12-31T09:25:25+00:00",
+  "lastUpdated": "2027-01-01T09:46:23+00:00",
   "sourceUrl": "https://en.wikipedia.org/wiki/War_with_the_Salamanders_(film)"
  },
  {
@@ -2774,7 +2982,7 @@
   ],
   "date": "2027-01-01",
   "year": 2027,
-  "lastUpdated": "2026-12-31T09:25:25+00:00",
+  "lastUpdated": "2027-01-01T09:46:23+00:00",
   "sourceUrl": "https://www.wikidata.org/wiki/Q138349221"
  },
  {
@@ -2793,7 +3001,7 @@
   ],
   "date": "2027-01-01",
   "year": 2027,
-  "lastUpdated": "2026-12-31T09:25:25+00:00",
+  "lastUpdated": "2027-01-01T09:46:23+00:00",
   "sourceUrl": "https://en.wikipedia.org/wiki/Saturn_Return_(2027_film)",
   "article": "https://en.wikipedia.org/wiki/Saturn_Return_(2027_film)",
   "country": [
@@ -2822,7 +3030,7 @@
   ],
   "date": "2027-01-01",
   "year": 2027,
-  "lastUpdated": "2026-12-31T09:25:25+00:00",
+  "lastUpdated": "2027-01-01T09:46:23+00:00",
   "sourceUrl": "https://www.wikidata.org/wiki/Q139373254"
  },
  {
@@ -2830,11 +3038,15 @@
   "category": "international",
   "added": "2026-12-15T04:04:23+00:00",
   "title": "In Play",
-  "description": "Ukrainian film",
+  "description": "2027 Ukrainian film",
   "director": [
    "Oleksandr Bieliak"
   ],
   "cast": [
+   "Olga Sumska",
+   "Borys Barsky",
+   "Anna Salivanchuk",
+   "Anastasiia Orudzhova",
    "Oleksandr Deykun",
    "Denys Hotiachuk",
    "Oleksandr Kolotii"
@@ -2844,8 +3056,15 @@
   ],
   "date": "2027-01-01",
   "year": 2027,
-  "lastUpdated": "2026-12-31T09:25:25+00:00",
-  "sourceUrl": "https://www.wikidata.org/wiki/Q139573895"
+  "lastUpdated": "2027-01-01T09:46:23+00:00",
+  "sourceUrl": "https://www.wikidata.org/wiki/Q139573895",
+  "genre": [
+   "adventure film",
+   "thriller"
+  ],
+  "language": [
+   "Ukrainian"
+  ]
  },
  {
   "id": "Q139574086",
@@ -2861,7 +3080,7 @@
   ],
   "date": "2027-01-01",
   "year": 2027,
-  "lastUpdated": "2026-12-31T09:25:25+00:00",
+  "lastUpdated": "2027-01-01T09:46:23+00:00",
   "sourceUrl": "https://www.wikidata.org/wiki/Q139574086"
  },
  {
@@ -2878,7 +3097,7 @@
   ],
   "date": "2027-01-01",
   "year": 2027,
-  "lastUpdated": "2026-12-31T09:25:25+00:00",
+  "lastUpdated": "2027-01-01T09:46:23+00:00",
   "sourceUrl": "https://www.wikidata.org/wiki/Q139574084"
  },
  {
@@ -2901,7 +3120,7 @@
   ],
   "date": "2027-01-01",
   "year": 2027,
-  "lastUpdated": "2026-12-31T09:25:25+00:00",
+  "lastUpdated": "2027-01-01T09:46:23+00:00",
   "sourceUrl": "https://www.wikidata.org/wiki/Q139886819"
  },
  {
@@ -2924,7 +3143,7 @@
   ],
   "date": "2027-01-01",
   "year": 2027,
-  "lastUpdated": "2026-12-31T09:25:25+00:00",
+  "lastUpdated": "2027-01-01T09:46:23+00:00",
   "sourceUrl": "https://www.wikidata.org/wiki/Q139928926"
  },
  {
@@ -2949,7 +3168,7 @@
   ],
   "date": "2027-01-01",
   "year": 2027,
-  "lastUpdated": "2026-12-31T09:25:25+00:00",
+  "lastUpdated": "2027-01-01T09:46:23+00:00",
   "sourceUrl": "https://www.wikidata.org/wiki/Q142320140"
  },
  {
@@ -2969,12 +3188,12 @@
   "cast": [
    "Vincent Cassel",
    "Omar Sy",
+   "Galatea Bellugi",
    "Idir Azougli",
    "Alexis Manenti",
    "Steve Tientcheu",
    "Théo Christine",
-   "Jennifer Heylen",
-   "Galatea Bellugi"
+   "Jennifer Heylen"
   ],
   "country": [
    "France"
@@ -2984,7 +3203,7 @@
   ],
   "date": "2027-01-01",
   "year": 2027,
-  "lastUpdated": "2026-12-31T09:25:25+00:00",
+  "lastUpdated": "2027-01-01T09:46:23+00:00",
   "sourceUrl": "https://en.wikipedia.org/wiki/Dumas:_Black_Devil"
  },
  {
@@ -2994,8 +3213,8 @@
   "title": "Love Is a Dangerous Thing",
   "description": "2027 film by Fernando Izquierdo",
   "cast": [
-   "Hugo Silva",
    "Leonor Watling",
+   "Hugo Silva",
    "Esther Acebo"
   ],
   "country": [
@@ -3006,7 +3225,7 @@
   ],
   "date": "2027-01-01",
   "year": 2027,
-  "lastUpdated": "2026-12-31T09:25:25+00:00",
+  "lastUpdated": "2027-01-01T09:46:23+00:00",
   "sourceUrl": "https://en.wikipedia.org/wiki/El_amor_es_peligroso",
   "article": "https://en.wikipedia.org/wiki/El_amor_es_peligroso"
  },
@@ -3020,10 +3239,10 @@
    "Esmir Filho"
   ],
   "cast": [
-   "Paolla Oliveira",
-   "Paulo Betti",
-   "Kelner Macêdo",
    "Emilio Dantas",
+   "Paulo Betti",
+   "Paolla Oliveira",
+   "Kelner Macêdo",
    "Bella Campos"
   ],
   "country": [
@@ -3034,7 +3253,7 @@
   ],
   "date": "2027-01-01",
   "year": 2027,
-  "lastUpdated": "2026-12-31T09:25:25+00:00",
+  "lastUpdated": "2027-01-01T09:46:23+00:00",
   "sourceUrl": "https://www.wikidata.org/wiki/Q142500059"
  },
  {
@@ -3062,7 +3281,7 @@
   ],
   "date": "2027-01-01",
   "year": 2027,
-  "lastUpdated": "2026-12-31T09:25:25+00:00",
+  "lastUpdated": "2027-01-01T09:46:23+00:00",
   "sourceUrl": "https://www.wikidata.org/wiki/Q142305753"
  },
  {
@@ -3087,7 +3306,7 @@
   ],
   "date": "2027-01-01",
   "year": 2027,
-  "lastUpdated": "2026-12-31T09:25:25+00:00",
+  "lastUpdated": "2027-01-01T09:46:23+00:00",
   "sourceUrl": "https://www.wikidata.org/wiki/Q142235227"
  },
  {
@@ -3102,7 +3321,7 @@
   ],
   "date": "2027-01-01",
   "year": 2027,
-  "lastUpdated": "2026-12-31T09:25:25+00:00",
+  "lastUpdated": "2027-01-01T09:46:23+00:00",
   "sourceUrl": "https://en.wikipedia.org/wiki/Dennis_(film)",
   "genre": [
    "romance film"
@@ -3115,17 +3334,14 @@
   "title": "WE BELONG",
   "description": "2027 Kazakhstani film",
   "genre": [
+   "sport film",
    "drama film",
-   "comedy film",
-   "sport film"
+   "comedy film"
   ],
   "director": [
    "Rasul Sharafeddinov"
   ],
   "cast": [
-   "Ola Keyru",
-   "Aitym Zhakupov",
-   "Guzel Zhan",
    "Mikhail Kalyuzhny",
    "Yerbolat Toguzakov",
    "Kamila Fun-So",
@@ -3143,21 +3359,24 @@
    "Ruslan Silin",
    "Marzhannur Makibayeva",
    "Sharipa Kusainova",
-   "Svetlana Podobedova",
    "Slava Kiyatkovsky",
    "Rasul Sabitov",
    "Kuandyk Matkerimov",
    "Salim Aylazov",
    "Irina Azhmukhamedova",
    "Rustam Bekmukhambetov",
-   "Dulyga Akmolda"
+   "Svetlana Podobedova",
+   "Dulyga Akmolda",
+   "Ola Keyru",
+   "Aitym Zhakupov",
+   "Guzel Zhan"
   ],
   "country": [
    "Kazakhstan"
   ],
   "date": "2027-01-01",
   "year": 2027,
-  "lastUpdated": "2026-12-31T09:25:25+00:00",
+  "lastUpdated": "2027-01-01T09:46:23+00:00",
   "sourceUrl": "https://www.wikidata.org/wiki/Q142833642"
  },
  {
@@ -3174,8 +3393,8 @@
    "Geneviève Hervé"
   ],
   "cast": [
-   "Paolo Biotti Natoli",
-   "Samantha Sanson"
+   "Samantha Sanson",
+   "Paolo Biotti Natoli"
   ],
   "country": [
    "France"
@@ -3185,7 +3404,7 @@
   ],
   "date": "2027-01-01",
   "year": 2027,
-  "lastUpdated": "2026-12-31T09:25:25+00:00",
+  "lastUpdated": "2027-01-01T09:46:23+00:00",
   "sourceUrl": "https://www.wikidata.org/wiki/Q143194504"
  },
  {
@@ -3204,15 +3423,15 @@
   "country": [
    "United Kingdom",
    "France",
-   "Republic of Ireland",
-   "Norway"
+   "Norway",
+   "Republic of Ireland"
   ],
   "language": [
    "English"
   ],
   "date": "2027-01-01",
   "year": 2027,
-  "lastUpdated": "2026-12-31T09:25:25+00:00",
+  "lastUpdated": "2027-01-01T09:46:23+00:00",
   "sourceUrl": "https://en.wikipedia.org/wiki/If_Love_Should_Die"
  },
  {
@@ -3229,14 +3448,14 @@
    "Özcan Alper"
   ],
   "cast": [
+   "Şifanur Gül",
    "Fikret Kuşkan",
    "Taner Birsel",
    "Ayça Bingöl",
    "Cem Yiğit Üzümoğlu",
    "Ozan Çelik",
    "Baran Bölükbaşı",
-   "Serra Arıtürk",
-   "Şifanur Gül"
+   "Serra Arıtürk"
   ],
   "country": [
    "Turkey"
@@ -3247,7 +3466,7 @@
   ],
   "date": "2027-01-01",
   "year": 2027,
-  "lastUpdated": "2026-12-31T09:25:25+00:00",
+  "lastUpdated": "2027-01-01T09:46:23+00:00",
   "sourceUrl": "https://www.wikidata.org/wiki/Q143301339"
  },
  {
@@ -3264,11 +3483,11 @@
    "Pierre Salvadori"
   ],
   "cast": [
-   "Gilles Lellouche",
-   "Vimala Pons",
-   "Pio Marmaï",
    "Anaïs Demoustier",
+   "Gilles Lellouche",
+   "Pio Marmaï",
    "Gustave de Kervern",
+   "Vimala Pons",
    "Madeleine Baudot"
   ],
   "country": [
@@ -3280,7 +3499,7 @@
   ],
   "date": "2026-12-31",
   "year": 2026,
-  "lastUpdated": "2026-12-31T09:25:25+00:00",
+  "lastUpdated": "2027-01-01T09:46:23+00:00",
   "sourceUrl": "https://en.wikipedia.org/wiki/The_Electric_Kiss"
  },
  {
@@ -3298,13 +3517,13 @@
    "Denis Tarasov"
   ],
   "cast": [
-   "Vitalii Kozlovskyi",
-   "Lesia Samaieva",
    "Olga Sumska",
    "Ruslan Senichkin",
    "Vitaliy Borysyuk",
    "Andrii Isaienko",
    "Viktor Zhdanov",
+   "Vitalii Kozlovskyi",
+   "Lesia Samaieva",
    "Vitaliy Saliy",
    "Kateryna Fain"
   ],
@@ -3316,7 +3535,7 @@
   ],
   "date": "2026-12-31",
   "year": 2026,
-  "lastUpdated": "2026-12-31T09:25:25+00:00",
+  "lastUpdated": "2027-01-01T09:46:23+00:00",
   "sourceUrl": "https://www.wikidata.org/wiki/Q142166614"
  },
  {
@@ -3335,7 +3554,7 @@
   ],
   "date": "2026-12-31",
   "year": 2026,
-  "lastUpdated": "2026-12-31T09:25:25+00:00",
+  "lastUpdated": "2027-01-01T09:46:23+00:00",
   "sourceUrl": "https://www.wikidata.org/wiki/Q141479967"
  },
  {
@@ -3345,9 +3564,9 @@
   "title": "Mission Cross 2",
   "description": "2026 South Korean movie",
   "cast": [
-   "Yum Jung-ah",
    "Hwang Jung-min",
    "Jeong Man-sik",
+   "Yum Jung-ah",
    "Cha Rae-hyung"
   ],
   "country": [
@@ -3358,7 +3577,7 @@
   ],
   "date": "2026-12-25",
   "year": 2026,
-  "lastUpdated": "2026-12-31T09:25:25+00:00",
+  "lastUpdated": "2027-01-01T09:46:23+00:00",
   "sourceUrl": "https://en.wikipedia.org/wiki/Mission:_Cross_2",
   "article": "https://en.wikipedia.org/wiki/Mission:_Cross_2"
  },
@@ -3378,7 +3597,7 @@
   ],
   "date": "2026-12-25",
   "year": 2026,
-  "lastUpdated": "2026-12-31T09:25:25+00:00",
+  "lastUpdated": "2027-01-01T09:46:23+00:00",
   "sourceUrl": "https://www.wikidata.org/wiki/Q137761539"
  },
  {
@@ -3390,7 +3609,7 @@
   "article": "https://en.wikipedia.org/wiki/Star_Wars:_Gobaith_Newydd",
   "date": "2026-12-25",
   "year": 2026,
-  "lastUpdated": "2026-12-31T09:25:25+00:00",
+  "lastUpdated": "2027-01-01T09:46:23+00:00",
   "sourceUrl": "https://en.wikipedia.org/wiki/Star_Wars:_Gobaith_Newydd",
   "language": [
    "Welsh"
@@ -3413,8 +3632,8 @@
   "cast": [
    "Michael Shannon",
    "David Krumholtz",
-   "Isabel May",
-   "David Corenswet"
+   "David Corenswet",
+   "Isabel May"
   ],
   "country": [
    "United States"
@@ -3424,7 +3643,7 @@
   ],
   "date": "2026-12-25",
   "year": 2026,
-  "lastUpdated": "2026-12-31T09:25:25+00:00",
+  "lastUpdated": "2027-01-01T09:46:23+00:00",
   "sourceUrl": "https://en.wikipedia.org/wiki/Mr._Irrelevant_(film)"
  },
  {
@@ -3439,11 +3658,11 @@
   ],
   "cast": [
    "Shah Rukh Khan",
-   "Deepika Padukone",
    "Abhishek Bachchan",
-   "Jackie Shroff",
-   "Anil Kapoor",
+   "Deepika Padukone",
    "Arshad Warsi",
+   "Anil Kapoor",
+   "Jackie Shroff",
    "Rani Mukerji"
   ],
   "country": [
@@ -3454,7 +3673,7 @@
   ],
   "date": "2026-12-24",
   "year": 2026,
-  "lastUpdated": "2026-12-31T09:25:25+00:00",
+  "lastUpdated": "2027-01-01T09:46:23+00:00",
   "sourceUrl": "https://en.wikipedia.org/wiki/King_(2026_film)"
  },
  {
@@ -3471,7 +3690,7 @@
   ],
   "date": "2026-12-24",
   "year": 2026,
-  "lastUpdated": "2026-12-31T09:25:25+00:00",
+  "lastUpdated": "2027-01-01T09:46:23+00:00",
   "sourceUrl": "https://www.wikidata.org/wiki/Q142240978"
  },
  {
@@ -3490,7 +3709,7 @@
   ],
   "date": "2026-12-24",
   "year": 2026,
-  "lastUpdated": "2026-12-31T09:25:25+00:00",
+  "lastUpdated": "2027-01-01T09:46:23+00:00",
   "sourceUrl": "https://www.wikidata.org/wiki/Q138497906",
   "description": "2026 Indonesian film by Affandi Abdul Rachman"
  },
@@ -3522,7 +3741,7 @@
   ],
   "date": "2026-12-24",
   "year": 2026,
-  "lastUpdated": "2026-12-31T09:25:25+00:00",
+  "lastUpdated": "2027-01-01T09:46:23+00:00",
   "sourceUrl": "https://en.wikipedia.org/wiki/Athimanoharam"
  },
  {
@@ -3538,17 +3757,17 @@
    "Kryštof Hádek",
    "Tatiana Pauhofová",
    "Ondřej Sokol",
-   "David Švehlík",
-   "Tomáš Bambušek",
    "Vladimír Javorský",
-   "Lucie Ducháčková",
-   "Jan Jankovský",
-   "Martin Kubačák",
    "Leoš Noha",
    "Michal Isteník",
    "Gregor Hološka",
    "Vojtěch Franců",
-   "Martin Finger"
+   "Lucie Ducháčková",
+   "David Švehlík",
+   "Martin Finger",
+   "Tomáš Bambušek",
+   "Jan Jankovský",
+   "Martin Kubačák"
   ],
   "country": [
    "Czech Republic"
@@ -3558,7 +3777,7 @@
   ],
   "date": "2026-12-24",
   "year": 2026,
-  "lastUpdated": "2026-12-31T09:25:25+00:00",
+  "lastUpdated": "2027-01-01T09:46:23+00:00",
   "sourceUrl": "https://www.wikidata.org/wiki/Q141308941"
  },
  {
@@ -3581,7 +3800,7 @@
   ],
   "date": "2026-12-24",
   "year": 2026,
-  "lastUpdated": "2026-12-31T09:25:25+00:00",
+  "lastUpdated": "2027-01-01T09:46:23+00:00",
   "sourceUrl": "https://www.wikidata.org/wiki/Q143164094"
  },
  {
@@ -3600,23 +3819,23 @@
   ],
   "cast": [
    "Danny DeVito",
-   "Karen Gillan",
    "Bebe Neuwirth",
+   "Karen Gillan",
    "Marin Hinkle",
+   "Nick Jonas",
    "Lamorne Morris",
    "Jack Black",
-   "Nick Jonas",
    "Alex Wolff",
    "Burn Gorman",
-   "Nasim Pedrad",
    "Kevin Hart",
-   "Rhys Darby",
    "Dan Hildebrand",
    "Awkwafina",
    "Ser'Darius Blain",
    "Brittany O'Grady",
+   "Nasim Pedrad",
    "Morgan Turner",
-   "Madison Iseman"
+   "Madison Iseman",
+   "Rhys Darby"
   ],
   "country": [
    "United States"
@@ -3626,7 +3845,7 @@
   ],
   "date": "2026-12-23",
   "year": 2026,
-  "lastUpdated": "2026-12-31T09:25:25+00:00",
+  "lastUpdated": "2027-01-01T09:46:23+00:00",
   "sourceUrl": "https://en.wikipedia.org/wiki/Jumanji:_Open_World"
  },
  {
@@ -3649,7 +3868,7 @@
   ],
   "date": "2026-12-22",
   "year": 2026,
-  "lastUpdated": "2026-12-31T09:25:25+00:00",
+  "lastUpdated": "2027-01-01T09:46:23+00:00",
   "sourceUrl": "https://www.wikidata.org/wiki/Q143164054"
  },
  {
@@ -3672,7 +3891,7 @@
   ],
   "date": "2026-12-17",
   "year": 2026,
-  "lastUpdated": "2026-12-31T09:25:25+00:00",
+  "lastUpdated": "2027-01-01T09:46:23+00:00",
   "sourceUrl": "https://www.wikidata.org/wiki/Q140482918"
  },
  {
@@ -3692,7 +3911,7 @@
   ],
   "date": "2026-12-17",
   "year": 2026,
-  "lastUpdated": "2026-12-31T09:25:25+00:00",
+  "lastUpdated": "2027-01-01T09:46:23+00:00",
   "sourceUrl": "https://www.wikidata.org/wiki/Q142711387"
  },
  {
@@ -3716,7 +3935,7 @@
   ],
   "date": "2026-12-17",
   "year": 2026,
-  "lastUpdated": "2026-12-31T09:25:25+00:00",
+  "lastUpdated": "2027-01-01T09:46:23+00:00",
   "sourceUrl": "https://www.wikidata.org/wiki/Q141604084"
  },
  {
@@ -3726,9 +3945,9 @@
   "title": "Tummy Tom 3: Look Who's Visiting Tummy Tom",
   "description": "2026 Dutch film directed by Joost van den Bosch, Erik Verkerk and Digna van der Put",
   "director": [
-   "Digna van der Put",
    "Erik Verkerk",
-   "Joost van den Bosch"
+   "Joost van den Bosch",
+   "Digna van der Put"
   ],
   "cast": [
    "Jan Decleir",
@@ -3742,7 +3961,7 @@
   ],
   "date": "2026-12-16",
   "year": 2026,
-  "lastUpdated": "2026-12-31T09:25:25+00:00",
+  "lastUpdated": "2027-01-01T09:46:23+00:00",
   "sourceUrl": "https://www.wikidata.org/wiki/Q142552400"
  },
  {
@@ -3760,13 +3979,13 @@
   "cast": [
    "Camélia Jordana",
    "Slimane Dazi",
+   "Sofiane Saidi",
    "Liah O'Prey",
-   "Nabil Djedouani",
-   "Sofiane Saidi"
+   "Nabil Djedouani"
   ],
   "date": "2026-12-16",
   "year": 2026,
-  "lastUpdated": "2026-12-31T09:25:25+00:00",
+  "lastUpdated": "2027-01-01T09:46:23+00:00",
   "sourceUrl": "https://www.wikidata.org/wiki/Q142394660"
  },
  {
@@ -3787,28 +4006,28 @@
   ],
   "cast": [
    "Sandra Hüller",
-   "Chris Hemsworth",
-   "Kathryn Newton",
-   "Chris Evans",
    "Owen Wilson",
    "Robert Downey Jr.",
    "Ian McKellen",
+   "Chris Hemsworth",
+   "Kathryn Newton",
+   "Chris Evans",
+   "Kelsey Grammer",
    "Hailee Steinfeld",
    "Rebecca Romijn",
    "Channing Tatum",
    "Sebastian Stan",
-   "Kelsey Grammer",
+   "James Marsden",
    "Alan Cumming",
+   "Tenoch Huerta",
+   "Wyatt Russell",
    "India Rose Hemsworth",
    "Alex Livinalli",
-   "James Marsden",
-   "Wyatt Russell",
-   "Tenoch Huerta",
    "Ebon Moss-Bachrach",
    "Winston Duke",
+   "Lewis Pullman",
    "Mabel Cadena",
-   "Danny Ramirez",
-   "Lewis Pullman"
+   "Danny Ramirez"
   ],
   "country": [
    "United States"
@@ -3819,7 +4038,7 @@
   "article": "https://en.wikipedia.org/wiki/Avengers:_Doomsday",
   "date": "2026-12-14",
   "year": 2026,
-  "lastUpdated": "2026-12-31T09:25:25+00:00",
+  "lastUpdated": "2027-01-01T09:46:23+00:00",
   "sourceUrl": "https://en.wikipedia.org/wiki/Avengers:_Doomsday"
  },
  {
@@ -3830,7 +4049,7 @@
   "description": "2026 short film directed by Răzvan Bucșoiu",
   "date": "2026-12-13",
   "year": 2026,
-  "lastUpdated": "2026-12-31T09:25:25+00:00",
+  "lastUpdated": "2027-01-01T09:46:23+00:00",
   "sourceUrl": "https://www.wikidata.org/wiki/Q142534210"
  },
  {
@@ -3846,10 +4065,10 @@
    "Eva Leysen"
   ],
   "cast": [
-   "Steef Cuijpers",
    "Britt Dekker",
-   "Rein van Duivenboden",
+   "Steef Cuijpers",
    "Maaike Martens",
+   "Rein van Duivenboden",
    "Gioia Parijs"
   ],
   "country": [
@@ -3860,7 +4079,7 @@
   ],
   "date": "2026-12-12",
   "year": 2026,
-  "lastUpdated": "2026-12-31T09:25:25+00:00",
+  "lastUpdated": "2027-01-01T09:46:23+00:00",
   "sourceUrl": "https://www.wikidata.org/wiki/Q139647900"
  },
  {
@@ -3879,14 +4098,14 @@
   "cast": [
    "Ed O'Neill",
    "Cameron Diaz",
-   "Mark Duplass",
    "Rob Corddry",
-   "K Callan",
-   "Sam Richardson",
-   "Danielle Brooks",
    "Ben Schwartz",
-   "Rhenzy Feliz",
-   "Ayden Mayeri"
+   "K Callan",
+   "Danielle Brooks",
+   "Mark Duplass",
+   "Sam Richardson",
+   "Ayden Mayeri",
+   "Rhenzy Feliz"
   ],
   "country": [
    "United States"
@@ -3896,7 +4115,7 @@
   ],
   "date": "2026-12-11",
   "year": 2026,
-  "lastUpdated": "2026-12-31T09:25:25+00:00",
+  "lastUpdated": "2027-01-01T09:46:23+00:00",
   "sourceUrl": "https://en.wikipedia.org/wiki/Bad_Day_(2026_film)"
  },
  {
@@ -3907,25 +4126,25 @@
   "description": "2026 film directed by Arie Esiri and Chuko Esiri",
   "article": "https://en.wikipedia.org/wiki/Clarissa_(2026_film)",
   "genre": [
-   "historical film",
-   "drama film"
+   "drama film",
+   "historical film"
   ],
   "director": [
-   "Arie Esiri",
-   "Chuko Esiri"
+   "Chuko Esiri",
+   "Arie Esiri"
   ],
   "cast": [
-   "Danny Sapani",
-   "Joke Silva",
+   "David Oyelowo",
    "Ayo Edebiri",
+   "Toheeb Jimoh",
+   "Jude Akuwudike",
+   "Joke Silva",
+   "Danny Sapani",
+   "Modesinuola Ogundiwin",
    "India Amarteifio",
    "Joy Sunday",
-   "Modesinuola Ogundiwin",
-   "Toheeb Jimoh",
-   "David Oyelowo",
-   "Sophie Okonedo",
    "Nikki Amuka-Bird",
-   "Jude Akuwudike"
+   "Sophie Okonedo"
   ],
   "country": [
    "United States"
@@ -3935,7 +4154,7 @@
   ],
   "date": "2026-12-11",
   "year": 2026,
-  "lastUpdated": "2026-12-31T09:25:25+00:00",
+  "lastUpdated": "2027-01-01T09:46:23+00:00",
   "sourceUrl": "https://en.wikipedia.org/wiki/Clarissa_(2026_film)"
  },
  {
@@ -3964,7 +4183,7 @@
   ],
   "date": "2026-12-11",
   "year": 2026,
-  "lastUpdated": "2026-12-31T09:25:25+00:00",
+  "lastUpdated": "2027-01-01T09:46:23+00:00",
   "sourceUrl": "https://www.wikidata.org/wiki/Q142566422"
  },
  {
@@ -3982,7 +4201,7 @@
   ],
   "date": "2026-12-11",
   "year": 2026,
-  "lastUpdated": "2026-12-31T09:25:25+00:00",
+  "lastUpdated": "2027-01-01T09:46:23+00:00",
   "sourceUrl": "https://en.wikipedia.org/wiki/The_Apothecary_Diaries:_The_Late_Lady%27s_Treasure"
  },
  {
@@ -4014,7 +4233,7 @@
   ],
   "date": "2026-12-10",
   "year": 2026,
-  "lastUpdated": "2026-12-31T09:25:25+00:00",
+  "lastUpdated": "2027-01-01T09:46:23+00:00",
   "sourceUrl": "https://en.wikipedia.org/wiki/April_X"
  },
  {
@@ -4035,16 +4254,16 @@
   "cast": [
    "Cécile de France",
    "Charlotte Gainsbourg",
-   "Marc Barbé",
-   "Florence Loiret Caille",
-   "Grégory Gadebois",
    "Xavier Robic",
    "Émilie Gavois-Kahn",
-   "Sarah Suco",
+   "Lauriane Escaffre",
    "Farida Ouchani",
    "François Pérache",
-   "Yvonnick Muller",
-   "Lauriane Escaffre"
+   "Florence Loiret Caille",
+   "Grégory Gadebois",
+   "Marc Barbé",
+   "Sarah Suco",
+   "Yvonnick Muller"
   ],
   "country": [
    "France"
@@ -4054,7 +4273,7 @@
   ],
   "date": "2026-12-10",
   "year": 2026,
-  "lastUpdated": "2026-12-31T09:25:25+00:00",
+  "lastUpdated": "2027-01-01T09:46:23+00:00",
   "sourceUrl": "https://en.wikipedia.org/wiki/Women_on_Trial_(2026_film)"
  },
  {
@@ -4079,7 +4298,7 @@
   ],
   "date": "2026-12-10",
   "year": 2026,
-  "lastUpdated": "2026-12-31T09:25:25+00:00",
+  "lastUpdated": "2027-01-01T09:46:23+00:00",
   "sourceUrl": "https://www.wikidata.org/wiki/Q142381378"
  },
  {
@@ -4095,11 +4314,11 @@
   "cast": [
    "Zlatko Burić",
    "Elina Löwensohn",
-   "Vicente Romero Sánchez",
    "Tracy Gotoas",
-   "Lily Taïeb",
    "Helena Zengel",
-   "Sandra Guldberg Kampp"
+   "Lily Taïeb",
+   "Sandra Guldberg Kampp",
+   "Vicente Romero Sánchez"
   ],
   "country": [
    "Germany"
@@ -4109,7 +4328,7 @@
   ],
   "date": "2026-12-10",
   "year": 2026,
-  "lastUpdated": "2026-12-31T09:25:25+00:00",
+  "lastUpdated": "2027-01-01T09:46:23+00:00",
   "sourceUrl": "https://en.wikipedia.org/wiki/Bloody_Tennis"
  },
  {
@@ -4132,7 +4351,7 @@
   ],
   "date": "2026-12-10",
   "year": 2026,
-  "lastUpdated": "2026-12-31T09:25:25+00:00",
+  "lastUpdated": "2027-01-01T09:46:23+00:00",
   "sourceUrl": "https://www.wikidata.org/wiki/Q137919790"
  },
  {
@@ -4156,7 +4375,7 @@
   ],
   "date": "2026-12-10",
   "year": 2026,
-  "lastUpdated": "2026-12-31T09:25:25+00:00",
+  "lastUpdated": "2027-01-01T09:46:23+00:00",
   "sourceUrl": "https://www.wikidata.org/wiki/Q141800909"
  },
  {
@@ -4170,19 +4389,19 @@
    "Maria Bäck"
   ],
   "cast": [
-   "Anders Danielsen Lie",
    "Kathrine Thorborg Johansen",
    "Noemi Carbone Mannov",
+   "Anders Danielsen Lie",
    "Angeliki Papoulia"
   ],
   "country": [
    "Greece",
-   "Denmark",
-   "Sweden"
+   "Sweden",
+   "Denmark"
   ],
   "date": "2026-12-10",
   "year": 2026,
-  "lastUpdated": "2026-12-31T09:25:25+00:00",
+  "lastUpdated": "2027-01-01T09:46:23+00:00",
   "sourceUrl": "https://en.wikipedia.org/wiki/Brave_New_Love"
  },
  {
@@ -4193,8 +4412,8 @@
   "description": "2026 anime film directed by Yukihiro Miyamoto",
   "article": "https://en.wikipedia.org/wiki/Puella_Magi_Madoka_Magica:_Walpurgisnacht:_Rising",
   "genre": [
-   "magical girl anime and manga",
-   "dark fantasy"
+   "dark fantasy",
+   "magical girl anime and manga"
   ],
   "director": [
    "Yukihiro Miyamoto",
@@ -4208,7 +4427,7 @@
   ],
   "date": "2026-12-10",
   "year": 2026,
-  "lastUpdated": "2026-12-31T09:25:25+00:00",
+  "lastUpdated": "2027-01-01T09:46:23+00:00",
   "sourceUrl": "https://en.wikipedia.org/wiki/Puella_Magi_Madoka_Magica:_Walpurgisnacht:_Rising"
  },
  {
@@ -4226,13 +4445,13 @@
    "Christophe Honoré"
   ],
   "cast": [
+   "Adèle Exarchopoulos",
    "Alban Lenoir",
    "Vincent Lacoste",
-   "Adèle Exarchopoulos",
-   "Victoire Du Bois",
    "Myriem Akheddiou",
    "Paul Kircher",
    "Ji-min Park",
+   "Victoire Du Bois",
    "Noée Abita",
    "Nadia Tereszkiewicz"
   ],
@@ -4244,7 +4463,7 @@
   ],
   "date": "2026-12-09",
   "year": 2026,
-  "lastUpdated": "2026-12-31T09:25:25+00:00",
+  "lastUpdated": "2027-01-01T09:46:23+00:00",
   "sourceUrl": "https://en.wikipedia.org/wiki/Orange-Flavoured_Wedding"
  },
  {
@@ -4255,27 +4474,27 @@
   "description": "2025 film directed by Kirk Jones",
   "article": "https://en.wikipedia.org/wiki/I_Swear_(film)",
   "genre": [
-   "biographical film",
-   "comedy drama"
+   "comedy drama",
+   "biographical film"
   ],
   "director": [
    "Kirk Jones"
   ],
   "cast": [
-   "Shirley Henderson",
    "Peter Mullan",
-   "Maxine Peake",
+   "Shirley Henderson",
    "Ron Donachie",
+   "Maxine Peake",
    "Leah MacRae",
    "Sanjeev Kohli",
    "Taqi Nazeer",
-   "John Davidson",
-   "Steven Cree",
-   "Emma Hartley Miller",
    "Robert Aramayo",
+   "Emma Hartley Miller",
+   "John Davidson",
+   "David Carlyle",
+   "Steven Cree",
    "Christina Modestou",
    "Ellie MacDowall",
-   "David Carlyle",
    "Holly Howden Gilchrist"
   ],
   "country": [
@@ -4286,7 +4505,7 @@
   ],
   "date": "2026-12-09",
   "year": 2026,
-  "lastUpdated": "2026-12-31T09:25:25+00:00",
+  "lastUpdated": "2027-01-01T09:46:23+00:00",
   "sourceUrl": "https://en.wikipedia.org/wiki/I_Swear_(film)"
  },
  {
@@ -4303,17 +4522,17 @@
    "David Cocheret"
   ],
   "cast": [
-   "Annick Boer",
-   "Victoria Koblenko",
-   "Kees Boot",
    "Birgit Schuurman",
-   "Jörgen Raymann",
-   "Nicolette van Dam",
+   "Kees Boot",
+   "Carolina Dijkhuizen",
    "Nick Golterman",
    "Juvat Westendorp",
    "Djamila",
    "Martin van Waardenberg",
-   "Carolina Dijkhuizen"
+   "Annick Boer",
+   "Victoria Koblenko",
+   "Jörgen Raymann",
+   "Nicolette van Dam"
   ],
   "country": [
    "Netherlands"
@@ -4323,7 +4542,7 @@
   ],
   "date": "2026-12-09",
   "year": 2026,
-  "lastUpdated": "2026-12-31T09:25:25+00:00",
+  "lastUpdated": "2027-01-01T09:46:23+00:00",
   "sourceUrl": "https://www.wikidata.org/wiki/Q142208293"
  },
  {
@@ -4339,14 +4558,14 @@
    "Lucio Messercola"
   ],
   "cast": [
-   "Porgy Franssen",
-   "John Buijsman",
    "Tineke Schouten",
+   "John Buijsman",
+   "Porgy Franssen",
    "Juvat Westendorp",
-   "Kiefer Zwart",
    "Martien Meiland",
    "Erica Renkema",
    "Sophie Bouquet",
+   "Kiefer Zwart",
    "Bertrie Wierenga"
   ],
   "country": [
@@ -4357,7 +4576,7 @@
   ],
   "date": "2026-12-08",
   "year": 2026,
-  "lastUpdated": "2026-12-31T09:25:25+00:00",
+  "lastUpdated": "2027-01-01T09:46:23+00:00",
   "sourceUrl": "https://www.wikidata.org/wiki/Q136802410"
  },
  {
@@ -4367,9 +4586,9 @@
   "title": "Tranny Jackass",
   "description": "2026 film directed by Rhyme Kickflip",
   "genre": [
-   "comedy film",
    "documentary film",
-   "action film"
+   "action film",
+   "comedy film"
   ],
   "country": [
    "United States"
@@ -4379,7 +4598,7 @@
   ],
   "date": "2026-12-08",
   "year": 2026,
-  "lastUpdated": "2026-12-31T09:25:25+00:00",
+  "lastUpdated": "2027-01-01T09:46:23+00:00",
   "sourceUrl": "https://en.wikipedia.org/wiki/Tranny_Jackass",
   "article": "https://en.wikipedia.org/wiki/Tranny_Jackass"
  },
@@ -4398,19 +4617,19 @@
   "cast": [
    "Jandino Asporaat",
    "Glenn Helder",
-   "Marit van Bohemen",
-   "Najib Amhali",
-   "Jochem Myjer",
-   "Jörgen Raymann",
-   "Kees Hulst",
-   "Mounira Hadj Mansour",
-   "Peter Heerschop",
    "Sjaak",
    "Steven Brunswijk",
+   "Imanuelle Grives",
+   "Najib Amhali",
+   "Jochem Myjer",
+   "Marit van Bohemen",
+   "Jörgen Raymann",
+   "Dave Roelvink",
    "Appie Mussa",
    "Charlotte Kloosterman",
-   "Imanuelle Grives",
-   "Dave Roelvink",
+   "Peter Heerschop",
+   "Kees Hulst",
+   "Mounira Hadj Mansour",
    "Yasmin Karssing",
    "Sander de Kramer",
    "Koen Pieter van Dijk",
@@ -4424,7 +4643,7 @@
   ],
   "date": "2026-12-07",
   "year": 2026,
-  "lastUpdated": "2026-12-31T09:25:25+00:00",
+  "lastUpdated": "2027-01-01T09:46:23+00:00",
   "sourceUrl": "https://www.wikidata.org/wiki/Q141858891"
  },
  {
@@ -4445,7 +4664,7 @@
   ],
   "date": "2026-12-06",
   "year": 2026,
-  "lastUpdated": "2026-12-31T09:25:25+00:00",
+  "lastUpdated": "2027-01-01T09:46:23+00:00",
   "sourceUrl": "https://en.wikipedia.org/wiki/Governor_(film)"
  },
  {
@@ -4463,12 +4682,12 @@
    "Cathy Yan"
   ],
   "cast": [
+   "Daniel Brühl",
    "Catherine Zeta-Jones",
    "Zach Galifianakis",
-   "Daniel Brühl",
    "Sterling K. Brown",
-   "Jenna Ortega",
-   "Da'Vine Joy Randolph"
+   "Da'Vine Joy Randolph",
+   "Jenna Ortega"
   ],
   "country": [
    "United States"
@@ -4478,7 +4697,7 @@
   ],
   "date": "2026-12-04",
   "year": 2026,
-  "lastUpdated": "2026-12-31T09:25:25+00:00",
+  "lastUpdated": "2027-01-01T09:46:23+00:00",
   "sourceUrl": "https://en.wikipedia.org/wiki/The_Gallerist_(film)"
  },
  {
@@ -4496,7 +4715,7 @@
   ],
   "date": "2026-12-04",
   "year": 2026,
-  "lastUpdated": "2026-12-31T09:25:25+00:00",
+  "lastUpdated": "2027-01-01T09:46:23+00:00",
   "sourceUrl": "https://en.wikipedia.org/wiki/Diary_of_a_Wimpy_Kid_Christmas:_The_Getaway"
  },
  {
@@ -4517,7 +4736,7 @@
   ],
   "date": "2026-12-04",
   "year": 2026,
-  "lastUpdated": "2026-12-31T09:25:25+00:00",
+  "lastUpdated": "2027-01-01T09:46:23+00:00",
   "sourceUrl": "https://en.wikipedia.org/wiki/Ped_Chalta_Hai"
  },
  {
@@ -4526,7 +4745,7 @@
   "added": "2026-12-15T04:04:23+00:00",
   "title": "3 Monkeys",
   "description": "2026 film directed by Abbas–Mustan",
-  "article": "https://en.wikipedia.org/wiki/3_Monkeys_(2026_film)",
+  "article": "https://en.wikipedia.org/wiki/3_Monkeys_(unreleased_film)",
   "genre": [
    "heist film",
    "thriller film"
@@ -4536,10 +4755,10 @@
   ],
   "cast": [
    "Arjun Rampal",
-   "Ivan Sylvester Rodrigues",
-   "Priya Prakash Varrier",
+   "Tunisha Sharma",
    "Vishal Jethwa",
-   "Tunisha Sharma"
+   "Ivan Sylvester Rodrigues",
+   "Priya Prakash Varrier"
   ],
   "country": [
    "India"
@@ -4549,8 +4768,8 @@
   ],
   "date": "2026-12-04",
   "year": 2026,
-  "lastUpdated": "2026-12-31T09:25:25+00:00",
-  "sourceUrl": "https://en.wikipedia.org/wiki/3_Monkeys_(2026_film)"
+  "lastUpdated": "2027-01-01T09:46:23+00:00",
+  "sourceUrl": "https://en.wikipedia.org/wiki/3_Monkeys_(unreleased_film)"
  },
  {
   "id": "Q139665861",
@@ -4599,10 +4818,10 @@
   "cast": [
    "Siddarth Jadhav",
    "Randeep Hooda",
-   "Mohammed Zeeshan Ayyub",
+   "Ishteyak Khan",
    "Anant Joshi",
    "Shraddha Kapoor",
-   "Ishteyak Khan"
+   "Mohammed Zeeshan Ayyub"
   ],
   "country": [
    "India"
@@ -4612,7 +4831,7 @@
   ],
   "date": "2026-12-04",
   "year": 2026,
-  "lastUpdated": "2026-12-31T09:25:25+00:00",
+  "lastUpdated": "2027-01-01T09:46:23+00:00",
   "sourceUrl": "https://en.wikipedia.org/wiki/Eetha"
  },
  {
@@ -4642,7 +4861,7 @@
   ],
   "date": "2026-12-04",
   "year": 2026,
-  "lastUpdated": "2026-12-31T09:25:25+00:00",
+  "lastUpdated": "2027-01-01T09:46:23+00:00",
   "sourceUrl": "https://en.wikipedia.org/wiki/Above_the_Below"
  },
  {
@@ -4654,21 +4873,21 @@
    "comedy film"
   ],
   "cast": [
-   "Gülse Birsel",
    "Demet Evgâr",
+   "Şevket Çoruh",
+   "Fatih Artman",
+   "Ünal Yeter",
+   "Su Kutlu",
+   "Erdal Cindoruk",
+   "Engin Günaydın",
+   "Gülse Birsel",
+   "Deniz Hamzaoğlu",
    "Erdal Özyağcılar",
    "Ayta Sözeri",
    "Kadir Cermik",
-   "Deniz Hamzaoğlu",
-   "Fatih Artman",
-   "Ünal Yeter",
-   "Şevket Çoruh",
    "Devin Özgür Çınar",
    "Devrim Yakut",
-   "Derya Karadaş",
-   "Su Kutlu",
-   "Erdal Cindoruk",
-   "Engin Günaydın"
+   "Derya Karadaş"
   ],
   "country": [
    "Turkey"
@@ -4678,7 +4897,7 @@
   ],
   "date": "2026-12-04",
   "year": 2026,
-  "lastUpdated": "2026-12-31T09:25:25+00:00",
+  "lastUpdated": "2027-01-01T09:46:23+00:00",
   "sourceUrl": "https://en.wikipedia.org/wiki/2_Aile_Aras%C4%B1nda",
   "description": "2026 Turkish film",
   "director": [
@@ -4697,11 +4916,11 @@
   ],
   "cast": [
    "Shin'ya Arino",
+   "Taisuke Niihara",
    "Reo Matsumoto",
    "Runa Nakashima",
    "Masaki Hashimoto",
-   "Rinka Kumada",
-   "Taisuke Niihara"
+   "Rinka Kumada"
   ],
   "country": [
    "Japan"
@@ -4711,7 +4930,7 @@
   ],
   "date": "2026-12-04",
   "year": 2026,
-  "lastUpdated": "2026-12-31T09:25:25+00:00",
+  "lastUpdated": "2027-01-01T09:46:23+00:00",
   "sourceUrl": "https://www.wikidata.org/wiki/Q141948137"
  },
  {
@@ -4725,7 +4944,7 @@
   ],
   "date": "2026-12-04",
   "year": 2026,
-  "lastUpdated": "2026-12-31T09:25:25+00:00",
+  "lastUpdated": "2027-01-01T09:46:23+00:00",
   "sourceUrl": "https://www.wikidata.org/wiki/Q142409635"
  },
  {
@@ -4756,7 +4975,7 @@
   ],
   "date": "2026-12-04",
   "year": 2026,
-  "lastUpdated": "2026-12-31T09:25:25+00:00",
+  "lastUpdated": "2027-01-01T09:46:23+00:00",
   "sourceUrl": "https://en.wikipedia.org/wiki/Maatrubhumi:_May_War_Rest_in_Peace"
  },
  {
@@ -4769,13 +4988,13 @@
    "Mukunda Michael Dewil"
   ],
   "cast": [
-   "Ryan Phillippe",
-   "Kate Beckinsale"
+   "Kate Beckinsale",
+   "Ryan Phillippe"
   ],
   "article": "https://en.wikipedia.org/wiki/The_Patient_(film)",
   "date": "2026-12-04",
   "year": 2026,
-  "lastUpdated": "2026-12-31T09:25:25+00:00",
+  "lastUpdated": "2027-01-01T09:46:23+00:00",
   "sourceUrl": "https://en.wikipedia.org/wiki/The_Patient_(film)",
   "country": [
    "United States"
@@ -4792,9 +5011,9 @@
    "drama film"
   ],
   "cast": [
-   "Thiruveer",
    "Renu Desai",
-   "Nivetha Tharseth"
+   "Nivetha Tharseth",
+   "Thiruveer"
   ],
   "country": [
    "India"
@@ -4804,7 +5023,7 @@
   ],
   "date": "2026-12-04",
   "year": 2026,
-  "lastUpdated": "2026-12-31T09:25:25+00:00",
+  "lastUpdated": "2027-01-01T09:46:23+00:00",
   "sourceUrl": "https://en.wikipedia.org/wiki/Srimathi"
  },
  {
@@ -4822,11 +5041,11 @@
    "Tommy Wirkola"
   ],
   "cast": [
-   "Joe Pantoliano",
    "Kristen Bell",
+   "Joe Pantoliano",
    "Jared Harris",
-   "Daniela Melchior",
    "Andrew Bachelor",
+   "Daniela Melchior",
    "Maxwell Jacob Friedman"
   ],
   "country": [
@@ -4837,7 +5056,7 @@
   ],
   "date": "2026-12-03",
   "year": 2026,
-  "lastUpdated": "2026-12-31T09:25:25+00:00",
+  "lastUpdated": "2027-01-01T09:46:23+00:00",
   "sourceUrl": "https://en.wikipedia.org/wiki/Violent_Night_2"
  },
  {
@@ -4863,7 +5082,7 @@
   ],
   "date": "2026-12-03",
   "year": 2026,
-  "lastUpdated": "2026-12-31T09:25:25+00:00",
+  "lastUpdated": "2027-01-01T09:46:23+00:00",
   "sourceUrl": "https://www.wikidata.org/wiki/Q142350694"
  },
  {
@@ -4893,7 +5112,7 @@
   ],
   "date": "2026-12-03",
   "year": 2026,
-  "lastUpdated": "2026-12-31T09:25:25+00:00",
+  "lastUpdated": "2027-01-01T09:46:23+00:00",
   "sourceUrl": "https://en.wikipedia.org/wiki/The_Astronaut_(2025_film)"
  },
  {
@@ -4909,8 +5128,8 @@
    "Evgeny Afineevsky"
   ],
   "country": [
-   "Ukraine",
    "United Kingdom",
+   "Ukraine",
    "United States"
   ],
   "language": [
@@ -4918,7 +5137,7 @@
   ],
   "date": "2026-12-03",
   "year": 2026,
-  "lastUpdated": "2026-12-31T09:25:25+00:00",
+  "lastUpdated": "2027-01-01T09:46:23+00:00",
   "sourceUrl": "https://www.wikidata.org/wiki/Q141779950"
  },
  {
@@ -4941,7 +5160,7 @@
   ],
   "date": "2026-12-03",
   "year": 2026,
-  "lastUpdated": "2026-12-31T09:25:25+00:00",
+  "lastUpdated": "2027-01-01T09:46:23+00:00",
   "sourceUrl": "https://www.wikidata.org/wiki/Q141733655"
  },
  {
@@ -4964,7 +5183,7 @@
   ],
   "date": "2026-12-03",
   "year": 2026,
-  "lastUpdated": "2026-12-31T09:25:25+00:00",
+  "lastUpdated": "2027-01-01T09:46:23+00:00",
   "sourceUrl": "https://www.wikidata.org/wiki/Q141733653"
  },
  {
@@ -4981,9 +5200,9 @@
    "Ibón Cormenzana"
   ],
   "cast": [
+   "Elena Irureta",
    "Andrés Gertrúdix",
    "Dani Rovira",
-   "Elena Irureta",
    "Susana Abaitua",
    "Pablo Scapigliati"
   ],
@@ -4992,7 +5211,7 @@
   ],
   "date": "2026-12-03",
   "year": 2026,
-  "lastUpdated": "2026-12-31T09:25:25+00:00",
+  "lastUpdated": "2027-01-01T09:46:23+00:00",
   "sourceUrl": "https://en.wikipedia.org/wiki/The_Bus_of_Life"
  },
  {
@@ -5015,7 +5234,7 @@
   ],
   "date": "2026-12-03",
   "year": 2026,
-  "lastUpdated": "2026-12-31T09:25:25+00:00",
+  "lastUpdated": "2027-01-01T09:46:23+00:00",
   "sourceUrl": "https://en.wikipedia.org/wiki/Holy_Wood_Dust"
  },
  {
@@ -5037,7 +5256,7 @@
   ],
   "date": "2026-12-03",
   "year": 2026,
-  "lastUpdated": "2026-12-31T09:25:25+00:00",
+  "lastUpdated": "2027-01-01T09:46:23+00:00",
   "sourceUrl": "https://www.wikidata.org/wiki/Q141603650"
  },
  {
@@ -5053,19 +5272,19 @@
    "Madhusree Dutta"
   ],
   "country": [
-   "India",
-   "Germany"
+   "Germany",
+   "India"
   ],
   "language": [
    "German",
    "Polish",
    "English",
-   "Bangla",
-   "Mandarin"
+   "Mandarin",
+   "Bangla"
   ],
   "date": "2026-12-03",
   "year": 2026,
-  "lastUpdated": "2026-12-31T09:25:25+00:00",
+  "lastUpdated": "2027-01-01T09:46:23+00:00",
   "sourceUrl": "https://www.wikidata.org/wiki/Q142202385"
  },
  {
@@ -5081,9 +5300,9 @@
    "Martin Turk"
   ],
   "cast": [
+   "Lučka Počkaj",
    "Vesna Jevnikar",
-   "Lara Komar",
-   "Lučka Počkaj"
+   "Lara Komar"
   ],
   "country": [
    "Croatia",
@@ -5096,7 +5315,7 @@
   ],
   "date": "2026-12-03",
   "year": 2026,
-  "lastUpdated": "2026-12-31T09:25:25+00:00",
+  "lastUpdated": "2027-01-01T09:46:23+00:00",
   "sourceUrl": "https://www.wikidata.org/wiki/Q142366429"
  },
  {
@@ -5121,7 +5340,7 @@
   ],
   "date": "2026-12-03",
   "year": 2026,
-  "lastUpdated": "2026-12-31T09:25:25+00:00",
+  "lastUpdated": "2027-01-01T09:46:23+00:00",
   "sourceUrl": "https://www.wikidata.org/wiki/Q142448563"
  },
  {
@@ -5136,8 +5355,8 @@
    "dark fantasy"
   ],
   "cast": [
-   "Nyla Usha",
    "Jayasurya Jayan",
+   "Nyla Usha",
    "Vijay Babu"
   ],
   "country": [
@@ -5148,7 +5367,7 @@
   ],
   "date": "2026-12-03",
   "year": 2026,
-  "lastUpdated": "2026-12-31T09:25:25+00:00",
+  "lastUpdated": "2027-01-01T09:46:23+00:00",
   "sourceUrl": "https://en.wikipedia.org/wiki/Mayan:_Chapter_1_%E2%80%93_Beyond_the_Shadows"
  },
  {
@@ -5174,7 +5393,7 @@
   "article": "https://en.wikipedia.org/wiki/The_Smeds_and_the_Smoos",
   "date": "2026-12-03",
   "year": 2026,
-  "lastUpdated": "2026-12-31T09:25:25+00:00",
+  "lastUpdated": "2027-01-01T09:46:23+00:00",
   "sourceUrl": "https://en.wikipedia.org/wiki/The_Smeds_and_the_Smoos"
  },
  {
@@ -5185,8 +5404,8 @@
   "description": "2026 film by Jesse V. Johnson",
   "article": "https://en.wikipedia.org/wiki/Above_%26_Below",
   "genre": [
-   "horror film",
    "action film",
+   "horror film",
    "thriller film"
   ],
   "director": [
@@ -5197,8 +5416,8 @@
    "Laura Marano",
    "Louis Mandylor",
    "Jess Liaudin",
-   "Christina Ochoa",
-   "Timothy V. Murphy"
+   "Timothy V. Murphy",
+   "Christina Ochoa"
   ],
   "country": [
    "United States"
@@ -5208,7 +5427,7 @@
   ],
   "date": "2026-12-03",
   "year": 2026,
-  "lastUpdated": "2026-12-31T09:25:25+00:00",
+  "lastUpdated": "2027-01-01T09:46:23+00:00",
   "sourceUrl": "https://en.wikipedia.org/wiki/Above_%26_Below"
  },
  {
@@ -5237,7 +5456,7 @@
   ],
   "date": "2026-12-02",
   "year": 2026,
-  "lastUpdated": "2026-12-31T09:25:25+00:00",
+  "lastUpdated": "2027-01-01T09:46:23+00:00",
   "sourceUrl": "https://en.wikipedia.org/wiki/In_a_Holidaze"
  },
  {
@@ -5255,20 +5474,20 @@
    "Denis Villeneuve"
   ],
   "cast": [
-   "Robert Pattinson",
    "Javier Bardem",
-   "Zendaya",
+   "Robert Pattinson",
    "Charlotte Rampling",
-   "Jason Momoa",
-   "Arman Ansari",
+   "Zendaya",
    "Anya Taylor-Joy",
+   "Jason Momoa",
+   "Rebecca Ferguson",
    "Timothée Chalamet",
-   "Rebecca Ferguson"
+   "Arman Ansari"
   ],
   "country": [
    "United Arab Emirates",
-   "United States",
    "Hungary",
+   "United States",
    "Canada"
   ],
   "language": [
@@ -5276,7 +5495,7 @@
   ],
   "date": "2026-12-02",
   "year": 2026,
-  "lastUpdated": "2026-12-31T09:25:25+00:00",
+  "lastUpdated": "2027-01-01T09:46:23+00:00",
   "sourceUrl": "https://en.wikipedia.org/wiki/Dune:_Part_Three"
  },
  {
@@ -5297,16 +5516,16 @@
    "Arnold Schwarzenegger",
    "Jane Krakowski",
    "Ken Jeong",
-   "Alan Ritchson",
-   "Karren Karagulian",
-   "Adrian Martinez",
-   "Awkwafina",
-   "Kyle Mooney",
+   "Roger Bart",
    "Murray Hill",
+   "Awkwafina",
+   "Adrian Martinez",
+   "Kyle Mooney",
    "Michael Cyril Creighton",
+   "Karren Karagulian",
+   "Alan Ritchson",
    "Matthew Cardarople",
-   "Liza Koshy",
-   "Roger Bart"
+   "Liza Koshy"
   ],
   "country": [
    "United States"
@@ -5316,7 +5535,7 @@
   ],
   "date": "2026-12-02",
   "year": 2026,
-  "lastUpdated": "2026-12-31T09:25:25+00:00",
+  "lastUpdated": "2027-01-01T09:46:23+00:00",
   "sourceUrl": "https://en.wikipedia.org/wiki/The_Man_with_the_Bag_(film)"
  },
  {
@@ -5339,12 +5558,12 @@
    "Gael García Bernal",
    "Jim Caviezel",
    "Ben Mendelsohn",
-   "David Harewood",
-   "Jamie Ward",
    "Marco Khan",
    "Akın Gazi",
-   "Yahya Mahayni",
-   "Deva Cassel"
+   "Deva Cassel",
+   "Jamie Ward",
+   "David Harewood",
+   "Yahya Mahayni"
   ],
   "country": [
    "Morocco",
@@ -5354,7 +5573,7 @@
   ],
   "date": "2026-12-01",
   "year": 2026,
-  "lastUpdated": "2026-12-31T09:25:25+00:00",
+  "lastUpdated": "2027-01-01T09:46:23+00:00",
   "sourceUrl": "https://en.wikipedia.org/wiki/Zero_A.D.:_The_Birth_of_Christ"
  },
  {
@@ -5372,14 +5591,14 @@
    "Sooraj R. Barjatya"
   ],
   "cast": [
+   "Saumya Tandon",
    "Anupam Kher",
    "Seema Bhargav",
    "Supriya Pathak",
+   "Shaad Randhawa",
    "Swanand Kirkire",
    "Ayushmann Khurrana",
-   "Shaad Randhawa",
-   "Sharvari",
-   "Saumya Tandon"
+   "Sharvari"
   ],
   "country": [
    "India"
@@ -5389,7 +5608,7 @@
   ],
   "date": "2026-11-27",
   "year": 2026,
-  "lastUpdated": "2026-12-31T09:25:25+00:00",
+  "lastUpdated": "2027-01-01T09:46:23+00:00",
   "sourceUrl": "https://en.wikipedia.org/wiki/Yeh_Prem_Mol_Liya"
  },
  {
@@ -5409,10 +5628,10 @@
    "Carmen Machi",
    "Fernando Colomo",
    "Emma Vilarasau",
-   "Alberto San Juan",
    "David Verdaguer",
    "Fernando Cayo",
-   "Nacho Fresneda"
+   "Nacho Fresneda",
+   "Alberto San Juan"
   ],
   "country": [
    "Spain"
@@ -5422,7 +5641,7 @@
   ],
   "date": "2026-11-27",
   "year": 2026,
-  "lastUpdated": "2026-12-31T09:25:25+00:00",
+  "lastUpdated": "2027-01-01T09:46:23+00:00",
   "sourceUrl": "https://en.wikipedia.org/wiki/The_Editor_(2026_film)"
  },
  {
@@ -5858,15 +6077,15 @@
    "Mark Waters"
   ],
   "cast": [
-   "Heléne Yorke",
    "Alexandra Daddario",
    "Dina Spybey",
-   "Richard Kind",
    "Alan Ruck",
+   "Richard Kind",
    "David Costabile",
    "Finn Wittrock",
    "Francesca Faridany",
-   "Daniel David Stewart"
+   "Daniel David Stewart",
+   "Heléne Yorke"
   ],
   "country": [
    "United States"
@@ -5876,7 +6095,7 @@
   ],
   "date": "2026-11-25",
   "year": 2026,
-  "lastUpdated": "2026-12-31T09:25:25+00:00",
+  "lastUpdated": "2027-01-01T09:46:23+00:00",
   "sourceUrl": "https://en.wikipedia.org/wiki/Hershey_(film)"
  },
  {
@@ -5893,11 +6112,11 @@
    "John Hamburg"
   ],
   "cast": [
-   "Ben Stiller",
    "Robert De Niro",
-   "Owen Wilson",
-   "Ariana Grande",
    "Blythe Danner",
+   "Ben Stiller",
+   "Ariana Grande",
+   "Owen Wilson",
    "Teri Polo",
    "Skyler Gisondo",
    "Beanie Feldstein"
@@ -5910,7 +6129,7 @@
   ],
   "date": "2026-11-25",
   "year": 2026,
-  "lastUpdated": "2026-12-31T09:25:25+00:00",
+  "lastUpdated": "2027-01-01T09:46:23+00:00",
   "sourceUrl": "https://en.wikipedia.org/wiki/Focker_In-Law"
  },
  {
@@ -5930,16 +6149,16 @@
   "cast": [
    "Brad Pitt",
    "Carla Gugino",
-   "Timothy Olyphant",
-   "Lauren Glazier",
-   "Scott Caan",
-   "Holt McCallany",
    "Peter Weller",
-   "Elizabeth Debicki",
+   "Timothy Olyphant",
    "Barry Livingston",
+   "Scott Caan",
    "Corey Fogelmanis",
+   "Holt McCallany",
+   "Elizabeth Debicki",
    "Karren Karagulian",
    "JB Tadena",
+   "Lauren Glazier",
    "Yahya Abdul-Mateen II"
   ],
   "country": [
@@ -5950,7 +6169,7 @@
   ],
   "date": "2026-11-25",
   "year": 2026,
-  "lastUpdated": "2026-12-31T09:25:25+00:00",
+  "lastUpdated": "2027-01-01T09:46:23+00:00",
   "sourceUrl": "https://en.wikipedia.org/wiki/The_Further_Mis-Adventures_of_Cliff_Booth"
  },
  {
@@ -5968,10 +6187,10 @@
   ],
   "cast": [
    "Linda Cardellini",
-   "Chris Pratt",
    "Parker Young",
-   "Darien Sills-Evans",
-   "Jude Hill"
+   "Chris Pratt",
+   "Jude Hill",
+   "Darien Sills-Evans"
   ],
   "country": [
    "United States"
@@ -5981,7 +6200,7 @@
   ],
   "date": "2026-11-25",
   "year": 2026,
-  "lastUpdated": "2026-12-31T09:25:25+00:00",
+  "lastUpdated": "2027-01-01T09:46:23+00:00",
   "sourceUrl": "https://en.wikipedia.org/wiki/Way_of_the_Warrior_Kid"
  },
  {
@@ -6105,8 +6324,8 @@
   ],
   "cast": [
    "John Travolta",
-   "Mandy Patinkin",
    "Robert Carlyle",
+   "Mandy Patinkin",
    "Dermot Mulroney",
    "Jefferson White"
   ],
@@ -6119,7 +6338,7 @@
   ],
   "date": "2026-11-24",
   "year": 2026,
-  "lastUpdated": "2026-12-31T09:25:25+00:00",
+  "lastUpdated": "2027-01-01T09:46:23+00:00",
   "sourceUrl": "https://en.wikipedia.org/wiki/November_1963_(film)"
  },
  {
@@ -6281,17 +6500,17 @@
   "cast": [
    "Claudette Colbert",
    "Lionel Barrymore",
-   "Marshall Thompson",
+   "Walter Pidgeon",
    "June Allyson",
+   "Robert Sterling",
    "Hume Cronyn",
-   "Eily Malyon",
    "Elizabeth Patterson",
    "Patricia Medina",
+   "Eily Malyon",
    "Wyndham Standing",
-   "Dwayne Hickman",
-   "Robert Sterling",
-   "Walter Pidgeon",
-   "Richard Derr"
+   "Marshall Thompson",
+   "Richard Derr",
+   "Dwayne Hickman"
   ],
   "country": [
    "France",
@@ -6303,7 +6522,7 @@
   ],
   "date": "2026-11-21",
   "year": 2026,
-  "lastUpdated": "2026-12-31T09:25:25+00:00",
+  "lastUpdated": "2027-01-01T09:46:23+00:00",
   "sourceUrl": "https://en.wikipedia.org/wiki/The_Secret_Heart"
  },
  {
@@ -6430,11 +6649,11 @@
    "Mark Freiburger"
   ],
   "cast": [
+   "Colin Ford",
    "Devon Gearhart",
    "Richard Herd",
    "Will Patton",
-   "Megan Blake",
-   "Colin Ford"
+   "Megan Blake"
   ],
   "country": [
    "United States",
@@ -6446,7 +6665,7 @@
   ],
   "date": "2026-11-20",
   "year": 2026,
-  "lastUpdated": "2026-12-31T09:25:25+00:00",
+  "lastUpdated": "2027-01-01T09:46:23+00:00",
   "sourceUrl": "https://en.wikipedia.org/wiki/Dog_Days_of_Summer_(film)"
  },
  {
@@ -6464,8 +6683,8 @@
    "family film"
   ],
   "director": [
-   "John Ripa",
-   "Alyce Tzue"
+   "Alyce Tzue",
+   "John Ripa"
   ],
   "country": [
    "United States"
@@ -6475,7 +6694,7 @@
   ],
   "date": "2026-11-20",
   "year": 2026,
-  "lastUpdated": "2026-12-31T09:25:25+00:00",
+  "lastUpdated": "2027-01-01T09:46:23+00:00",
   "sourceUrl": "https://en.wikipedia.org/wiki/Steps_(film)"
  },
  {
@@ -6505,7 +6724,7 @@
   ],
   "date": "2026-11-20",
   "year": 2026,
-  "lastUpdated": "2026-12-31T09:25:25+00:00",
+  "lastUpdated": "2027-01-01T09:46:23+00:00",
   "sourceUrl": "https://en.wikipedia.org/wiki/Josephine_(2026_film)"
  },
  {
@@ -6618,18 +6837,18 @@
   "article": "https://en.wikipedia.org/wiki/Dark_Horse_(2026_film)",
   "genre": [
    "drama film",
-   "biographical film",
-   "political thriller"
+   "political thriller",
+   "biographical film"
   ],
   "director": [
    "Cyrus Nowrasteh"
   ],
   "cast": [
-   "Jim Caviezel",
    "Lynn Collins",
+   "Jim Caviezel",
    "Mário Frias",
-   "Marcus Ornellas",
-   "Felipe Folgosi"
+   "Felipe Folgosi",
+   "Marcus Ornellas"
   ],
   "country": [
    "United States"
@@ -6639,7 +6858,7 @@
   ],
   "date": "2026-11-19",
   "year": 2026,
-  "lastUpdated": "2026-12-31T09:25:25+00:00",
+  "lastUpdated": "2027-01-01T09:46:23+00:00",
   "sourceUrl": "https://en.wikipedia.org/wiki/Dark_Horse_(2026_film)"
  },
  {
@@ -6659,15 +6878,15 @@
   "cast": [
    "Leighton Meester",
    "Andie MacDowell",
-   "Jared Padalecki",
    "CM Punk",
+   "Jared Padalecki",
    "Toby Sandeman",
    "Siobhan Williams",
+   "Ava Max",
    "Walker Hayes",
    "Shaun Johnston",
-   "Ava Max",
-   "Jake Foy",
-   "Noah LaLonde"
+   "Noah LaLonde",
+   "Jake Foy"
   ],
   "country": [
    "United States"
@@ -6677,7 +6896,7 @@
   ],
   "date": "2026-11-18",
   "year": 2026,
-  "lastUpdated": "2026-12-31T09:25:25+00:00",
+  "lastUpdated": "2027-01-01T09:46:23+00:00",
   "sourceUrl": "https://en.wikipedia.org/wiki/Guarding_Stars"
  },
  {
@@ -6697,9 +6916,9 @@
   "cast": [
    "Jessica Chastain",
    "Garrett Hedlund",
-   "Ross Lynch",
-   "John Hawkes",
    "Jennifer Nettles",
+   "John Hawkes",
+   "Ross Lynch",
    "Ben Dickey",
    "Carter Faith"
   ],
@@ -6711,7 +6930,7 @@
   ],
   "date": "2026-11-13",
   "year": 2026,
-  "lastUpdated": "2026-12-31T09:25:25+00:00",
+  "lastUpdated": "2027-01-01T09:46:23+00:00",
   "sourceUrl": "https://en.wikipedia.org/wiki/Heartland_(2026_film)"
  },
  {
@@ -6730,11 +6949,11 @@
   "cast": [
    "Russell Crowe",
    "Julia Jones",
-   "Alec Newman",
    "Ethan Hawke",
+   "Alec Newman",
    "Avi Nash",
-   "Sam Hazeldine",
-   "Austin Amelio"
+   "Austin Amelio",
+   "Sam Hazeldine"
   ],
   "country": [
    "Germany",
@@ -6746,7 +6965,7 @@
   ],
   "date": "2026-11-12",
   "year": 2026,
-  "lastUpdated": "2026-12-31T09:25:25+00:00",
+  "lastUpdated": "2027-01-01T09:46:23+00:00",
   "sourceUrl": "https://en.wikipedia.org/wiki/The_Weight_(2026_film)"
  },
  {
@@ -6765,8 +6984,8 @@
   "cast": [
    "Laurence Fishburne",
    "Casey Affleck",
-   "Emily Beecham",
    "David Morrissey",
+   "Emily Beecham",
    "Tomer Capone"
   ],
   "country": [
@@ -6777,7 +6996,7 @@
   ],
   "date": "2026-11-12",
   "year": 2026,
-  "lastUpdated": "2026-12-31T09:25:25+00:00",
+  "lastUpdated": "2027-01-01T09:46:23+00:00",
   "sourceUrl": "https://en.wikipedia.org/wiki/Slingshot_(2024_film)"
  },
  {
@@ -6796,11 +7015,11 @@
   "cast": [
    "Christian Slater",
    "John C. Reilly",
-   "Zoë Kravitz",
    "Nicholas Hoult",
-   "Tati Gabrielle",
-   "Anna Sawai",
+   "Zoë Kravitz",
    "Pete Davidson",
+   "Anna Sawai",
+   "Tati Gabrielle",
    "Rhenzy Feliz"
   ],
   "country": [
@@ -6811,7 +7030,7 @@
   ],
   "date": "2026-11-12",
   "year": 2026,
-  "lastUpdated": "2026-12-31T09:25:25+00:00",
+  "lastUpdated": "2027-01-01T09:46:23+00:00",
   "sourceUrl": "https://en.wikipedia.org/wiki/How_to_Rob_a_Bank_(2026_film)"
  },
  {
@@ -6826,11 +7045,11 @@
   ],
   "cast": [
    "Rachel Dratch",
-   "Bryan Batt",
    "Jack Plotnick",
+   "Sarah Baker",
+   "Bryan Batt",
    "Dustin Ingram",
-   "Lady Camden",
-   "Sarah Baker"
+   "Lady Camden"
   ],
   "country": [
    "United States"
@@ -6840,7 +7059,7 @@
   ],
   "date": "2026-11-10",
   "year": 2026,
-  "lastUpdated": "2026-12-31T09:25:25+00:00",
+  "lastUpdated": "2027-01-01T09:46:23+00:00",
   "sourceUrl": "https://en.wikipedia.org/wiki/Loves_Company"
  },
  {
@@ -6858,23 +7077,23 @@
    "Tyler Perry"
   ],
   "cast": [
-   "Yolanda Adams",
    "Fantasia Barrino",
-   "Fred Hammond",
+   "Yolanda Adams",
    "Tank",
-   "Twinkie Clark",
-   "Jekalyn Carr",
+   "CeCe Winans",
+   "Fred Hammond",
    "Dorinda Clark-Cole",
    "Hezekiah Walker",
    "Jacky Cullum Chisholm",
-   "Chanté Moore",
-   "Vanessa Bell Armstrong",
-   "Ann Nesby",
    "Karen Clark Sheard",
    "Le'Andria Johnson",
    "Shirley Caesar",
    "Smokie Norful",
-   "CeCe Winans"
+   "Twinkie Clark",
+   "Jekalyn Carr",
+   "Chanté Moore",
+   "Vanessa Bell Armstrong",
+   "Ann Nesby"
   ],
   "country": [
    "United States"
@@ -6884,7 +7103,7 @@
   ],
   "date": "2026-11-09",
   "year": 2026,
-  "lastUpdated": "2026-12-31T09:25:25+00:00",
+  "lastUpdated": "2027-01-01T09:46:23+00:00",
   "sourceUrl": "https://en.wikipedia.org/wiki/The_Gospel_of_Christmas"
  },
  {
@@ -6912,7 +7131,7 @@
   ],
   "date": "2026-11-08",
   "year": 2026,
-  "lastUpdated": "2026-12-31T09:25:25+00:00",
+  "lastUpdated": "2027-01-01T09:46:23+00:00",
   "sourceUrl": "https://en.wikipedia.org/wiki/Ramayana_(2026_film)"
  },
  {
@@ -6932,16 +7151,16 @@
   "cast": [
    "Colleen Camp",
    "Cara Delevingne",
-   "Kirby Howell-Baptiste",
-   "Vicki Pepperdine",
-   "Miss Benny",
    "Ellie White",
-   "Diego Calva",
    "Jordan Firstman",
+   "Kirby Howell-Baptiste",
+   "Miss Benny",
+   "Vicki Pepperdine",
    "River Moon",
    "Eldar Isgandarov",
    "Reggie Absolom",
-   "Alaska Riley"
+   "Alaska Riley",
+   "Diego Calva"
   ],
   "country": [
    "United States"
@@ -6951,7 +7170,7 @@
   ],
   "date": "2026-11-06",
   "year": 2026,
-  "lastUpdated": "2026-12-31T09:25:25+00:00",
+  "lastUpdated": "2027-01-01T09:46:23+00:00",
   "sourceUrl": "https://en.wikipedia.org/wiki/Club_Kid_(film)"
  },
  {
@@ -6967,9 +7186,9 @@
   "cast": [
    "Melora Hardin",
    "Ioan Gruffudd",
+   "Charles Esten",
    "Iain Glen",
    "Beverley Knight",
-   "Charles Esten",
    "Joel Smallbone"
   ],
   "country": [
@@ -6980,7 +7199,7 @@
   ],
   "date": "2026-11-06",
   "year": 2026,
-  "lastUpdated": "2026-12-31T09:25:25+00:00",
+  "lastUpdated": "2027-01-01T09:46:23+00:00",
   "sourceUrl": "https://en.wikipedia.org/wiki/Drummer_Boy_(film)"
  },
  {
@@ -6998,8 +7217,8 @@
    "Kogonada"
   ],
   "cast": [
-   "Haley Lu Richardson",
    "Jin Ha",
+   "Haley Lu Richardson",
    "Michelle Mao"
   ],
   "country": [
@@ -7007,7 +7226,7 @@
   ],
   "date": "2026-11-06",
   "year": 2026,
-  "lastUpdated": "2026-12-31T09:25:25+00:00",
+  "lastUpdated": "2027-01-01T09:46:23+00:00",
   "sourceUrl": "https://en.wikipedia.org/wiki/Zi_(film)"
  },
  {
@@ -7025,18 +7244,18 @@
   ],
   "cast": [
    "Jim Caviezel",
-   "Michael Ironside",
-   "Garret Dillahunt",
-   "Olivia Thirlby",
-   "Carlos Gómez",
    "Shea Whigham",
-   "Beau Knapp",
-   "Steven Cree",
-   "Alexej Manvelov",
+   "Olivia Thirlby",
+   "Garret Dillahunt",
+   "Carlos Gómez",
    "Gunner Wright",
    "Ricky Whittle",
-   "Jaina Lee Ortiz",
    "Olivia Chenery",
+   "Michael Ironside",
+   "Jaina Lee Ortiz",
+   "Alexej Manvelov",
+   "Beau Knapp",
+   "Steven Cree",
    "Dylan Corbett-Bader"
   ],
   "country": [
@@ -7047,7 +7266,7 @@
   ],
   "date": "2026-11-04",
   "year": 2026,
-  "lastUpdated": "2026-12-31T09:25:25+00:00",
+  "lastUpdated": "2027-01-01T09:46:23+00:00",
   "sourceUrl": "https://en.wikipedia.org/wiki/Ghost_Soldier_(film)"
  },
  {
@@ -7064,16 +7283,16 @@
    "Cathryn Michon"
   ],
   "cast": [
-   "Dennis Quaid",
-   "Milo Ventimiglia",
-   "Mary Steenburgen",
-   "Thomas Haden Church",
-   "Jennifer Tilly",
    "Kathleen Rose Perkins",
+   "Cathryn Michon",
    "Marissa Jaret Winokur",
    "W. Bruce Cameron",
    "Karen LeBlanc",
-   "Cathryn Michon",
+   "Mary Steenburgen",
+   "Milo Ventimiglia",
+   "Dennis Quaid",
+   "Jennifer Tilly",
+   "Thomas Haden Church",
    "Rebecca Staab"
   ],
   "country": [
@@ -7084,7 +7303,7 @@
   ],
   "date": "2026-11-04",
   "year": 2026,
-  "lastUpdated": "2026-12-31T09:25:25+00:00",
+  "lastUpdated": "2027-01-01T09:46:23+00:00",
   "sourceUrl": "https://en.wikipedia.org/wiki/A_Dog%27s_Perfect_Christmas"
  },
  {
@@ -7101,8 +7320,8 @@
   "cast": [
    "Neil Patrick Harris",
    "Catherine Walker",
-   "James Urbaniak",
    "Kate Siegel",
+   "James Urbaniak",
    "Lulu Wilson",
    "Brandon Flynn"
   ],
@@ -7114,7 +7333,7 @@
   ],
   "date": "2026-11-04",
   "year": 2026,
-  "lastUpdated": "2026-12-31T09:25:25+00:00",
+  "lastUpdated": "2027-01-01T09:46:23+00:00",
   "sourceUrl": "https://en.wikipedia.org/wiki/The_Last_Temptation_of_Becky"
  },
  {
@@ -7133,14 +7352,14 @@
   ],
   "cast": [
    "Rupert Grint",
-   "Johnny Depp",
    "Ian McKellen",
-   "Andrea Riseborough",
+   "Johnny Depp",
    "Sam Claflin",
+   "Andrea Riseborough",
+   "Daisy Ridley",
    "Charlie Murphy",
-   "Ellie Bamber",
    "Tramell Tillman",
-   "Daisy Ridley"
+   "Ellie Bamber"
   ],
   "country": [
    "United Kingdom",
@@ -7151,7 +7370,7 @@
   ],
   "date": "2026-11-01",
   "year": 2026,
-  "lastUpdated": "2026-12-31T09:25:25+00:00",
+  "lastUpdated": "2027-01-01T09:46:23+00:00",
   "sourceUrl": "https://en.wikipedia.org/wiki/Ebenezer_(2026_film)"
  },
  {
@@ -7172,7 +7391,7 @@
   ],
   "date": "2026-11-01",
   "year": 2026,
-  "lastUpdated": "2026-12-31T09:25:25+00:00",
+  "lastUpdated": "2027-01-01T09:46:23+00:00",
   "sourceUrl": "https://www.wikidata.org/wiki/Q141970025"
  },
  {
@@ -7193,7 +7412,7 @@
   ],
   "date": "2026-10-31",
   "year": 2026,
-  "lastUpdated": "2026-12-31T09:25:25+00:00",
+  "lastUpdated": "2027-01-01T09:46:23+00:00",
   "sourceUrl": "https://www.wikidata.org/wiki/Q141969995"
  },
  {
@@ -7221,7 +7440,7 @@
   ],
   "date": "2026-10-30",
   "year": 2026,
-  "lastUpdated": "2026-12-31T09:25:25+00:00",
+  "lastUpdated": "2027-01-01T09:46:23+00:00",
   "sourceUrl": "https://en.wikipedia.org/wiki/The_Mongoose_(film)"
  },
  {
@@ -7238,9 +7457,9 @@
   "cast": [
    "Colleen Camp",
    "Russell Todd",
-   "Charlotte McKinney",
-   "Gigi Gustin",
    "Stephen Blackehart",
+   "Gigi Gustin",
+   "Charlotte McKinney",
    "Meghan Carrasquillo"
   ],
   "country": [
@@ -7251,7 +7470,7 @@
   ],
   "date": "2026-10-30",
   "year": 2026,
-  "lastUpdated": "2026-12-31T09:25:25+00:00",
+  "lastUpdated": "2027-01-01T09:46:23+00:00",
   "sourceUrl": "https://en.wikipedia.org/wiki/Stiletto_(upcoming_film)"
  },
  {
@@ -7275,7 +7494,7 @@
   ],
   "date": "2026-10-30",
   "year": 2026,
-  "lastUpdated": "2026-12-31T09:25:25+00:00",
+  "lastUpdated": "2027-01-01T09:46:23+00:00",
   "sourceUrl": "https://en.wikipedia.org/wiki/SCTV:_The_Greatest_Show_You%27ve_Never_Heard_Of"
  },
  {
@@ -7296,7 +7515,7 @@
   ],
   "date": "2026-10-30",
   "year": 2026,
-  "lastUpdated": "2026-12-31T09:25:25+00:00",
+  "lastUpdated": "2027-01-01T09:46:23+00:00",
   "sourceUrl": "https://www.wikidata.org/wiki/Q141969993"
  },
  {
@@ -7314,9 +7533,9 @@
   ],
   "cast": [
    "Gregg Sulkin",
+   "Matilda Lutz",
    "William Miller",
-   "Melina Matthews",
-   "Matilda Lutz"
+   "Melina Matthews"
   ],
   "country": [
    "United States"
@@ -7326,7 +7545,7 @@
   ],
   "date": "2026-10-29",
   "year": 2026,
-  "lastUpdated": "2026-12-31T09:25:25+00:00",
+  "lastUpdated": "2027-01-01T09:46:23+00:00",
   "sourceUrl": "https://en.wikipedia.org/wiki/Crawlers_(film)"
  },
  {
@@ -7349,7 +7568,7 @@
   ],
   "date": "2026-10-29",
   "year": 2026,
-  "lastUpdated": "2026-12-31T09:25:25+00:00",
+  "lastUpdated": "2027-01-01T09:46:23+00:00",
   "sourceUrl": "https://www.wikidata.org/wiki/Q141681554"
  },
  {
@@ -7370,7 +7589,7 @@
   ],
   "date": "2026-10-29",
   "year": 2026,
-  "lastUpdated": "2026-12-31T09:25:25+00:00",
+  "lastUpdated": "2027-01-01T09:46:23+00:00",
   "sourceUrl": "https://www.wikidata.org/wiki/Q141969992"
  },
  {
@@ -7392,18 +7611,18 @@
   ],
   "cast": [
    "Ralph Fiennes",
-   "Josh Hutcherson",
-   "Woody Harrelson",
-   "Jennifer Lawrence",
    "Elle Fanning",
+   "Jennifer Lawrence",
+   "Woody Harrelson",
+   "Josh Hutcherson",
    "Mckenna Grace",
+   "Whitney Peak",
+   "Jesse Plemons",
+   "Ben Wang",
    "Laura Marcus",
    "Joseph Zada",
    "Iona Bell",
-   "Molly McCann",
-   "Ben Wang",
-   "Whitney Peak",
-   "Jesse Plemons"
+   "Molly McCann"
   ],
   "country": [
    "United States"
@@ -7413,7 +7632,7 @@
   ],
   "date": "2026-10-28",
   "year": 2026,
-  "lastUpdated": "2026-12-31T09:25:25+00:00",
+  "lastUpdated": "2027-01-01T09:46:23+00:00",
   "sourceUrl": "https://en.wikipedia.org/wiki/The_Hunger_Games:_Sunrise_on_the_Reaping"
  },
  {
@@ -7428,11 +7647,11 @@
    "found footage film"
   ],
   "director": [
-   "Virat Pal",
-   "Christian Long",
    "Justin Martinez",
    "Jay Cheel",
    "Kate Siegel",
+   "Virat Pal",
+   "Christian Long",
    "Justin Long"
   ],
   "country": [
@@ -7443,7 +7662,7 @@
   ],
   "date": "2026-10-28",
   "year": 2026,
-  "lastUpdated": "2026-12-31T09:25:25+00:00",
+  "lastUpdated": "2027-01-01T09:46:23+00:00",
   "sourceUrl": "https://en.wikipedia.org/wiki/V/H/S/Beyond"
  },
  {
@@ -7454,8 +7673,8 @@
   "description": "2025 horror film",
   "article": "https://en.wikipedia.org/wiki/V/H/S/Halloween",
   "genre": [
-   "horror film",
-   "found footage film"
+   "found footage film",
+   "horror film"
   ],
   "director": [
    "Bryan M. Ferguson",
@@ -7464,24 +7683,24 @@
    "Paco Plaza"
   ],
   "cast": [
+   "Aisha Oladunni Lawal",
    "Stephen Gurewitz",
-   "Riley Nottingham",
-   "Sonia Almarcha",
+   "Bryan M. Ferguson",
    "María Romanillos",
    "Almudena Amor",
-   "Bryan M. Ferguson",
-   "Aisha Oladunni Lawal"
+   "Riley Nottingham",
+   "Sonia Almarcha"
   ],
   "country": [
-   "United Arab Emirates",
-   "United States"
+   "United States",
+   "United Arab Emirates"
   ],
   "language": [
    "English"
   ],
   "date": "2026-10-28",
   "year": 2026,
-  "lastUpdated": "2026-12-31T09:25:25+00:00",
+  "lastUpdated": "2027-01-01T09:46:23+00:00",
   "sourceUrl": "https://en.wikipedia.org/wiki/V/H/S/Halloween"
  },
  {
@@ -7500,8 +7719,8 @@
   "cast": [
    "Dot Jones",
    "Daniel Doheny",
-   "Tanaya Beatty",
-   "Maddie Phillips"
+   "Maddie Phillips",
+   "Tanaya Beatty"
   ],
   "country": [
    "United States",
@@ -7512,7 +7731,7 @@
   ],
   "date": "2026-10-28",
   "year": 2026,
-  "lastUpdated": "2026-12-31T09:25:25+00:00",
+  "lastUpdated": "2027-01-01T09:46:23+00:00",
   "sourceUrl": "https://en.wikipedia.org/wiki/Breeder_(film)"
  },
  {
@@ -7533,7 +7752,7 @@
   ],
   "date": "2026-10-28",
   "year": 2026,
-  "lastUpdated": "2026-12-31T09:25:25+00:00",
+  "lastUpdated": "2027-01-01T09:46:23+00:00",
   "sourceUrl": "https://www.wikidata.org/wiki/Q141969990"
  },
  {
@@ -7554,7 +7773,7 @@
   ],
   "date": "2026-10-27",
   "year": 2026,
-  "lastUpdated": "2026-12-31T09:25:25+00:00",
+  "lastUpdated": "2027-01-01T09:46:23+00:00",
   "sourceUrl": "https://www.wikidata.org/wiki/Q141969989"
  },
  {
@@ -7572,19 +7791,19 @@
   ],
   "cast": [
    "Chloë Grace Moretz",
-   "Billie Lourd",
-   "Anthony Ramos",
-   "Christian A. Pierce",
-   "Daniel David Stewart",
    "Isabel May",
    "Chloe Fineman",
-   "Marchánt Davis",
    "Manny Jacinto",
    "Stephen Schneider",
    "Lukas Gage",
-   "Morgan Jay",
+   "Anthony Ramos",
+   "Billie Lourd",
+   "Marchánt Davis",
    "Dan Perrault",
-   "Bobbi Althoff"
+   "Christian A. Pierce",
+   "Daniel David Stewart",
+   "Bobbi Althoff",
+   "Morgan Jay"
   ],
   "country": [
    "United States"
@@ -7594,7 +7813,7 @@
   ],
   "date": "2026-10-23",
   "year": 2026,
-  "lastUpdated": "2026-12-31T09:25:25+00:00",
+  "lastUpdated": "2027-01-01T09:46:23+00:00",
   "sourceUrl": "https://en.wikipedia.org/wiki/Love_Language_(film)"
  },
  {
@@ -7613,13 +7832,13 @@
   ],
   "cast": [
    "Craig Robinson",
-   "Rob Corddry",
-   "James Morosini",
    "Taylor Gray",
+   "Rob Corddry",
    "Pauline Chalamet",
    "Rob Yang",
-   "Brendan Hunt",
+   "James Morosini",
    "Harrison Cone",
+   "Brendan Hunt",
    "Jermaine Fowler"
   ],
   "country": [
@@ -7630,7 +7849,7 @@
   ],
   "date": "2026-10-23",
   "year": 2026,
-  "lastUpdated": "2026-12-31T09:25:25+00:00",
+  "lastUpdated": "2027-01-01T09:46:23+00:00",
   "sourceUrl": "https://en.wikipedia.org/wiki/Terrestrial_(film)"
  },
  {
@@ -7645,23 +7864,23 @@
    "romance film"
   ],
   "director": [
-   "Eleanor Wilson",
-   "Alex Huston Fischer"
+   "Alex Huston Fischer",
+   "Eleanor Wilson"
   ],
   "cast": [
+   "Richard E. Grant",
    "Alexander Skarsgård",
    "Peter Dinklage",
-   "Olivia Colman",
    "Phil Daniels",
-   "Richard E. Grant",
-   "Elizabeth Debicki",
    "Kiell Smith-Bynoe",
+   "Elizabeth Debicki",
+   "Gustav Lindh",
    "Marli Siu",
    "Nabhaan Rizwan",
-   "Gustav Lindh",
    "Ben Ashenden",
    "Emily Lloyd-Saini",
-   "Ella Bruccoleri"
+   "Ella Bruccoleri",
+   "Olivia Colman"
   ],
   "country": [
    "United States"
@@ -7671,7 +7890,7 @@
   ],
   "date": "2026-10-23",
   "year": 2026,
-  "lastUpdated": "2026-12-31T09:25:25+00:00",
+  "lastUpdated": "2027-01-01T09:46:23+00:00",
   "sourceUrl": "https://en.wikipedia.org/wiki/Wicker_(film)"
  },
  {
@@ -7682,25 +7901,25 @@
   "description": "2026 Indian Hindi-language spy comedy film by Aakash Kaushik",
   "article": "https://en.wikipedia.org/wiki/Udta_Teer",
   "genre": [
+   "spy comedy film",
    "comedy drama",
-   "action comedy film",
-   "spy comedy film"
+   "action comedy film"
   ],
   "director": [
    "Aakash Kaushik"
   ],
   "cast": [
-   "Supriya Pilgaonkar",
-   "Suhail Nayyar",
+   "Smita Tambe",
    "Sandeep Anand",
-   "Ayushmann Khurrana",
+   "Suhail Nayyar",
    "Rahul Bose",
-   "Brijendra Kala",
-   "Raghubir Yadav",
    "Mukul Dev",
    "Gulshan Grover",
    "Ram Kapoor",
-   "Smita Tambe"
+   "Ayushmann Khurrana",
+   "Brijendra Kala",
+   "Raghubir Yadav",
+   "Supriya Pilgaonkar"
   ],
   "country": [
    "India"
@@ -7710,8 +7929,40 @@
   ],
   "date": "2026-10-23",
   "year": 2026,
-  "lastUpdated": "2026-12-31T09:25:25+00:00",
+  "lastUpdated": "2027-01-01T09:46:23+00:00",
   "sourceUrl": "https://en.wikipedia.org/wiki/Udta_Teer"
+ },
+ {
+  "id": "Q143461614",
+  "category": "bollywood",
+  "added": "2027-01-01T09:46:23+00:00",
+  "title": "Gajab Raat",
+  "description": "2026 Indian film by Ritesh Shah",
+  "article": "https://en.wikipedia.org/wiki/Gajab_Raat",
+  "genre": [
+   "crime thriller film"
+  ],
+  "director": [
+   "Ritesh Shah"
+  ],
+  "cast": [
+   "Manoj Bajpai",
+   "Divya Dutta",
+   "Shraddha Das",
+   "Akshay Oberoi",
+   "Nushrratt Bharuccha",
+   "Saqib Saleem"
+  ],
+  "country": [
+   "India"
+  ],
+  "language": [
+   "Hindi"
+  ],
+  "date": "2026-10-23",
+  "year": 2026,
+  "lastUpdated": "2027-01-01T09:46:23+00:00",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Gajab_Raat"
  },
  {
   "id": "Q137826900",
@@ -7732,11 +7983,11 @@
    "Bill Skarsgård",
    "Pat McAfee",
    "Ella Newton",
-   "Nicholas Galitzine",
    "Ray Nicholson",
    "Tom Francis",
    "Brent Comer",
-   "Stacy Clausen"
+   "Stacy Clausen",
+   "Nicholas Galitzine"
   ],
   "country": [
    "United States"
@@ -7746,7 +7997,7 @@
   ],
   "date": "2026-10-22",
   "year": 2026,
-  "lastUpdated": "2026-12-31T09:25:25+00:00",
+  "lastUpdated": "2027-01-01T09:46:23+00:00",
   "sourceUrl": "https://en.wikipedia.org/wiki/The_Mosquito_Bowl"
  },
  {
@@ -7764,13 +8015,13 @@
    "Asghar Farhadi"
   ],
   "cast": [
-   "Babak Karimi",
+   "Virginie Efira",
    "Adam Bessa",
    "Isabelle Huppert",
    "Catherine Deneuve",
    "Vincent Cassel",
    "Pierre Niney",
-   "Virginie Efira"
+   "Babak Karimi"
   ],
   "country": [
    "Belgium",
@@ -7783,7 +8034,7 @@
   ],
   "date": "2026-10-21",
   "year": 2026,
-  "lastUpdated": "2026-12-31T09:25:25+00:00",
+  "lastUpdated": "2027-01-01T09:46:23+00:00",
   "sourceUrl": "https://en.wikipedia.org/wiki/Parallel_Tales"
  },
  {
@@ -7800,24 +8051,23 @@
    "Noah Segan"
   ],
   "cast": [
-   "Jamie Lee Curtis",
-   "Steve Buscemi",
    "Aida Turturro",
-   "John Turturro",
+   "Steve Buscemi",
+   "Jamie Lee Curtis",
    "Rob Brown",
-   "Giancarlo Esposito",
-   "Bill Sage",
-   "John Gallagher, Jr.",
    "Karina Arroyave",
-   "Kelvin Han Yee",
    "Ad-Rock",
-   "Dan Chariton",
+   "Bill Sage",
+   "John Turturro",
+   "John Gallagher, Jr.",
    "Tatiana Maslany",
-   "Lori Tan Chinn",
-   "Victoria Moroles",
    "Jack Mulhern",
+   "Dan Chariton",
    "Michael Hsu Rosen",
-   "Ethan Herschenfeld"
+   "Ethan Herschenfeld",
+   "Kelvin Han Yee",
+   "Lori Tan Chinn",
+   "Victoria Moroles"
   ],
   "country": [
    "United States"
@@ -7827,7 +8077,7 @@
   ],
   "date": "2026-10-16",
   "year": 2026,
-  "lastUpdated": "2026-12-31T09:25:25+00:00",
+  "lastUpdated": "2027-01-01T09:46:23+00:00",
   "sourceUrl": "https://en.wikipedia.org/wiki/The_Only_Living_Pickpocket_in_New_York"
  },
  {
@@ -7841,8 +8091,8 @@
    "documentary film"
   ],
   "director": [
-   "David Greaves",
-   "William Greaves"
+   "William Greaves",
+   "David Greaves"
   ],
   "country": [
    "United States"
@@ -7852,7 +8102,7 @@
   ],
   "date": "2026-10-16",
   "year": 2026,
-  "lastUpdated": "2026-12-31T09:25:25+00:00",
+  "lastUpdated": "2027-01-01T09:46:23+00:00",
   "sourceUrl": "https://en.wikipedia.org/wiki/Once_Upon_a_Time_in_Harlem"
  },
  {
@@ -7870,10 +8120,10 @@
   ],
   "cast": [
    "Kathryn Newton",
-   "Elizabeth Banks",
    "John C. Reilly",
-   "Sofia Boutella",
-   "Juliette Lewis"
+   "Juliette Lewis",
+   "Elizabeth Banks",
+   "Sofia Boutella"
   ],
   "country": [
    "United Kingdom",
@@ -7884,7 +8134,7 @@
   ],
   "date": "2026-10-16",
   "year": 2026,
-  "lastUpdated": "2026-12-31T09:25:25+00:00",
+  "lastUpdated": "2027-01-01T09:46:23+00:00",
   "sourceUrl": "https://en.wikipedia.org/wiki/DreamQuil"
  },
  {
@@ -7898,10 +8148,10 @@
    "Avinash Arun"
   ],
   "cast": [
+   "Ashish Vidyarthi",
    "Jaideep Ahlawat",
    "Rajkummar Rao",
    "Sikandar Kher",
-   "Ashish Vidyarthi",
    "Wamiqa Gabbi"
   ],
   "country": [
@@ -7912,7 +8162,7 @@
   ],
   "date": "2026-10-16",
   "year": 2026,
-  "lastUpdated": "2026-12-31T09:25:25+00:00",
+  "lastUpdated": "2027-01-01T09:46:23+00:00",
   "sourceUrl": "https://en.wikipedia.org/wiki/Prahaar:_The_Untold_Story_of_Ujjwal_Nikam"
  },
  {
@@ -7931,24 +8181,24 @@
    "Taika Waititi"
   ],
   "cast": [
+   "Jenna Ortega",
+   "Mia Tharia",
+   "Aran Murphy",
    "Steve Buscemi",
    "Natasha Lyonne",
    "Amy Adams",
-   "Jenna Ortega",
-   "Harry Greenwood",
-   "Aran Murphy",
-   "Mia Tharia"
+   "Harry Greenwood"
   ],
   "country": [
-   "United Kingdom",
-   "United States"
+   "United States",
+   "United Kingdom"
   ],
   "language": [
    "English"
   ],
   "date": "2026-10-15",
   "year": 2026,
-  "lastUpdated": "2026-12-31T09:25:25+00:00",
+  "lastUpdated": "2027-01-01T09:46:23+00:00",
   "sourceUrl": "https://en.wikipedia.org/wiki/Klara_and_the_Sun_(film)"
  },
  {
@@ -7966,15 +8216,15 @@
    "Robert Moresco"
   ],
   "cast": [
-   "Al Pacino",
-   "Anthony Hopkins",
    "Jessica Alba",
+   "Anthony Hopkins",
+   "Al Pacino",
    "Andy Garcia",
-   "Salvatore Esposito",
    "Alessandro Egger",
    "Gina La Piana",
+   "Michele Morrone",
    "Lorenzo de Moor",
-   "Michele Morrone"
+   "Salvatore Esposito"
   ],
   "country": [
    "Italy",
@@ -7985,7 +8235,7 @@
   ],
   "date": "2026-10-15",
   "year": 2026,
-  "lastUpdated": "2026-12-31T09:25:25+00:00",
+  "lastUpdated": "2027-01-01T09:46:23+00:00",
   "sourceUrl": "https://en.wikipedia.org/wiki/Maserati:_The_Brothers"
  },
  {
@@ -8002,10 +8252,10 @@
    "Nick Nolte",
    "Emile Hirsch",
    "Rob Lowe",
-   "James Franco",
    "Jennifer Jason Leigh",
-   "Brad Dourif",
    "Dean Norris",
+   "James Franco",
+   "Brad Dourif",
    "Kodi Smit-McPhee",
    "Richard Brake"
   ],
@@ -8017,7 +8267,7 @@
   ],
   "date": "2026-10-15",
   "year": 2026,
-  "lastUpdated": "2026-12-31T09:25:25+00:00",
+  "lastUpdated": "2027-01-01T09:46:23+00:00",
   "sourceUrl": "https://en.wikipedia.org/wiki/Confession_(2026_film)"
  },
  {
@@ -8035,14 +8285,14 @@
    "Kevin Lewis"
   ],
   "cast": [
-   "Rachel Bilson",
    "Beverly D'Angelo",
-   "Donald Faison",
-   "Rob Riggle",
+   "Rachel Bilson",
    "Arden Myrin",
-   "Ron Livingston",
+   "Donald Faison",
    "Thomas Lennon",
-   "David Wain"
+   "David Wain",
+   "Ron Livingston",
+   "Rob Riggle"
   ],
   "country": [
    "United States"
@@ -8052,7 +8302,7 @@
   ],
   "date": "2026-10-15",
   "year": 2026,
-  "lastUpdated": "2026-12-31T09:25:25+00:00",
+  "lastUpdated": "2027-01-01T09:46:23+00:00",
   "sourceUrl": "https://en.wikipedia.org/wiki/Christmas_at_the_Kringles"
  },
  {
@@ -8073,7 +8323,7 @@
   ],
   "date": "2026-10-14",
   "year": 2026,
-  "lastUpdated": "2026-12-31T09:25:25+00:00",
+  "lastUpdated": "2027-01-01T09:46:23+00:00",
   "sourceUrl": "https://www.wikidata.org/wiki/Q141969988"
  },
  {
@@ -8093,15 +8343,15 @@
   ],
   "cast": [
    "David Ellefson",
-   "Joseph Bruce",
-   "Vinnie Dombroski",
    "Drew Fortier",
+   "Vinnie Dombroski",
+   "James L. Edwards",
    "Hannah Fierman",
    "Douglas Esper",
-   "James L. Edwards",
+   "Joseph Bruce",
+   "Chaney Morrow",
    "Paul T. Taylor",
-   "Floyd Ewing Jr.",
-   "Chaney Morrow"
+   "Floyd Ewing Jr."
   ],
   "country": [
    "United States"
@@ -8111,7 +8361,7 @@
   ],
   "date": "2026-10-13",
   "year": 2026,
-  "lastUpdated": "2026-12-31T09:25:25+00:00",
+  "lastUpdated": "2027-01-01T09:46:23+00:00",
   "sourceUrl": "https://en.wikipedia.org/wiki/Bunker_Heights"
  },
  {
@@ -8132,7 +8382,7 @@
   ],
   "date": "2026-10-13",
   "year": 2026,
-  "lastUpdated": "2026-12-31T09:25:25+00:00",
+  "lastUpdated": "2027-01-01T09:46:23+00:00",
   "sourceUrl": "https://www.wikidata.org/wiki/Q141969984"
  },
  {
@@ -8150,23 +8400,23 @@
    "Kitao Sakurai"
   ],
   "cast": [
-   "Cody Rhodes",
-   "Jason Momoa",
    "Roman Reigns",
+   "Jason Momoa",
    "Ma Dong-seok",
+   "Cody Rhodes",
    "Vidyut Jammwal",
-   "Noah Centineo",
-   "Eric André",
-   "Hirooki Goto",
-   "Andrew Schulz",
+   "Alexander Volkanovski",
    "David Dastmalchian",
-   "Mel Jarnson",
-   "Callina Liang",
-   "Kyle Mooney",
    "Orville Peck",
    "Olivier Richters",
-   "Alexander Volkanovski",
+   "Hirooki Goto",
+   "Kyle Mooney",
    "Andrew Koji",
+   "Noah Centineo",
+   "Andrew Schulz",
+   "Mel Jarnson",
+   "Callina Liang",
+   "Eric André",
    "Rayna Vallandingham"
   ],
   "country": [
@@ -8177,7 +8427,7 @@
   ],
   "date": "2026-10-12",
   "year": 2026,
-  "lastUpdated": "2026-12-31T09:25:25+00:00",
+  "lastUpdated": "2027-01-01T09:46:23+00:00",
   "sourceUrl": "https://en.wikipedia.org/wiki/Street_Fighter_(2026_film)"
  },
  {
@@ -8195,7 +8445,7 @@
   ],
   "date": "2026-10-12",
   "year": 2026,
-  "lastUpdated": "2026-12-31T09:25:25+00:00",
+  "lastUpdated": "2027-01-01T09:46:23+00:00",
   "sourceUrl": "https://en.wikipedia.org/wiki/Fresh_Meat_(2026_film)"
  },
  {
@@ -8216,7 +8466,7 @@
   ],
   "date": "2026-10-11",
   "year": 2026,
-  "lastUpdated": "2026-12-31T09:25:25+00:00",
+  "lastUpdated": "2027-01-01T09:46:23+00:00",
   "sourceUrl": "https://www.wikidata.org/wiki/Q141733275"
  },
  {
@@ -8236,7 +8486,7 @@
   ],
   "date": "2026-10-10",
   "year": 2026,
-  "lastUpdated": "2026-12-31T09:25:25+00:00",
+  "lastUpdated": "2027-01-01T09:46:23+00:00",
   "sourceUrl": "https://www.wikidata.org/wiki/Q141733267"
  },
  {
@@ -8258,7 +8508,7 @@
   ],
   "date": "2026-10-10",
   "year": 2026,
-  "lastUpdated": "2026-12-31T09:25:25+00:00",
+  "lastUpdated": "2027-01-01T09:46:23+00:00",
   "sourceUrl": "https://www.wikidata.org/wiki/Q141733271"
  },
  {
@@ -8275,12 +8525,12 @@
   "cast": [
    "Kerry Washington",
    "Steven Yeun",
-   "Gillian Anderson",
    "Matt Gerald",
-   "Luis Gerardo Méndez",
-   "Mark Kassen",
+   "Gillian Anderson",
    "Adriana Paz",
-   "Ray Fisher"
+   "Ray Fisher",
+   "Mark Kassen",
+   "Luis Gerardo Méndez"
   ],
   "country": [
    "United States"
@@ -8290,7 +8540,7 @@
   ],
   "date": "2026-10-09",
   "year": 2026,
-  "lastUpdated": "2026-12-31T09:25:25+00:00",
+  "lastUpdated": "2027-01-01T09:46:23+00:00",
   "sourceUrl": "https://en.wikipedia.org/wiki/Animals_(2026_film)"
  },
  {
@@ -8319,7 +8569,7 @@
   ],
   "date": "2026-10-09",
   "year": 2026,
-  "lastUpdated": "2026-12-31T09:25:25+00:00",
+  "lastUpdated": "2027-01-01T09:46:23+00:00",
   "sourceUrl": "https://en.wikipedia.org/wiki/The_Beast_(2026_film)"
  },
  {
@@ -8330,16 +8580,16 @@
   "description": "2026 film directed by Shaun Piccinino",
   "article": "https://en.wikipedia.org/wiki/Double_Trouble_(2026_film)",
   "genre": [
-   "heist film",
-   "action comedy film"
+   "action comedy film",
+   "heist film"
   ],
   "cast": [
-   "Jack Griffo",
-   "Struggle Jennings",
-   "Violet McGraw",
+   "Azizi Donnelly",
    "Madeleine McGraw",
    "Andrew Koji",
-   "Azizi Donnelly"
+   "Violet McGraw",
+   "Struggle Jennings",
+   "Jack Griffo"
   ],
   "country": [
    "United States"
@@ -8349,7 +8599,7 @@
   ],
   "date": "2026-10-09",
   "year": 2026,
-  "lastUpdated": "2026-12-31T09:25:25+00:00",
+  "lastUpdated": "2027-01-01T09:46:23+00:00",
   "sourceUrl": "https://en.wikipedia.org/wiki/Double_Trouble_(2026_film)"
  },
  {
@@ -8373,7 +8623,7 @@
   ],
   "date": "2026-10-09",
   "year": 2026,
-  "lastUpdated": "2026-12-31T09:25:25+00:00",
+  "lastUpdated": "2027-01-01T09:46:23+00:00",
   "sourceUrl": "https://en.wikipedia.org/wiki/14th_(film)"
  },
  {
@@ -8387,12 +8637,12 @@
    "romantic comedy film"
   ],
   "cast": [
-   "Nick Hendrix",
-   "Isabel May",
    "KJ Apa",
+   "Nick Hendrix",
+   "Sophie Simnett",
+   "Isabel May",
    "Archie Renaux",
-   "Emma Laird",
-   "Sophie Simnett"
+   "Emma Laird"
   ],
   "country": [
    "United Kingdom",
@@ -8403,7 +8653,7 @@
   ],
   "date": "2026-10-09",
   "year": 2026,
-  "lastUpdated": "2026-12-31T09:25:25+00:00",
+  "lastUpdated": "2027-01-01T09:46:23+00:00",
   "sourceUrl": "https://en.wikipedia.org/wiki/Falling_(2026_film)"
  },
  {
@@ -8424,7 +8674,7 @@
   ],
   "date": "2026-10-09",
   "year": 2026,
-  "lastUpdated": "2026-12-31T09:25:25+00:00",
+  "lastUpdated": "2027-01-01T09:46:23+00:00",
   "sourceUrl": "https://www.wikidata.org/wiki/Q141717700"
  },
  {
@@ -8445,7 +8695,7 @@
   ],
   "date": "2026-10-09",
   "year": 2026,
-  "lastUpdated": "2026-12-31T09:25:25+00:00",
+  "lastUpdated": "2027-01-01T09:46:23+00:00",
   "sourceUrl": "https://www.wikidata.org/wiki/Q141733266"
  },
  {
@@ -8464,10 +8714,10 @@
   ],
   "cast": [
    "Andrew Garfield",
-   "Claire Foy",
    "Nonso Anozie",
-   "Jessica Gunning",
-   "Nicola Coughlan"
+   "Claire Foy",
+   "Nicola Coughlan",
+   "Jessica Gunning"
   ],
   "country": [
    "United Kingdom",
@@ -8478,7 +8728,7 @@
   ],
   "date": "2026-10-08",
   "year": 2026,
-  "lastUpdated": "2026-12-31T09:25:25+00:00",
+  "lastUpdated": "2027-01-01T09:46:23+00:00",
   "sourceUrl": "https://en.wikipedia.org/wiki/The_Magic_Faraway_Tree_(film)"
  },
  {
@@ -8504,7 +8754,7 @@
   ],
   "date": "2026-10-08",
   "year": 2026,
-  "lastUpdated": "2026-12-31T09:25:25+00:00",
+  "lastUpdated": "2027-01-01T09:46:23+00:00",
   "sourceUrl": "https://www.wikidata.org/wiki/Q132349303"
  },
  {
@@ -8522,8 +8772,8 @@
   ],
   "cast": [
    "Jessica Chastain",
-   "Dichen Lachman",
    "Karen Allen",
+   "Dichen Lachman",
    "Jay Duplass",
    "Sean Kaufman"
   ],
@@ -8535,7 +8785,7 @@
   ],
   "date": "2026-10-08",
   "year": 2026,
-  "lastUpdated": "2026-12-31T09:25:25+00:00",
+  "lastUpdated": "2027-01-01T09:46:23+00:00",
   "sourceUrl": "https://en.wikipedia.org/wiki/Other_Mommy"
  },
  {
@@ -8553,21 +8803,21 @@
    "Aaron Sorkin"
   ],
   "cast": [
-   "Portia Doubleday",
-   "Jeremy Allen White",
-   "Tehmina Sunny",
    "Patrick Fischler",
-   "Bill Burr",
-   "Wunmi Mosaku",
-   "Billy Magnussen",
    "Gbenga Akinnagbe",
+   "Wunmi Mosaku",
+   "Portia Doubleday",
+   "Bill Burr",
+   "Billy Magnussen",
+   "Tehmina Sunny",
+   "Jeremy Allen White",
+   "Laprete",
    "Jeremy Strong",
-   "Nelson Franklin",
-   "Betty Gilpin",
-   "Anna Lambe",
-   "Sierra Capri",
    "Mikey Madison",
-   "Laprete"
+   "Betty Gilpin",
+   "Nelson Franklin",
+   "Anna Lambe",
+   "Sierra Capri"
   ],
   "country": [
    "United States"
@@ -8577,7 +8827,7 @@
   ],
   "date": "2026-10-08",
   "year": 2026,
-  "lastUpdated": "2026-12-31T09:25:25+00:00",
+  "lastUpdated": "2027-01-01T09:46:23+00:00",
   "sourceUrl": "https://en.wikipedia.org/wiki/The_Social_Reckoning"
  },
  {
@@ -8601,7 +8851,7 @@
   ],
   "date": "2026-10-08",
   "year": 2026,
-  "lastUpdated": "2026-12-31T09:25:25+00:00",
+  "lastUpdated": "2027-01-01T09:46:23+00:00",
   "sourceUrl": "https://en.wikipedia.org/wiki/Barbara_Forever"
  },
  {
@@ -8619,16 +8869,16 @@
   ],
   "cast": [
    "Sarah Drew",
-   "Jason Alexander",
-   "Max Casella",
    "Christopher McDonald",
    "Neal McDonough",
-   "Rob Riggle",
-   "Jen Lilley",
+   "Jason Alexander",
+   "Max Casella",
    "KJ Apa",
-   "Kara Killmer",
+   "Rob Riggle",
    "Jemma Donovan",
-   "Julian Works"
+   "Julian Works",
+   "Kara Killmer",
+   "Jen Lilley"
   ],
   "country": [
    "United States"
@@ -8638,7 +8888,7 @@
   ],
   "date": "2026-10-08",
   "year": 2026,
-  "lastUpdated": "2026-12-31T09:25:25+00:00",
+  "lastUpdated": "2027-01-01T09:46:23+00:00",
   "sourceUrl": "https://en.wikipedia.org/wiki/Jimmy_(2026_film)"
  },
  {
@@ -8655,10 +8905,10 @@
    "Carlota Pereda"
   ],
   "cast": [
-   "Scott Haze",
-   "Thomas Cocquerel",
    "Chloë Grace Moretz",
-   "Rupert Friend"
+   "Rupert Friend",
+   "Scott Haze",
+   "Thomas Cocquerel"
   ],
   "country": [
    "United States",
@@ -8669,7 +8919,7 @@
   ],
   "date": "2026-10-08",
   "year": 2026,
-  "lastUpdated": "2026-12-31T09:25:25+00:00",
+  "lastUpdated": "2027-01-01T09:46:23+00:00",
   "sourceUrl": "https://en.wikipedia.org/wiki/Found_Alive_(2026_film)"
  },
  {
@@ -8680,8 +8930,8 @@
   "description": "2026 film by Usher Morgan and Katie Vincent",
   "article": "https://en.wikipedia.org/wiki/Plucked_(2026_film)",
   "director": [
-   "Katie Vincent",
-   "Usher Morgan"
+   "Usher Morgan",
+   "Katie Vincent"
   ],
   "country": [
    "United States"
@@ -8691,7 +8941,7 @@
   ],
   "date": "2026-10-08",
   "year": 2026,
-  "lastUpdated": "2026-12-31T09:25:25+00:00",
+  "lastUpdated": "2027-01-01T09:46:23+00:00",
   "sourceUrl": "https://en.wikipedia.org/wiki/Plucked_(2026_film)"
  },
  {
@@ -8712,8 +8962,8 @@
   "cast": [
    "Brian May",
    "Freddie Mercury",
-   "Roger Taylor",
-   "John Deacon"
+   "John Deacon",
+   "Roger Taylor"
   ],
   "country": [
    "United States",
@@ -8725,7 +8975,7 @@
   ],
   "date": "2026-10-07",
   "year": 2026,
-  "lastUpdated": "2026-12-31T09:25:25+00:00",
+  "lastUpdated": "2027-01-01T09:46:23+00:00",
   "sourceUrl": "https://en.wikipedia.org/wiki/Queen:_Budapest"
  },
  {
@@ -8741,20 +8991,20 @@
   "cast": [
    "Jason Isaacs",
    "Eoin Macken",
+   "Paulina Chávez",
    "Kieron Moore",
-   "Nell Verlaque",
-   "Paulina Chávez"
+   "Nell Verlaque"
   ],
   "country": [
-   "Spain",
-   "United States"
+   "United States",
+   "Spain"
   ],
   "language": [
    "English"
   ],
   "date": "2026-10-07",
   "year": 2026,
-  "lastUpdated": "2026-12-31T09:25:25+00:00",
+  "lastUpdated": "2027-01-01T09:46:23+00:00",
   "sourceUrl": "https://en.wikipedia.org/wiki/Vampire_Carnival"
  },
  {
@@ -8772,8 +9022,8 @@
   ],
   "cast": [
    "Monica Bellucci",
-   "Riley Keough",
    "Harry Melling",
+   "Riley Keough",
    "Barry Keoghan"
   ],
   "country": [
@@ -8785,7 +9035,7 @@
   ],
   "date": "2026-10-07",
   "year": 2026,
-  "lastUpdated": "2026-12-31T09:25:25+00:00",
+  "lastUpdated": "2027-01-01T09:46:23+00:00",
   "sourceUrl": "https://en.wikipedia.org/wiki/Butterfly_Jam"
  },
  {
@@ -8804,9 +9054,9 @@
   ],
   "cast": [
    "Josh Brolin",
-   "John Ortiz",
-   "Elisabeth Shue",
    "Jane Levy",
+   "Elisabeth Shue",
+   "John Ortiz",
    "Emily Rudd",
    "Austin Abrams"
   ],
@@ -8818,7 +9068,7 @@
   ],
   "date": "2026-10-05",
   "year": 2026,
-  "lastUpdated": "2026-12-31T09:25:25+00:00",
+  "lastUpdated": "2027-01-01T09:46:23+00:00",
   "sourceUrl": "https://en.wikipedia.org/wiki/Whalefall_(film)"
  },
  {
@@ -8836,15 +9086,15 @@
   ],
   "cast": [
    "Corey Stoll",
-   "Daniel Bernhardt",
    "John Cena",
+   "Daniel Bernhardt",
    "Jessica Biel",
-   "Bill Camp",
    "Danai Gurira",
+   "Bill Camp",
    "Golshifteh Farahani",
+   "Sam Richardson",
    "Randeep Hooda",
    "Teyonah Parris",
-   "Sam Richardson",
    "Arturo Castro"
   ],
   "country": [
@@ -8855,7 +9105,7 @@
   ],
   "date": "2026-10-05",
   "year": 2026,
-  "lastUpdated": "2026-12-31T09:25:25+00:00",
+  "lastUpdated": "2027-01-01T09:46:23+00:00",
   "sourceUrl": "https://en.wikipedia.org/wiki/Matchbox:_The_Movie"
  },
  {
@@ -8875,19 +9125,19 @@
   ],
   "cast": [
    "Andrew Garfield",
-   "Jason Schwartzman",
    "Mark Rylance",
+   "Jason Schwartzman",
    "Ike Barinholtz",
    "Chris O'Dowd",
-   "Billie Lourd",
    "Zosia Mamet",
+   "Billie Lourd",
    "Yura Borisov",
    "Angus Imrie",
    "Nicholas Hamilton",
    "Monica Barbaro",
+   "Thaddea Graham",
    "Cooper Hoffman",
-   "Cooper Koch",
-   "Thaddea Graham"
+   "Cooper Koch"
   ],
   "country": [
    "United Kingdom",
@@ -8898,7 +9148,7 @@
   ],
   "date": "2026-10-05",
   "year": 2026,
-  "lastUpdated": "2026-12-31T09:25:25+00:00",
+  "lastUpdated": "2027-01-01T09:46:23+00:00",
   "sourceUrl": "https://en.wikipedia.org/wiki/Artificial_(2026_film)"
  },
  {
@@ -8923,7 +9173,7 @@
   ],
   "date": "2026-10-02",
   "year": 2026,
-  "lastUpdated": "2026-12-31T09:25:25+00:00",
+  "lastUpdated": "2027-01-01T09:46:23+00:00",
   "sourceUrl": "https://en.wikipedia.org/wiki/The_Last_First:_Winter_K2"
  },
  {
@@ -8934,8 +9184,8 @@
   "description": "2025 film directed by James McAvoy",
   "article": "https://en.wikipedia.org/wiki/California_Schemin%27",
   "genre": [
-   "biographical film",
-   "musical film"
+   "musical film",
+   "biographical film"
   ],
   "director": [
    "James McAvoy"
@@ -8954,7 +9204,7 @@
   ],
   "date": "2026-10-02",
   "year": 2026,
-  "lastUpdated": "2026-12-31T09:25:25+00:00",
+  "lastUpdated": "2027-01-01T09:46:23+00:00",
   "sourceUrl": "https://en.wikipedia.org/wiki/California_Schemin%27"
  },
  {
@@ -8981,7 +9231,7 @@
   ],
   "date": "2026-10-02",
   "year": 2026,
-  "lastUpdated": "2026-12-31T09:25:25+00:00",
+  "lastUpdated": "2027-01-01T09:46:23+00:00",
   "sourceUrl": "https://en.wikipedia.org/wiki/Doing_Life"
  },
  {
@@ -9004,7 +9254,7 @@
   ],
   "date": "2026-10-02",
   "year": 2026,
-  "lastUpdated": "2026-12-31T09:25:25+00:00",
+  "lastUpdated": "2027-01-01T09:46:23+00:00",
   "sourceUrl": "https://en.wikipedia.org/wiki/Infirmary_(film)"
  },
  {
@@ -9021,17 +9271,17 @@
    "Jeremy Garelick"
   ],
   "cast": [
-   "Henry Winkler",
    "Owen Wilson",
-   "Ty Dolla Sign",
-   "Travis Scott",
-   "Ski Mask the Slump God",
-   "Dominic Fike",
-   "Matt Rife",
-   "Christian Convery",
-   "Sexyy Red",
+   "Henry Winkler",
    "Olivia Luccardi",
-   "Christine Ko"
+   "Ski Mask the Slump God",
+   "Travis Scott",
+   "Ty Dolla Sign",
+   "Christine Ko",
+   "Sexyy Red",
+   "Dominic Fike",
+   "Christian Convery",
+   "Matt Rife"
   ],
   "country": [
    "United States"
@@ -9041,7 +9291,7 @@
   ],
   "date": "2026-10-02",
   "year": 2026,
-  "lastUpdated": "2026-12-31T09:25:25+00:00",
+  "lastUpdated": "2027-01-01T09:46:23+00:00",
   "sourceUrl": "https://en.wikipedia.org/wiki/Rolling_Loud:_The_Movie"
  },
  {
@@ -9058,20 +9308,20 @@
    "Tony Gilroy"
   ],
   "cast": [
-   "Matthew Lillard",
    "Thomas Kretschmann",
+   "Matthew Lillard",
    "Olivia Wilde",
+   "Zlatko Burić",
    "Hank Azaria",
    "JoBeth Williams",
    "Margarita Levieva",
-   "Zlatko Burić",
    "Will Arnett",
    "Barry Livingston",
-   "Erik Griffin",
    "Stephanie Sigman",
+   "Erik Griffin",
+   "Eva Victor",
    "Adam Rose",
-   "Alexa Swinton",
-   "Eva Victor"
+   "Alexa Swinton"
   ],
   "country": [
    "United States"
@@ -9081,7 +9331,7 @@
   ],
   "date": "2026-10-02",
   "year": 2026,
-  "lastUpdated": "2026-12-31T09:25:25+00:00",
+  "lastUpdated": "2027-01-01T09:46:23+00:00",
   "sourceUrl": "https://en.wikipedia.org/wiki/Behemoth!"
  },
  {
@@ -9098,8 +9348,8 @@
    "Reed Van Dyk"
   ],
   "cast": [
-   "Hiam Abbass",
    "Kenneth Branagh",
+   "Hiam Abbass",
    "Boyd Holbrook"
   ],
   "country": [
@@ -9107,7 +9357,7 @@
   ],
   "date": "2026-10-02",
   "year": 2026,
-  "lastUpdated": "2026-12-31T09:25:25+00:00",
+  "lastUpdated": "2027-01-01T09:46:23+00:00",
   "sourceUrl": "https://en.wikipedia.org/wiki/Atonement_(2026_film)"
  },
  {
@@ -9124,9 +9374,9 @@
    "Abhishek Pathak"
   ],
   "cast": [
-   "Shriya Saran",
-   "Tabu",
    "Ajay Devgn",
+   "Tabu",
+   "Shriya Saran",
    "Prakash Raj",
    "Jaideep Ahlawat",
    "Rajat Kapoor",
@@ -9140,7 +9390,7 @@
   ],
   "date": "2026-10-02",
   "year": 2026,
-  "lastUpdated": "2026-12-31T09:25:25+00:00",
+  "lastUpdated": "2027-01-01T09:46:23+00:00",
   "sourceUrl": "https://en.wikipedia.org/wiki/Drishyam:_The_Conclusion"
  },
  {
@@ -9160,24 +9410,24 @@
    "Alejandro González Iñárritu"
   ],
   "cast": [
+   "Sophie Wilde",
+   "Tom Cruise",
    "Sandra Hüller",
    "John Goodman",
-   "Tom Cruise",
    "Michael Stuhlbarg",
    "Robert John Burke",
    "Burn Gorman",
    "Corey Johnson",
+   "Riz Ahmed",
    "Jesse Plemons",
    "Pip Torrens",
-   "Riz Ahmed",
    "Danny Kirrane",
-   "Emma D'Arcy",
-   "Sophie Wilde"
+   "Emma D'Arcy"
   ],
   "country": [
-   "United Kingdom",
    "Mexico",
-   "United States"
+   "United States",
+   "United Kingdom"
   ],
   "language": [
    "Spanish",
@@ -9185,7 +9435,7 @@
   ],
   "date": "2026-10-01",
   "year": 2026,
-  "lastUpdated": "2026-12-31T09:25:25+00:00",
+  "lastUpdated": "2027-01-01T09:46:23+00:00",
   "sourceUrl": "https://en.wikipedia.org/wiki/Digger_(2026_film)"
  },
  {
@@ -9205,10 +9455,10 @@
    "Michael Showalter"
   ],
   "cast": [
-   "Anne Hathaway",
    "Josh Hartnett",
-   "Irina Dvorovenko",
-   "Ismaël Cruz Córdova"
+   "Anne Hathaway",
+   "Ismaël Cruz Córdova",
+   "Irina Dvorovenko"
   ],
   "country": [
    "United States"
@@ -9218,7 +9468,7 @@
   ],
   "date": "2026-10-01",
   "year": 2026,
-  "lastUpdated": "2026-12-31T09:25:25+00:00",
+  "lastUpdated": "2027-01-01T09:46:23+00:00",
   "sourceUrl": "https://en.wikipedia.org/wiki/Verity_(film)"
  },
  {
@@ -9235,10 +9485,10 @@
    "Brett Sullivan"
   ],
   "cast": [
-   "Reeve Carney",
-   "André De Shields",
    "Patrick Page",
    "Eva Noblezada",
+   "Reeve Carney",
+   "André De Shields",
    "Amber Gray"
   ],
   "country": [
@@ -9250,7 +9500,7 @@
   ],
   "date": "2026-10-01",
   "year": 2026,
-  "lastUpdated": "2026-12-31T09:25:25+00:00",
+  "lastUpdated": "2027-01-01T09:46:23+00:00",
   "sourceUrl": "https://en.wikipedia.org/wiki/Hadestown:_The_Musical"
  },
  {
@@ -9276,7 +9526,7 @@
   ],
   "date": "2026-09-30",
   "year": 2026,
-  "lastUpdated": "2026-12-31T09:25:25+00:00",
+  "lastUpdated": "2027-01-01T09:46:23+00:00",
   "sourceUrl": "https://www.wikidata.org/wiki/Q140930504"
  },
  {
@@ -9303,7 +9553,7 @@
   "poster": "http://commons.wikimedia.org/wiki/Special:FilePath/India%20As%20I%20Didn%27t%20Know%20Her%20Primary%20Poster.png",
   "date": "2026-09-27",
   "year": 2026,
-  "lastUpdated": "2026-12-31T09:25:25+00:00",
+  "lastUpdated": "2027-01-01T09:46:23+00:00",
   "sourceUrl": "https://www.wikidata.org/wiki/Q142202288"
  },
  {
@@ -9321,9 +9571,9 @@
   ],
   "cast": [
    "Rinko Kikuchi",
-   "Damián Alcázar",
    "Alberto Guerra “Narizón”",
    "You",
+   "Damián Alcázar",
    "Alejandro Edda"
   ],
   "country": [
@@ -9334,7 +9584,7 @@
   ],
   "date": "2026-09-25",
   "year": 2026,
-  "lastUpdated": "2026-12-31T09:25:25+00:00",
+  "lastUpdated": "2027-01-01T09:46:23+00:00",
   "sourceUrl": "https://en.wikipedia.org/wiki/Ha-Chan,_Shake_Your_Booty!"
  },
  {
@@ -9353,24 +9603,24 @@
    "Janus Metz Pedersen"
   ],
   "cast": [
+   "Annabelle Wallis",
    "Russell Crowe",
    "Shailene Woodley",
-   "Annabelle Wallis",
+   "Jacob Tremblay",
    "Alexander Ludwig",
-   "Jason Cavalier",
-   "Marc Menchaca",
-   "Bruce Ramsay",
    "Steven Ogg",
-   "Matthew Kevin Anderson",
    "Christopher de Courcy-Ireland",
+   "Jason Cavalier",
+   "Bruce Ramsay",
    "Brett Watson",
    "Jonah Carson",
    "Veronica Bergr",
    "Jace Fleming",
    "Sam Beaton",
-   "Gus Halper",
+   "Matthew Kevin Anderson",
+   "Marc Menchaca",
    "Tanya Clarke",
-   "Jacob Tremblay",
+   "Gus Halper",
    "Michael Buie"
   ],
   "country": [
@@ -9381,7 +9631,7 @@
   ],
   "date": "2026-09-25",
   "year": 2026,
-  "lastUpdated": "2026-12-31T09:25:25+00:00",
+  "lastUpdated": "2027-01-01T09:46:23+00:00",
   "sourceUrl": "https://en.wikipedia.org/wiki/Unabomber_(film)"
  },
  {
@@ -9398,14 +9648,13 @@
    "Bassam Tariq"
   ],
   "cast": [
-   "John Cho",
-   "Giancarlo Esposito",
    "Mahershala Ali",
-   "Laith Nakli",
+   "John Cho",
    "Tiffany Boone",
-   "Tramell Tillman",
+   "Laith Nakli",
+   "Abubakr Ali",
    "Adia",
-   "Abubakr Ali"
+   "Tramell Tillman"
   ],
   "country": [
    "United States"
@@ -9415,7 +9664,7 @@
   ],
   "date": "2026-09-25",
   "year": 2026,
-  "lastUpdated": "2026-12-31T09:25:25+00:00",
+  "lastUpdated": "2027-01-01T09:46:23+00:00",
   "sourceUrl": "https://en.wikipedia.org/wiki/Your_Mother_Your_Mother_Your_Mother"
  },
  {
@@ -9435,8 +9684,8 @@
   "cast": [
    "Nick Robinson",
    "Emilia Jones",
-   "Nicholas Cirillo",
-   "Gralen Bryant Banks"
+   "Gralen Bryant Banks",
+   "Nicholas Cirillo"
   ],
   "country": [
    "United States"
@@ -9446,7 +9695,7 @@
   ],
   "date": "2026-09-25",
   "year": 2026,
-  "lastUpdated": "2026-12-31T09:25:25+00:00",
+  "lastUpdated": "2027-01-01T09:46:23+00:00",
   "sourceUrl": "https://en.wikipedia.org/wiki/Charlie_Harper_(film)"
  },
  {
@@ -9463,8 +9712,8 @@
    "Tamannaah Bhatia",
    "Shweta Tiwari",
    "Anup Soni",
-   "Maniesh Paul",
    "Sidharth Malhotra",
+   "Maniesh Paul",
    "Sunil Grover"
   ],
   "country": [
@@ -9475,7 +9724,7 @@
   ],
   "date": "2026-09-25",
   "year": 2026,
-  "lastUpdated": "2026-12-31T09:25:25+00:00",
+  "lastUpdated": "2027-01-01T09:46:23+00:00",
   "sourceUrl": "https://en.wikipedia.org/wiki/The_Vvaan:_Force_of_the_Forrest"
  },
  {
@@ -9486,102 +9735,102 @@
   "description": "2019 film directed by Anthony and Joe Russo",
   "article": "https://en.wikipedia.org/wiki/Avengers:_Endgame",
   "genre": [
+   "superhero film",
    "action film",
-   "adventure film",
-   "superhero film"
+   "adventure film"
   ],
   "director": [
    "Joe Russo",
    "Anthony Russo"
   ],
   "cast": [
-   "Chris Evans",
-   "Brie Larson",
-   "Samuel L. Jackson",
    "Zoe Saldaña",
+   "Tilda Swinton",
+   "Stan Lee",
+   "Sean Gunn",
+   "Ken Jeong",
+   "Samuel L. Jackson",
+   "Angela Bassett",
+   "Linda Cardellini",
+   "Karen Gillan",
+   "Benedict Cumberbatch",
+   "Cobie Smulders",
+   "Rene Russo",
+   "Chris Pratt",
+   "Elizabeth Olsen",
+   "Chris Evans",
+   "Tessa Thompson",
+   "Don Cheadle",
+   "John Slattery",
+   "Scarlett Johansson",
+   "Josh Brolin",
+   "Gwyneth Paltrow",
    "Dave Bautista",
    "Chris Hemsworth",
    "Robert Redford",
    "Robert Downey Jr.",
-   "Scarlett Johansson",
-   "Josh Brolin",
-   "Stan Lee",
-   "Marisa Tomei",
-   "Gwyneth Paltrow",
-   "Tilda Swinton",
-   "Angela Bassett",
-   "Linda Cardellini",
+   "Brie Larson",
    "William Hurt",
-   "Elizabeth Olsen",
-   "Don Cheadle",
-   "Karen Gillan",
-   "Rene Russo",
-   "Tessa Thompson",
-   "Cobie Smulders",
-   "Benedict Cumberbatch",
-   "John Slattery",
-   "Jon Favreau",
-   "Sean Gunn",
-   "Ken Jeong",
-   "Danai Gurira",
-   "Ty Simpkins",
-   "Yvette Nicole Brown",
-   "Sebastian Stan",
-   "Tom Wisdom",
-   "Jim Starlin",
-   "Tom Holland",
-   "Callan Mulvey",
-   "Chris Pratt",
-   "Hiroyuki Sanada",
-   "Ameenah Kaplan",
-   "Joe Russo",
-   "John Posey",
-   "Benedict Wong",
-   "Robert Pralgo",
-   "Taika Waititi",
+   "Marisa Tomei",
+   "Ross Marquand",
+   "Terry Notary",
    "James D'Arcy",
    "Frank Grillo",
+   "Monique Ganderton",
+   "Patrick Gorman",
+   "Aaron Lazar",
+   "Callan Mulvey",
+   "Emma Fuhrmann",
    "Jackson A. Dunn",
    "Cade Woodward",
    "Lexi Rabe",
    "Ben Sakamoto",
-   "Jimmy Ray Pickens",
-   "Brian Schaeffer",
-   "Michael James Shaw",
-   "Aaron Lazar",
-   "James Lin",
-   "Olaniyan Thurmon",
    "Ava Russo",
    "Lia Mariella Russo",
    "Julian Russo",
    "Taylor Patterson",
    "Agostino Rosalina",
    "Lee Moore",
-   "Jacob Batalon",
-   "Michael A. Cook",
-   "Brent McGee",
-   "Winston Duke",
-   "Sam Hargrave",
-   "Maximiliano Hernández",
-   "Tom Vaughan-Lawlor",
-   "Monique Ganderton",
-   "Patrick Gorman",
+   "Taika Waititi",
+   "Jon Favreau",
+   "Ty Simpkins",
+   "James Lin",
+   "Olaniyan Thurmon",
+   "Jennifer Elmore",
+   "Danai Gurira",
+   "Benedict Wong",
+   "Robert Pralgo",
+   "Hiroyuki Sanada",
+   "Tom Wisdom",
+   "Jim Starlin",
+   "Tom Holland",
+   "Mike Lutz",
+   "Yvette Nicole Brown",
+   "Sebastian Stan",
    "Bazlo LeClair",
    "Loen LeClair",
    "Matthew Berry",
    "Joy McAvoy",
    "John Michael Morris",
    "Jamie Wedel",
-   "Ross Marquand",
-   "Terry Notary",
-   "Emma Fuhrmann",
+   "Jimmy Ray Pickens",
+   "Brian Schaeffer",
+   "Michael James Shaw",
+   "Maximiliano Hernández",
+   "Tom Vaughan-Lawlor",
+   "Jacob Batalon",
+   "Michael A. Cook",
+   "Brent McGee",
+   "Winston Duke",
+   "Ameenah Kaplan",
+   "Joe Russo",
+   "John Posey",
+   "Sam Hargrave",
    "Anthony G. Breed",
    "Erica Ribley",
    "Hye Jin Jang",
    "Russell Bobbitt",
-   "Jack Champion",
-   "Jennifer Elmore",
-   "Mike Lutz"
+   "Jack Champion"
   ],
   "country": [
    "United States"
@@ -9591,7 +9840,7 @@
   ],
   "date": "2026-09-24",
   "year": 2026,
-  "lastUpdated": "2026-12-31T09:25:25+00:00",
+  "lastUpdated": "2027-01-01T09:46:23+00:00",
   "sourceUrl": "https://en.wikipedia.org/wiki/Avengers:_Endgame"
  },
  {
@@ -9620,7 +9869,7 @@
   ],
   "date": "2026-09-24",
   "year": 2026,
-  "lastUpdated": "2026-12-31T09:25:25+00:00",
+  "lastUpdated": "2027-01-01T09:46:23+00:00",
   "sourceUrl": "https://en.wikipedia.org/wiki/The_Florist"
  },
  {
@@ -9637,8 +9886,8 @@
    "David Ayer"
   ],
   "cast": [
-   "Brad Pitt",
    "J. K. Simmons",
+   "Brad Pitt",
    "Anna Lambe"
   ],
   "country": [
@@ -9649,7 +9898,7 @@
   ],
   "date": "2026-09-24",
   "year": 2026,
-  "lastUpdated": "2026-12-31T09:25:25+00:00",
+  "lastUpdated": "2027-01-01T09:46:23+00:00",
   "sourceUrl": "https://en.wikipedia.org/wiki/Heart_of_the_Beast"
  },
  {
@@ -9670,7 +9919,7 @@
   ],
   "date": "2026-09-24",
   "year": 2026,
-  "lastUpdated": "2026-12-31T09:25:25+00:00",
+  "lastUpdated": "2027-01-01T09:46:23+00:00",
   "sourceUrl": "https://www.wikidata.org/wiki/Q141256275"
  },
  {
@@ -9687,10 +9936,10 @@
    "Claire Scanlon"
   ],
   "cast": [
-   "Tom Bateman",
-   "Jaboukie Young-White",
-   "Arty Froushan",
    "Rachel Marsh",
+   "Tom Bateman",
+   "Arty Froushan",
+   "Jaboukie Young-White",
    "Lili Reinhart"
   ],
   "country": [
@@ -9701,7 +9950,7 @@
   ],
   "date": "2026-09-23",
   "year": 2026,
-  "lastUpdated": "2026-12-31T09:25:25+00:00",
+  "lastUpdated": "2027-01-01T09:46:23+00:00",
   "sourceUrl": "https://en.wikipedia.org/wiki/The_Love_Hypothesis_(film)"
  },
  {
@@ -9726,7 +9975,7 @@
   ],
   "date": "2026-09-18",
   "year": 2026,
-  "lastUpdated": "2026-12-31T09:25:25+00:00",
+  "lastUpdated": "2027-01-01T09:46:23+00:00",
   "sourceUrl": "https://en.wikipedia.org/wiki/The_History_of_Concrete"
  },
  {
@@ -9745,8 +9994,8 @@
   "cast": [
    "Juliette Binoche",
    "Tom Courtenay",
-   "Anna Calder-Marshall",
    "Steven Cree",
+   "Anna Calder-Marshall",
    "Florence Hunt"
   ],
   "country": [
@@ -9758,7 +10007,7 @@
   ],
   "date": "2026-09-18",
   "year": 2026,
-  "lastUpdated": "2026-12-31T09:25:25+00:00",
+  "lastUpdated": "2027-01-01T09:46:23+00:00",
   "sourceUrl": "https://en.wikipedia.org/wiki/Queen_at_Sea"
  },
  {
@@ -9791,7 +10040,7 @@
   ],
   "date": "2026-09-18",
   "year": 2026,
-  "lastUpdated": "2026-12-31T09:25:25+00:00",
+  "lastUpdated": "2027-01-01T09:46:23+00:00",
   "sourceUrl": "https://en.wikipedia.org/wiki/Best_of_the_Best_(2026_film)"
  },
  {
@@ -9808,11 +10057,11 @@
    "Wayne Wang"
   ],
   "cast": [
+   "Asana Mamoru",
    "Fan Bingbing",
    "Youki Kudoh",
    "Takumi Saito",
-   "Lily Franky",
-   "Asana Mamoru"
+   "Lily Franky"
   ],
   "country": [
    "United States",
@@ -9823,7 +10072,7 @@
   ],
   "date": "2026-09-18",
   "year": 2026,
-  "lastUpdated": "2026-12-31T09:25:25+00:00",
+  "lastUpdated": "2027-01-01T09:46:23+00:00",
   "sourceUrl": "https://en.wikipedia.org/wiki/Diary_of_a_Mad_Old_Man_(2026_film)"
  },
  {
@@ -9841,8 +10090,8 @@
   ],
   "cast": [
    "Logan Marshall-Green",
-   "Kiana Madeira",
-   "Jessica Rothe"
+   "Jessica Rothe",
+   "Kiana Madeira"
   ],
   "country": [
    "Germany",
@@ -9853,7 +10102,7 @@
   ],
   "date": "2026-09-17",
   "year": 2026,
-  "lastUpdated": "2026-12-31T09:25:25+00:00",
+  "lastUpdated": "2027-01-01T09:46:23+00:00",
   "sourceUrl": "https://en.wikipedia.org/wiki/Beware_Boi%C3%BAna"
  },
  {
@@ -9865,16 +10114,16 @@
   "article": "https://en.wikipedia.org/wiki/Clean_Hands_(2026_film)",
   "genre": [
    "drama film",
-   "biographical film",
-   "crime film"
+   "crime film",
+   "biographical film"
   ],
   "director": [
    "Jake Allyn"
   ],
   "cast": [
+   "Zach Braff",
    "Lucas Till",
    "Abigail Spencer",
-   "Zach Braff",
    "Holt McCallany",
    "Esther McGregor"
   ],
@@ -9886,7 +10135,7 @@
   ],
   "date": "2026-09-17",
   "year": 2026,
-  "lastUpdated": "2026-12-31T09:25:25+00:00",
+  "lastUpdated": "2027-01-01T09:46:23+00:00",
   "sourceUrl": "https://en.wikipedia.org/wiki/Clean_Hands_(2026_film)"
  },
  {
@@ -9908,8 +10157,8 @@
    "Bob Odenkirk",
    "Brendan Fletcher",
    "Billy MacLellan",
-   "Peter Shinkoda",
-   "Jess McLeod"
+   "Jess McLeod",
+   "Peter Shinkoda"
   ],
   "country": [
    "United States",
@@ -9920,7 +10169,7 @@
   ],
   "date": "2026-09-17",
   "year": 2026,
-  "lastUpdated": "2026-12-31T09:25:25+00:00",
+  "lastUpdated": "2027-01-01T09:46:23+00:00",
   "sourceUrl": "https://en.wikipedia.org/wiki/Normal_(2025_film)"
  },
  {
@@ -9945,7 +10194,7 @@
   ],
   "date": "2026-09-17",
   "year": 2026,
-  "lastUpdated": "2026-12-31T09:25:25+00:00",
+  "lastUpdated": "2027-01-01T09:46:23+00:00",
   "sourceUrl": "https://en.wikipedia.org/wiki/Optimus_Prime:_Awakening"
  },
  {
@@ -9964,8 +10213,8 @@
   ],
   "cast": [
    "Jason Gray-Stanford",
-   "Erin Davie",
-   "Jonathan Majors"
+   "Jonathan Majors",
+   "Erin Davie"
   ],
   "country": [
    "United States"
@@ -9975,7 +10224,7 @@
   ],
   "date": "2026-09-16",
   "year": 2026,
-  "lastUpdated": "2026-12-31T09:25:25+00:00",
+  "lastUpdated": "2027-01-01T09:46:23+00:00",
   "sourceUrl": "https://en.wikipedia.org/wiki/Run_Hide_Fight:_Infidels"
  },
  {
@@ -10005,7 +10254,7 @@
   "article": "https://en.wikipedia.org/wiki/The_Invite",
   "date": "2026-09-16",
   "year": 2026,
-  "lastUpdated": "2026-12-31T09:25:25+00:00",
+  "lastUpdated": "2027-01-01T09:46:23+00:00",
   "sourceUrl": "https://en.wikipedia.org/wiki/The_Invite"
  },
  {
@@ -10022,8 +10271,8 @@
    "Yoko Okumura"
   ],
   "cast": [
-   "Jaden Michael",
-   "Mckenna Grace"
+   "Mckenna Grace",
+   "Jaden Michael"
   ],
   "country": [
    "United States"
@@ -10033,7 +10282,7 @@
   ],
   "date": "2026-09-15",
   "year": 2026,
-  "lastUpdated": "2026-12-31T09:25:25+00:00",
+  "lastUpdated": "2027-01-01T09:46:23+00:00",
   "sourceUrl": "https://en.wikipedia.org/wiki/The_Last_Kiss_(2026_film)"
  },
  {
@@ -10045,22 +10294,22 @@
   "article": "https://en.wikipedia.org/wiki/Resident_Evil_(2026_film)",
   "genre": [
    "horror film",
-   "science fiction film",
    "zombie film",
-   "epidemic film"
+   "epidemic film",
+   "science fiction film"
   ],
   "director": [
    "Zach Cregger"
   ],
   "cast": [
-   "Karel Dobrý",
    "Will Merrick",
+   "Karel Dobrý",
    "Austin Abrams",
    "Paul Walter Hauser",
-   "Kali Reis",
    "Jo Martin",
    "Griffin Newman",
-   "Zach Cherry"
+   "Zach Cherry",
+   "Kali Reis"
   ],
   "country": [
    "Germany",
@@ -10072,7 +10321,7 @@
   ],
   "date": "2026-09-15",
   "year": 2026,
-  "lastUpdated": "2026-12-31T09:25:25+00:00",
+  "lastUpdated": "2027-01-01T09:46:23+00:00",
   "sourceUrl": "https://en.wikipedia.org/wiki/Resident_Evil_(2026_film)"
  },
  {
@@ -10090,16 +10339,16 @@
    "Takashi Miike"
   ],
   "cast": [
-   "Shun Oguri",
-   "Jun Murakami",
    "Hiroshi Tachi",
-   "Jun Kunimura",
-   "Takanori Iwata",
+   "Shun Oguri",
+   "Shūhei Nomura",
+   "Jun Murakami",
    "Nanase Nishino",
    "Shōtarō Mamiya",
    "Lily James",
    "Liv Morgan",
-   "Shūhei Nomura"
+   "Jun Kunimura",
+   "Takanori Iwata"
   ],
   "country": [
    "United Kingdom",
@@ -10111,7 +10360,7 @@
   ],
   "date": "2026-09-14",
   "year": 2026,
-  "lastUpdated": "2026-12-31T09:25:25+00:00",
+  "lastUpdated": "2027-01-01T09:46:23+00:00",
   "sourceUrl": "https://en.wikipedia.org/wiki/Bad_Lieutenant:_Tokyo"
  },
  {
@@ -10129,15 +10378,15 @@
    "Anton Corbijn"
   ],
   "cast": [
-   "Juliet Stevenson",
    "Helen Mirren",
+   "Juliet Stevenson",
    "Alden Ehrenreich",
    "Olivia Cooke"
   ],
   "country": [
    "United Kingdom",
-   "Italy",
    "Switzerland",
+   "Italy",
    "United States"
   ],
   "language": [
@@ -10145,7 +10394,7 @@
   ],
   "date": "2026-09-14",
   "year": 2026,
-  "lastUpdated": "2026-12-31T09:25:25+00:00",
+  "lastUpdated": "2027-01-01T09:46:23+00:00",
   "sourceUrl": "https://en.wikipedia.org/wiki/A_Talent_for_Murder_(2026_film)"
  },
  {
@@ -10162,7 +10411,7 @@
   ],
   "date": "2026-09-14",
   "year": 2026,
-  "lastUpdated": "2026-12-31T09:25:25+00:00",
+  "lastUpdated": "2027-01-01T09:46:23+00:00",
   "sourceUrl": "https://www.wikidata.org/wiki/Q141257412"
  },
  {
@@ -10180,10 +10429,10 @@
   ],
   "cast": [
    "Catherine Keener",
-   "Patrick Schwarzenegger",
    "Corey Johnson",
-   "Margaret Qualley",
    "Gabriel Basso",
+   "Patrick Schwarzenegger",
+   "Margaret Qualley",
    "Aaron Pierre",
    "Tamara Lawrance"
   ],
@@ -10195,7 +10444,7 @@
   ],
   "date": "2026-09-13",
   "year": 2026,
-  "lastUpdated": "2026-12-31T09:25:25+00:00",
+  "lastUpdated": "2027-01-01T09:46:23+00:00",
   "sourceUrl": "https://en.wikipedia.org/wiki/Love_of_Your_Life_(film)"
  },
  {
@@ -10205,22 +10454,22 @@
   "title": "The Life and Deaths of Wilson Shedd",
   "description": "film directed by Tim Blake Nelson",
   "genre": [
-   "drama film",
    "prison film",
-   "thriller film"
+   "thriller film",
+   "drama film"
   ],
   "director": [
    "Tim Blake Nelson"
   ],
   "cast": [
-   "Elizabeth Marvel",
    "Amanda Seyfried",
+   "Elizabeth Marvel",
    "Missi Pyle",
-   "Wunmi Mosaku",
    "Scoot McNairy",
-   "William Jackson Harper",
+   "Wunmi Mosaku",
    "Grant Harvey",
-   "Devyn Tyler"
+   "Devyn Tyler",
+   "William Jackson Harper"
   ],
   "country": [
    "United States"
@@ -10231,7 +10480,7 @@
   "article": "https://en.wikipedia.org/wiki/The_Life_and_Deaths_of_Wilson_Shedd",
   "date": "2026-09-13",
   "year": 2026,
-  "lastUpdated": "2026-12-31T09:25:25+00:00",
+  "lastUpdated": "2027-01-01T09:46:23+00:00",
   "sourceUrl": "https://en.wikipedia.org/wiki/The_Life_and_Deaths_of_Wilson_Shedd"
  },
  {
@@ -10248,15 +10497,15 @@
    "Lauren Miller"
   ],
   "cast": [
-   "Seth Rogen",
    "Sharon Stone",
+   "David Strathairn",
    "Anna Kendrick",
+   "Seth Rogen",
    "Ed Helms",
    "Dan Stevens",
-   "David Strathairn",
-   "Issa Rae",
-   "Zach Cherry",
    "Kate Berlant",
+   "Zach Cherry",
+   "Issa Rae",
    "Ashley Park"
   ],
   "country": [
@@ -10267,7 +10516,7 @@
   ],
   "date": "2026-09-12",
   "year": 2026,
-  "lastUpdated": "2026-12-31T09:25:25+00:00",
+  "lastUpdated": "2027-01-01T09:46:23+00:00",
   "sourceUrl": "https://en.wikipedia.org/wiki/Babies_(2026_film)"
  },
  {
@@ -10294,7 +10543,7 @@
   ],
   "date": "2026-09-12",
   "year": 2026,
-  "lastUpdated": "2026-12-31T09:25:25+00:00",
+  "lastUpdated": "2027-01-01T09:46:23+00:00",
   "sourceUrl": "https://en.wikipedia.org/wiki/The_Surgeon_(film)"
  },
  {
@@ -10314,16 +10563,16 @@
   "cast": [
    "AnnaSophia Robb",
    "Matt Dillon",
-   "Tracy Letts",
    "Toby Kebbell",
    "Erik Palladino",
-   "Jay Duplass",
-   "Rob Demery",
-   "Trevor St. John",
    "Robert Morgan",
-   "P.J. Byrne",
+   "Tracy Letts",
+   "Trevor St. John",
    "Stephan James",
-   "Anthony Ippolito"
+   "Jay Duplass",
+   "P.J. Byrne",
+   "Anthony Ippolito",
+   "Rob Demery"
   ],
   "country": [
    "United States"
@@ -10333,7 +10582,7 @@
   ],
   "date": "2026-09-12",
   "year": 2026,
-  "lastUpdated": "2026-12-31T09:25:25+00:00",
+  "lastUpdated": "2027-01-01T09:46:23+00:00",
   "sourceUrl": "https://en.wikipedia.org/wiki/I_Play_Rocky"
  },
  {
@@ -10353,13 +10602,13 @@
   "cast": [
    "Patricia Arquette",
    "Gregory Alan Williams",
-   "Ryan Eggold",
    "Tom McCarthy",
    "Garret Dillahunt",
+   "Ryan Eggold",
    "Michael Chernus",
-   "Danielle Macdonald",
+   "Owen Teague",
    "Harlow Jane",
-   "Owen Teague"
+   "Danielle Macdonald"
   ],
   "country": [
    "United States"
@@ -10369,7 +10618,7 @@
   ],
   "date": "2026-09-12",
   "year": 2026,
-  "lastUpdated": "2026-12-31T09:25:25+00:00",
+  "lastUpdated": "2027-01-01T09:46:23+00:00",
   "sourceUrl": "https://en.wikipedia.org/wiki/Evil_Genius_(film)"
  },
  {
@@ -10387,14 +10636,14 @@
   ],
   "cast": [
    "Chris Rock",
-   "Anna Kendrick",
    "Kelli Garner",
    "Topher Grace",
-   "Daniel Kaluuya",
    "Anthony Anderson",
+   "Anna Kendrick",
+   "Daniel Kaluuya",
+   "Adam Driver",
    "Amy Landecker",
-   "Rich Sommer",
-   "Adam Driver"
+   "Rich Sommer"
   ],
   "country": [
    "United States"
@@ -10404,7 +10653,7 @@
   ],
   "date": "2026-09-12",
   "year": 2026,
-  "lastUpdated": "2026-12-31T09:25:25+00:00",
+  "lastUpdated": "2027-01-01T09:46:23+00:00",
   "sourceUrl": "https://en.wikipedia.org/wiki/Misty_Green"
  },
  {
@@ -10412,7 +10661,7 @@
   "category": "hollywood",
   "added": "2026-12-15T04:04:23+00:00",
   "title": "The Fix",
-  "description": "upcoming film directed by Guy Moshe",
+  "description": "2026 film directed by Guy Moshe",
   "article": "https://en.wikipedia.org/wiki/The_Fix_(2026_film)",
   "genre": [
    "action film"
@@ -10424,9 +10673,9 @@
    "Liam Neeson",
    "Zachary Levi",
    "Annet Mahendru",
-   "Grant Harvey",
    "Elnaaz Norouzi",
-   "Augusto Aguilera"
+   "Augusto Aguilera",
+   "Grant Harvey"
   ],
   "country": [
    "United States"
@@ -10436,7 +10685,7 @@
   ],
   "date": "2026-09-11",
   "year": 2026,
-  "lastUpdated": "2026-12-31T09:25:25+00:00",
+  "lastUpdated": "2027-01-01T09:46:23+00:00",
   "sourceUrl": "https://en.wikipedia.org/wiki/The_Fix_(2026_film)"
  },
  {
@@ -10468,7 +10717,7 @@
   ],
   "date": "2026-09-11",
   "year": 2026,
-  "lastUpdated": "2026-12-31T09:25:25+00:00",
+  "lastUpdated": "2027-01-01T09:46:23+00:00",
   "sourceUrl": "https://en.wikipedia.org/wiki/Always_Lalisa"
  },
  {
@@ -10479,15 +10728,15 @@
   "description": "2026 American family film directed by Danny LeGare",
   "article": "https://en.wikipedia.org/wiki/Not_My_Dog",
   "genre": [
-   "adventure film",
-   "family film"
+   "family film",
+   "adventure film"
   ],
   "director": [
    "Danny LeGare"
   ],
   "cast": [
-   "Marika Domińczyk",
    "Eric Roberts",
+   "Marika Domińczyk",
    "Dan Lauria",
    "Jeremy London",
    "Mark Famiglietti",
@@ -10502,7 +10751,7 @@
   ],
   "date": "2026-09-11",
   "year": 2026,
-  "lastUpdated": "2026-12-31T09:25:25+00:00",
+  "lastUpdated": "2027-01-01T09:46:23+00:00",
   "sourceUrl": "https://en.wikipedia.org/wiki/Not_My_Dog"
  },
  {
@@ -10519,11 +10768,11 @@
   "cast": [
    "Nina Hoss",
    "Jason Isaacs",
-   "Carmen Ejogo",
    "Gillian Anderson",
+   "Carmen Ejogo",
+   "Chloe Bailey",
    "Nico Hiraga",
-   "Chase Infiniti",
-   "Chloe Bailey"
+   "Chase Infiniti"
   ],
   "country": [
    "United States"
@@ -10533,7 +10782,7 @@
   ],
   "date": "2026-09-11",
   "year": 2026,
-  "lastUpdated": "2026-12-31T09:25:25+00:00",
+  "lastUpdated": "2027-01-01T09:46:23+00:00",
   "sourceUrl": "https://en.wikipedia.org/wiki/The_Julia_Set"
  },
  {
@@ -10551,8 +10800,8 @@
    "Grant Gee"
   ],
   "cast": [
-   "Laurie Metcalf",
    "Bill Pullman",
+   "Laurie Metcalf",
    "Katie McGrath",
    "Anders Danielsen Lie",
    "Valene Kane",
@@ -10560,15 +10809,15 @@
   ],
   "country": [
    "United Kingdom",
-   "United States",
-   "Republic of Ireland"
+   "Republic of Ireland",
+   "United States"
   ],
   "language": [
    "English"
   ],
   "date": "2026-09-11",
   "year": 2026,
-  "lastUpdated": "2026-12-31T09:25:25+00:00",
+  "lastUpdated": "2027-01-01T09:46:23+00:00",
   "sourceUrl": "https://en.wikipedia.org/wiki/Everybody_Digs_Bill_Evans_(film)"
  },
  {
@@ -10595,7 +10844,7 @@
   ],
   "date": "2026-09-11",
   "year": 2026,
-  "lastUpdated": "2026-12-31T09:25:25+00:00",
+  "lastUpdated": "2027-01-01T09:46:23+00:00",
   "sourceUrl": "https://en.wikipedia.org/wiki/Big_Little_Things"
  },
  {
@@ -10614,12 +10863,12 @@
   ],
   "cast": [
    "Saoirse Ronan",
-   "Jacob Anderson",
-   "Sean Gilder",
-   "Kerry Howard",
    "Jaye Jacobs",
+   "Sean Gilder",
+   "Jacob Anderson",
    "Robert Emms",
-   "Rakie Ayola"
+   "Rakie Ayola",
+   "Kerry Howard"
   ],
   "country": [
    "United Kingdom",
@@ -10630,7 +10879,7 @@
   ],
   "date": "2026-09-10",
   "year": 2026,
-  "lastUpdated": "2026-12-31T09:25:25+00:00",
+  "lastUpdated": "2027-01-01T09:46:23+00:00",
   "sourceUrl": "https://en.wikipedia.org/wiki/Bad_Apples_(2025_film)"
  },
  {
@@ -10652,11 +10901,11 @@
    "Owen Wilson",
    "Adriana Barraza",
    "Rodrigo Santoro",
-   "Jackson Raine",
-   "Peta Sergeant",
    "Alan Ritchson",
-   "Geraldine Hakewill",
+   "Peta Sergeant",
    "Sullivan Stapleton",
+   "Jackson Raine",
+   "Geraldine Hakewill",
    "Leila George"
   ],
   "country": [
@@ -10667,7 +10916,7 @@
   ],
   "date": "2026-09-10",
   "year": 2026,
-  "lastUpdated": "2026-12-31T09:25:25+00:00",
+  "lastUpdated": "2027-01-01T09:46:23+00:00",
   "sourceUrl": "https://en.wikipedia.org/wiki/Runner_(2026_American_film)"
  },
  {
@@ -10688,9 +10937,9 @@
    "Lena Olin",
    "Michael Imperioli",
    "Debi Mazar",
-   "Hannah Marks",
    "Luke Evans",
-   "Tye Sheridan"
+   "Tye Sheridan",
+   "Hannah Marks"
   ],
   "country": [
    "United States"
@@ -10700,7 +10949,7 @@
   ],
   "date": "2026-09-10",
   "year": 2026,
-  "lastUpdated": "2026-12-31T09:25:25+00:00",
+  "lastUpdated": "2027-01-01T09:46:23+00:00",
   "sourceUrl": "https://en.wikipedia.org/wiki/The_Housewife"
  },
  {
@@ -10724,15 +10973,15 @@
    "Tom Hollander",
    "Jamie Bell",
    "Stephen Dillane",
-   "Jamie Maclachlan",
-   "Simon Kunz",
    "Cosmo Jarvis",
+   "Simon Kunz",
    "Stanley Townsend",
+   "Jamie Maclachlan",
+   "Thomasin McKenzie",
+   "Dónal Finn",
    "Katherine Waterston",
    "Sky Yang",
-   "Woody Norman",
-   "Dónal Finn",
-   "Thomasin McKenzie"
+   "Woody Norman"
   ],
   "country": [
    "Germany",
@@ -10744,7 +10993,7 @@
   ],
   "date": "2026-09-10",
   "year": 2026,
-  "lastUpdated": "2026-12-31T09:25:25+00:00",
+  "lastUpdated": "2027-01-01T09:46:23+00:00",
   "sourceUrl": "https://en.wikipedia.org/wiki/The_Uprising_(2026_film)"
  },
  {
@@ -10764,17 +11013,17 @@
   ],
   "cast": [
    "Dylan O'Brien",
-   "Rob Delaney",
    "Russell Harvard",
    "Michael Patrick Thornton",
-   "Will Brill",
-   "Daniel Durant",
    "Ray Fisher",
+   "Rob Delaney",
    "Roberta Colindrez",
+   "Will Brill",
+   "Joe Cobden",
+   "Ruth Madeley",
    "Jon Beavers",
    "Madeline Delp",
-   "Joe Cobden",
-   "Ruth Madeley"
+   "Daniel Durant"
   ],
   "country": [
    "United States"
@@ -10784,7 +11033,7 @@
   ],
   "date": "2026-09-10",
   "year": 2026,
-  "lastUpdated": "2026-12-31T09:25:25+00:00",
+  "lastUpdated": "2027-01-01T09:46:23+00:00",
   "sourceUrl": "https://en.wikipedia.org/wiki/Being_Heumann"
  },
  {
@@ -10806,7 +11055,7 @@
   ],
   "date": "2026-09-10",
   "year": 2026,
-  "lastUpdated": "2026-12-31T09:25:25+00:00",
+  "lastUpdated": "2027-01-01T09:46:23+00:00",
   "sourceUrl": "https://en.wikipedia.org/wiki/River_(2026_film)",
   "genre": [
    "horror film",
@@ -10831,7 +11080,7 @@
   ],
   "date": "2026-09-10",
   "year": 2026,
-  "lastUpdated": "2026-12-31T09:25:25+00:00",
+  "lastUpdated": "2027-01-01T09:46:23+00:00",
   "sourceUrl": "https://en.wikipedia.org/wiki/Rapinoe_(film)"
  },
  {
@@ -10849,14 +11098,14 @@
   ],
   "cast": [
    "Dougray Scott",
-   "Hidetoshi Nishijima",
    "Shiori Kutsuna",
-   "Diego Calva",
+   "Hidetoshi Nishijima",
+   "Kristine Froseth",
    "Charles Melton",
-   "Havana Rose Liu",
-   "Aoi Yamada",
    "Sophie Thatcher",
-   "Kristine Froseth"
+   "Diego Calva",
+   "Havana Rose Liu",
+   "Aoi Yamada"
   ],
   "country": [
    "United Kingdom",
@@ -10870,7 +11119,7 @@
   ],
   "date": "2026-09-10",
   "year": 2026,
-  "lastUpdated": "2026-12-31T09:25:25+00:00",
+  "lastUpdated": "2027-01-01T09:46:23+00:00",
   "sourceUrl": "https://en.wikipedia.org/wiki/Her_Private_Hell_(2026_film)"
  },
  {
@@ -10887,10 +11136,10 @@
    "Alex Gibney"
   ],
   "cast": [
-   "Sam Harris",
    "Cory Doctorow",
-   "Kara Swisher",
+   "Sam Harris",
    "Justine Musk",
+   "Kara Swisher",
    "Ashley St. Clair"
   ],
   "country": [
@@ -10901,7 +11150,7 @@
   ],
   "date": "2026-09-08",
   "year": 2026,
-  "lastUpdated": "2026-12-31T09:25:25+00:00",
+  "lastUpdated": "2027-01-01T09:46:23+00:00",
   "sourceUrl": "https://en.wikipedia.org/wiki/Musk_(film)"
  },
  {
@@ -10919,12 +11168,12 @@
    "Casey Affleck"
   ],
   "cast": [
-   "Casey Affleck",
    "Nick Nolte",
    "Adelaide Clemens",
-   "Scoot McNairy",
    "Emily Alyn Lind",
    "Ben Mendelsohn",
+   "Casey Affleck",
+   "Scoot McNairy",
    "Caylee Cowan"
   ],
   "country": [
@@ -10935,7 +11184,7 @@
   ],
   "date": "2026-09-08",
   "year": 2026,
-  "lastUpdated": "2026-12-31T09:25:25+00:00",
+  "lastUpdated": "2027-01-01T09:46:23+00:00",
   "sourceUrl": "https://en.wikipedia.org/wiki/Company_(2026_film)"
  },
  {
@@ -10949,8 +11198,8 @@
    "documentary film"
   ],
   "director": [
-   "Nathan Fielder",
-   "Lance Oppenheim"
+   "Lance Oppenheim",
+   "Nathan Fielder"
   ],
   "cast": [
    "Amanda Seyfried",
@@ -10966,7 +11215,7 @@
   ],
   "date": "2026-09-06",
   "year": 2026,
-  "lastUpdated": "2026-12-31T09:25:25+00:00",
+  "lastUpdated": "2027-01-01T09:46:23+00:00",
   "sourceUrl": "https://en.wikipedia.org/wiki/You_Can_See_Everything"
  },
  {
@@ -10989,23 +11238,23 @@
    "Paul Giamatti",
    "Bernadette Peters",
    "Cara Buono",
-   "Danny McCarthy",
-   "K. Todd Freeman",
-   "Danny Burstein",
    "Susan Blommaert",
    "Christopher Fitzgerald",
+   "Maulik Pancholy",
    "Stephen Adly Guirgis",
    "Craig Bierko",
-   "Maulik Pancholy",
-   "Nikka Graff Lanzarone",
-   "Halle Bailey",
-   "Havana Rose Liu",
-   "Colton Ryan",
+   "K. Todd Freeman",
+   "Patrick Fabian",
+   "Danny Burstein",
    "Bonnie Milligan",
    "Ana Yi Puig",
    "Eldar Isgandarov",
-   "Patrick Fabian",
-   "Lilli Cooper"
+   "Nikka Graff Lanzarone",
+   "Danny McCarthy",
+   "Lilli Cooper",
+   "Halle Bailey",
+   "Havana Rose Liu",
+   "Colton Ryan"
   ],
   "country": [
    "United States"
@@ -11015,7 +11264,7 @@
   ],
   "date": "2026-09-05",
   "year": 2026,
-  "lastUpdated": "2026-12-31T09:25:25+00:00",
+  "lastUpdated": "2027-01-01T09:46:23+00:00",
   "sourceUrl": "https://en.wikipedia.org/wiki/The_Debut_(2026_film)"
  },
  {
@@ -11026,8 +11275,8 @@
   "description": "2026 film directed by Lance Oppenheim",
   "article": "https://en.wikipedia.org/wiki/Primetime_(film)",
   "genre": [
-   "biographical film",
    "psychological thriller",
+   "biographical film",
    "crime thriller film"
   ],
   "director": [
@@ -11036,17 +11285,17 @@
   "cast": [
    "Anna Faris",
    "Robert Pattinson",
-   "Merritt Wever",
-   "Jessica Hecht",
    "Skyler Gisondo",
    "Bokeem Woodbine",
    "Jonathan Lipnicki",
-   "Creed Bratton",
    "Alex Winter",
-   "Matthew Maher",
+   "Merritt Wever",
    "Sean Bridgers",
-   "Phoebe Bridgers",
+   "Creed Bratton",
+   "Jessica Hecht",
    "Tony Revolori",
+   "Matthew Maher",
+   "Phoebe Bridgers",
    "Eric Rahill"
   ],
   "country": [
@@ -11057,7 +11306,7 @@
   ],
   "date": "2026-09-05",
   "year": 2026,
-  "lastUpdated": "2026-12-31T09:25:25+00:00",
+  "lastUpdated": "2027-01-01T09:46:23+00:00",
   "sourceUrl": "https://en.wikipedia.org/wiki/Primetime_(film)"
  },
  {
@@ -11076,8 +11325,8 @@
   "cast": [
    "Theo Rossi",
    "Ron Perlman",
-   "Ronnie Gene Blevins",
-   "Kate French"
+   "Kate French",
+   "Ronnie Gene Blevins"
   ],
   "country": [
    "United States"
@@ -11087,7 +11336,7 @@
   ],
   "date": "2026-09-04",
   "year": 2026,
-  "lastUpdated": "2026-12-31T09:25:25+00:00",
+  "lastUpdated": "2027-01-01T09:46:23+00:00",
   "sourceUrl": "https://en.wikipedia.org/wiki/Come_with_Me_(film)"
  },
  {
@@ -11110,8 +11359,8 @@
    "Genden Phuntsok"
   ],
   "country": [
-   "Australia",
    "United Kingdom",
+   "Australia",
    "United States"
   ],
   "language": [
@@ -11119,7 +11368,7 @@
   ],
   "date": "2026-09-04",
   "year": 2026,
-  "lastUpdated": "2026-12-31T09:25:25+00:00",
+  "lastUpdated": "2027-01-01T09:46:23+00:00",
   "sourceUrl": "https://en.wikipedia.org/wiki/Tenzing_(film)"
  },
  {
@@ -11138,15 +11387,15 @@
    "Guy Nattiv"
   ],
   "cast": [
-   "Tracy Letts",
    "John Cassini",
    "Lily James",
-   "Carrie Coon",
-   "Sharon Taylor",
+   "Tracy Letts",
    "Siobhan Williams",
-   "Bella Ramsey",
+   "Sharon Taylor",
+   "Odessa Young",
+   "Carrie Coon",
    "Nels Lennarson",
-   "Odessa Young"
+   "Bella Ramsey"
   ],
   "country": [
    "United Kingdom",
@@ -11157,7 +11406,7 @@
   ],
   "date": "2026-09-04",
   "year": 2026,
-  "lastUpdated": "2026-12-31T09:25:25+00:00",
+  "lastUpdated": "2027-01-01T09:46:23+00:00",
   "sourceUrl": "https://en.wikipedia.org/wiki/The_Liberation_(film)"
  },
  {
@@ -11174,15 +11423,15 @@
    "Paul Schrader"
   ],
   "cast": [
+   "Sofia Boutella",
    "Richard Gere",
    "Bill Pullman",
    "Dana Delany",
-   "Sofia Boutella",
    "Shiloh Fernandez",
    "Jack Huston",
-   "Karl Glusman",
+   "Leo Carter Hall",
    "Daniel Zovatto",
-   "Leo Carter Hall"
+   "Karl Glusman"
   ],
   "country": [
    "United States"
@@ -11192,7 +11441,7 @@
   ],
   "date": "2026-09-04",
   "year": 2026,
-  "lastUpdated": "2026-12-31T09:25:25+00:00",
+  "lastUpdated": "2027-01-01T09:46:23+00:00",
   "sourceUrl": "https://en.wikipedia.org/wiki/The_Basics_of_Philosophy"
  },
  {
@@ -11202,8 +11451,8 @@
   "title": "Mother's Trap",
   "description": "2026 English-language short drama film by Heron TV",
   "genre": [
-   "drama film",
-   "romance film"
+   "romance film",
+   "drama film"
   ],
   "country": [
    "United States"
@@ -11213,7 +11462,7 @@
   ],
   "date": "2026-09-04",
   "year": 2026,
-  "lastUpdated": "2026-12-31T09:25:25+00:00",
+  "lastUpdated": "2027-01-01T09:46:23+00:00",
   "sourceUrl": "https://www.wikidata.org/wiki/Q141717697"
  },
  {
@@ -11224,9 +11473,9 @@
   "description": "2026 film directed by Na Hong-jin",
   "article": "https://en.wikipedia.org/wiki/Hope_(2026_film)",
   "genre": [
-   "horror film",
-   "science fiction film",
    "disaster film",
+   "science fiction film",
+   "horror film",
    "mystery film",
    "thriller film"
   ],
@@ -11234,13 +11483,13 @@
    "Na Hong-jin"
   ],
   "cast": [
+   "Taylor Russell",
+   "Lee Kyu-hyung",
+   "Um Tae-goo",
    "Michael Fassbender",
    "Zo In-sung",
-   "Alicia Vikander",
    "Hwang Jung-min",
-   "Taylor Russell",
-   "Um Tae-goo",
-   "Lee Kyu-hyung",
+   "Alicia Vikander",
    "Jung Ho-yeon",
    "Cameron Britton"
   ],
@@ -11254,7 +11503,7 @@
   ],
   "date": "2026-09-04",
   "year": 2026,
-  "lastUpdated": "2026-12-31T09:25:25+00:00",
+  "lastUpdated": "2027-01-01T09:46:23+00:00",
   "sourceUrl": "https://en.wikipedia.org/wiki/Hope_(2026_film)"
  },
  {
@@ -11278,12 +11527,12 @@
    "David Morse",
    "Clark Johnson",
    "Josh Hamilton",
-   "Louis Cancelmi",
-   "Maria Bakalova",
-   "Lovell Adams-Gray",
+   "Marcin Dorociński",
    "Alex Ozerov",
    "Alex Mallari Jr.",
-   "Marcin Dorociński"
+   "Louis Cancelmi",
+   "Maria Bakalova",
+   "Lovell Adams-Gray"
   ],
   "country": [
    "United States"
@@ -11293,7 +11542,7 @@
   ],
   "date": "2026-09-04",
   "year": 2026,
-  "lastUpdated": "2026-12-31T09:25:25+00:00",
+  "lastUpdated": "2027-01-01T09:46:23+00:00",
   "sourceUrl": "https://en.wikipedia.org/wiki/Mayday_(2026_film)"
  },
  {
@@ -11312,25 +11561,25 @@
   ],
   "cast": [
    "Billie Piper",
-   "Peter Mullan",
+   "Andrew Scott",
    "Juliet Stevenson",
+   "Matthew Beard",
+   "Peter Mullan",
+   "Danny Webb",
+   "David Rintoul",
    "Monica Dolan",
    "Johnny Flynn",
    "Adeel Akhtar",
-   "Andrew Scott",
-   "David Rintoul",
-   "Matthew Beard",
-   "Danny Webb",
    "Georgie Glen",
    "Olivia Colman",
-   "John Hollingworth",
    "Kadiff Kirwan",
+   "John Hollingworth",
+   "David Dawson",
+   "Dickie Beau",
    "Ronkẹ Adékoluẹjo",
    "Luke Thompson",
    "Sadie Soverall",
-   "Joe Locke",
-   "David Dawson",
-   "Dickie Beau"
+   "Joe Locke"
   ],
   "country": [
    "United Kingdom",
@@ -11341,7 +11590,7 @@
   ],
   "date": "2026-09-04",
   "year": 2026,
-  "lastUpdated": "2026-12-31T09:25:25+00:00",
+  "lastUpdated": "2027-01-01T09:46:23+00:00",
   "sourceUrl": "https://en.wikipedia.org/wiki/Elsinore_(film)"
  },
  {
@@ -11375,7 +11624,7 @@
   ],
   "date": "2026-09-04",
   "year": 2026,
-  "lastUpdated": "2026-12-31T09:25:25+00:00",
+  "lastUpdated": "2027-01-01T09:46:23+00:00",
   "sourceUrl": "https://en.wikipedia.org/wiki/Mr._Nelson,_Did_You_Kill_People%3F"
  },
  {
@@ -11391,10 +11640,10 @@
   ],
   "cast": [
    "Mia Talerico",
-   "Steve Guttenberg",
    "Christie Brinkley",
-   "Cullen Moss",
-   "Dan Lauria"
+   "Steve Guttenberg",
+   "Dan Lauria",
+   "Cullen Moss"
   ],
   "country": [
    "United States"
@@ -11404,7 +11653,7 @@
   ],
   "date": "2026-09-04",
   "year": 2026,
-  "lastUpdated": "2026-12-31T09:25:25+00:00",
+  "lastUpdated": "2027-01-01T09:46:23+00:00",
   "sourceUrl": "https://en.wikipedia.org/wiki/American_Summer"
  },
  {
@@ -11437,25 +11686,25 @@
   "description": "2026 film directed by Adam Wingard",
   "article": "https://en.wikipedia.org/wiki/Onslaught_(film)",
   "genre": [
-   "action film",
    "horror film",
-   "science fiction film",
-   "thriller film"
+   "action film",
+   "thriller film",
+   "science fiction film"
   ],
   "director": [
    "Adam Wingard"
   ],
   "cast": [
    "Rebecca Hall",
-   "Reginald VelJohnson",
    "Michael Biehn",
    "Dan Stevens",
    "Eric Wareheim",
-   "Adria Arjona",
-   "Jacob Scipio",
+   "Reginald VelJohnson",
    "Alex Pereira",
+   "Adria Arjona",
    "Maurice Greene",
-   "Drew Starkey"
+   "Drew Starkey",
+   "Jacob Scipio"
   ],
   "country": [
    "United States"
@@ -11465,7 +11714,7 @@
   ],
   "date": "2026-09-03",
   "year": 2026,
-  "lastUpdated": "2026-12-31T09:25:25+00:00",
+  "lastUpdated": "2027-01-01T09:46:23+00:00",
   "sourceUrl": "https://en.wikipedia.org/wiki/Onslaught_(film)"
  },
  {
@@ -11496,7 +11745,7 @@
   ],
   "date": "2026-09-03",
   "year": 2026,
-  "lastUpdated": "2026-12-31T09:25:25+00:00",
+  "lastUpdated": "2027-01-01T09:46:23+00:00",
   "sourceUrl": "https://en.wikipedia.org/wiki/Bucking_Fastard"
  },
  {
@@ -11510,8 +11759,8 @@
    "documentary film"
   ],
   "director": [
-   "Elizabeth Chai Vasarhelyi",
-   "Jimmy Chin"
+   "Jimmy Chin",
+   "Elizabeth Chai Vasarhelyi"
   ],
   "country": [
    "Nepal",
@@ -11523,7 +11772,7 @@
   ],
   "date": "2026-09-03",
   "year": 2026,
-  "lastUpdated": "2026-12-31T09:25:25+00:00",
+  "lastUpdated": "2027-01-01T09:46:23+00:00",
   "sourceUrl": "https://en.wikipedia.org/wiki/Everest:_The_Other_Side"
  },
  {
@@ -11547,7 +11796,7 @@
   ],
   "date": "2026-09-03",
   "year": 2026,
-  "lastUpdated": "2026-12-31T09:25:25+00:00",
+  "lastUpdated": "2027-01-01T09:46:23+00:00",
   "sourceUrl": "https://en.wikipedia.org/wiki/Too_Much_Sugar_(film)"
  },
  {
@@ -11572,7 +11821,7 @@
   ],
   "date": "2026-09-03",
   "year": 2026,
-  "lastUpdated": "2026-12-31T09:25:25+00:00",
+  "lastUpdated": "2027-01-01T09:46:23+00:00",
   "sourceUrl": "https://en.wikipedia.org/wiki/Our_Loves"
  },
  {
@@ -11583,17 +11832,17 @@
   "description": "2026 film directed by Peter and Michael Spierig",
   "article": "https://en.wikipedia.org/wiki/Fall_2:_Deadpoint",
   "genre": [
-   "thriller film",
-   "survival film"
+   "survival film",
+   "thriller film"
   ],
   "director": [
-   "Peter Spierig",
-   "Michael Spierig"
+   "Michael Spierig",
+   "Peter Spierig"
   ],
   "cast": [
-   "Tom Brittney",
    "Harriet Slater",
-   "Arsema Thomas"
+   "Arsema Thomas",
+   "Tom Brittney"
   ],
   "country": [
    "United States"
@@ -11603,7 +11852,7 @@
   ],
   "date": "2026-09-02",
   "year": 2026,
-  "lastUpdated": "2026-12-31T09:25:25+00:00",
+  "lastUpdated": "2027-01-01T09:46:23+00:00",
   "sourceUrl": "https://en.wikipedia.org/wiki/Fall_2:_Deadpoint"
  },
  {
@@ -11614,22 +11863,21 @@
   "description": "2026 film directed by Elegance Bratton",
   "article": "https://en.wikipedia.org/wiki/By_Any_Means_(2026_film)",
   "genre": [
-   "crime film",
-   "historical film"
+   "historical film",
+   "crime film"
   ],
   "director": [
    "Elegance Bratton"
   ],
   "cast": [
-   "Mark Wahlberg",
-   "Josh Lucas",
+   "David Strathairn",
    "Ethan Embry",
    "LisaGay Hamilton",
-   "David Strathairn",
-   "Giancarlo Esposito",
-   "Nicole Beharie",
    "LaChanze",
-   "Yahya Abdul-Mateen II"
+   "Nicole Beharie",
+   "Yahya Abdul-Mateen II",
+   "Mark Wahlberg",
+   "Josh Lucas"
   ],
   "country": [
    "United States"
@@ -11639,7 +11887,7 @@
   ],
   "date": "2026-09-01",
   "year": 2026,
-  "lastUpdated": "2026-12-31T09:25:25+00:00",
+  "lastUpdated": "2027-01-01T09:46:23+00:00",
   "sourceUrl": "https://en.wikipedia.org/wiki/By_Any_Means_(2026_film)"
  },
  {
@@ -11649,8 +11897,8 @@
   "title": "Reborn for Revenge",
   "description": "2026 English-language short drama film by Heron TV",
   "genre": [
-   "drama film",
-   "romance film"
+   "romance film",
+   "drama film"
   ],
   "country": [
    "United States"
@@ -11660,7 +11908,7 @@
   ],
   "date": "2026-08-31",
   "year": 2026,
-  "lastUpdated": "2026-12-31T09:25:25+00:00",
+  "lastUpdated": "2027-01-01T09:46:23+00:00",
   "sourceUrl": "https://www.wikidata.org/wiki/Q141733256"
  },
  {
@@ -11670,8 +11918,8 @@
   "title": "Twin Vengeance: The Heiress Returns",
   "description": "2026 English-language short drama film by Heron TV",
   "genre": [
-   "drama film",
-   "romance film"
+   "romance film",
+   "drama film"
   ],
   "country": [
    "United States"
@@ -11681,7 +11929,7 @@
   ],
   "date": "2026-08-31",
   "year": 2026,
-  "lastUpdated": "2026-12-31T09:25:25+00:00",
+  "lastUpdated": "2027-01-01T09:46:23+00:00",
   "sourceUrl": "https://www.wikidata.org/wiki/Q141733262"
  },
  {
@@ -11701,7 +11949,7 @@
   ],
   "date": "2026-08-29",
   "year": 2026,
-  "lastUpdated": "2026-12-31T09:25:25+00:00",
+  "lastUpdated": "2027-01-01T09:46:23+00:00",
   "sourceUrl": "https://www.wikidata.org/wiki/Q141531932"
  },
  {
@@ -11721,8 +11969,8 @@
   "cast": [
    "Robert De Niro",
    "Michael Keaton",
-   "Adam Scott",
    "Michelle Monaghan",
+   "Adam Scott",
    "John Carroll Lynch",
    "Hamish Linklater",
    "Owen Teague"
@@ -11735,7 +11983,7 @@
   ],
   "date": "2026-08-28",
   "year": 2026,
-  "lastUpdated": "2026-12-31T09:25:25+00:00",
+  "lastUpdated": "2027-01-01T09:46:23+00:00",
   "sourceUrl": "https://en.wikipedia.org/wiki/The_Whisper_Man"
  },
  {
@@ -11752,18 +12000,18 @@
    "Aaron Schoenke"
   ],
   "cast": [
-   "Cerina Vincent",
    "Michael Madsen",
-   "Rachele Brooke Smith",
+   "Cerina Vincent",
    "Mark Dacascos",
-   "David Ramsey",
+   "Jason Faunt",
    "Jason David Frank",
+   "Rachele Brooke Smith",
+   "David Ramsey",
    "Lenore Zann",
    "Aaron Schoenke",
-   "Jason Faunt",
-   "Mayling Ng",
+   "Ciara Hanna",
    "Andrew Bachelor",
-   "Ciara Hanna"
+   "Mayling Ng"
   ],
   "country": [
    "United States"
@@ -11773,7 +12021,7 @@
   ],
   "date": "2026-08-28",
   "year": 2026,
-  "lastUpdated": "2026-12-31T09:25:25+00:00",
+  "lastUpdated": "2027-01-01T09:46:23+00:00",
   "sourceUrl": "https://en.wikipedia.org/wiki/Legend_of_the_White_Dragon"
  },
  {
@@ -11793,11 +12041,11 @@
   ],
   "cast": [
    "Michael Shannon",
-   "Patton Oswalt",
    "Topher Grace",
-   "Madison Skyy Polan",
+   "Patton Oswalt",
+   "Keegan-Michael Key",
    "Cristin Milioti",
-   "Keegan-Michael Key"
+   "Madison Skyy Polan"
   ],
   "country": [
    "United States"
@@ -11807,7 +12055,7 @@
   ],
   "date": "2026-08-28",
   "year": 2026,
-  "lastUpdated": "2026-12-31T09:25:25+00:00",
+  "lastUpdated": "2027-01-01T09:46:23+00:00",
   "sourceUrl": "https://en.wikipedia.org/wiki/Buddy_(2026_film)"
  },
  {
@@ -11825,11 +12073,11 @@
   ],
   "cast": [
    "Peter Dinklage",
+   "Kiernan Shipka",
    "Killer Mike",
    "Nicholas Braun",
-   "Macon Blair",
    "O'Shea Jackson Jr.",
-   "Kiernan Shipka",
+   "Macon Blair",
    "Mason Thames"
   ],
   "country": [
@@ -11840,7 +12088,7 @@
   ],
   "date": "2026-08-28",
   "year": 2026,
-  "lastUpdated": "2026-12-31T09:25:25+00:00",
+  "lastUpdated": "2027-01-01T09:46:23+00:00",
   "sourceUrl": "https://en.wikipedia.org/wiki/Idiots_(2026_film)"
  },
  {
@@ -11858,12 +12106,12 @@
   ],
   "cast": [
    "Dakota Fanning",
-   "Debby Ryan",
    "Jake Johnson",
+   "Debby Ryan",
    "Lamorne Morris",
+   "Cory Michael Smith",
    "Karley Sciortino",
-   "Anna Konkle",
-   "Cory Michael Smith"
+   "Anna Konkle"
   ],
   "country": [
    "United States"
@@ -11873,7 +12121,7 @@
   ],
   "date": "2026-08-28",
   "year": 2026,
-  "lastUpdated": "2026-12-31T09:25:25+00:00",
+  "lastUpdated": "2027-01-01T09:46:23+00:00",
   "sourceUrl": "https://en.wikipedia.org/wiki/The_Sun_Never_Sets_(2026_film)"
  },
  {
@@ -11886,9 +12134,9 @@
   "genre": [
    "comedy film",
    "fantasy film",
-   "adventure film",
    "family film",
-   "live-action/animated film"
+   "live-action/animated film",
+   "adventure film"
   ],
   "director": [
    "Dave Green"
@@ -11896,14 +12144,14 @@
   "cast": [
    "John Cena",
    "Luis Gómez",
-   "Kenneth Choi",
    "Will Forte",
-   "Martha Kelly",
+   "Kenneth Choi",
    "P.J. Byrne",
-   "Tone Bell",
-   "Lana Condor",
    "Nancy Linehan Charles",
-   "John Early"
+   "Tone Bell",
+   "Martha Kelly",
+   "John Early",
+   "Lana Condor"
   ],
   "country": [
    "United States"
@@ -11913,7 +12161,7 @@
   ],
   "date": "2026-08-28",
   "year": 2026,
-  "lastUpdated": "2026-12-31T09:25:25+00:00",
+  "lastUpdated": "2027-01-01T09:46:23+00:00",
   "sourceUrl": "https://en.wikipedia.org/wiki/Coyote_vs._Acme"
  },
  {
@@ -11945,7 +12193,7 @@
   ],
   "date": "2026-08-26",
   "year": 2026,
-  "lastUpdated": "2026-12-31T09:25:25+00:00",
+  "lastUpdated": "2027-01-01T09:46:23+00:00",
   "sourceUrl": "https://en.wikipedia.org/wiki/Couture_(film)"
  },
  {
@@ -11964,21 +12212,21 @@
   "cast": [
    "Eva Longoria",
    "Sabrina Bartlett",
-   "Andrés Velencoso",
    "Maia Reficco",
-   "Fernando Líndez"
+   "Fernando Líndez",
+   "Andrés Velencoso"
   ],
   "country": [
    "United States"
   ],
   "language": [
-   "Spanish",
    "English",
-   "Catalan"
+   "Catalan",
+   "Spanish"
   ],
   "date": "2026-08-26",
   "year": 2026,
-  "lastUpdated": "2026-12-31T09:25:25+00:00",
+  "lastUpdated": "2027-01-01T09:46:23+00:00",
   "sourceUrl": "https://en.wikipedia.org/wiki/The_Last_Sunrise"
  },
  {
@@ -11999,9 +12247,9 @@
    "Nina Dobrev",
    "Russell Crowe",
    "Teresa Palmer",
+   "Aaron Paul",
    "Luke Evans",
-   "Daniel Zovatto",
-   "Aaron Paul"
+   "Daniel Zovatto"
   ],
   "country": [
    "Australia",
@@ -12012,7 +12260,7 @@
   ],
   "date": "2026-08-26",
   "year": 2026,
-  "lastUpdated": "2026-12-31T09:25:25+00:00",
+  "lastUpdated": "2027-01-01T09:46:23+00:00",
   "sourceUrl": "https://en.wikipedia.org/wiki/The_Get_Out"
  },
  {
@@ -12031,10 +12279,10 @@
   ],
   "cast": [
    "Nicole Kidman",
-   "Joey King",
    "Sandra Bullock",
-   "Dianne Wiest",
+   "Joey King",
    "Maisie Williams",
+   "Dianne Wiest",
    "Lee Pace",
    "Xolo Maridueña",
    "Stockard Channing",
@@ -12048,7 +12296,7 @@
   ],
   "date": "2026-08-26",
   "year": 2026,
-  "lastUpdated": "2026-12-31T09:25:25+00:00",
+  "lastUpdated": "2027-01-01T09:46:23+00:00",
   "sourceUrl": "https://en.wikipedia.org/wiki/Practical_Magic_2"
  },
  {
@@ -12059,8 +12307,8 @@
   "description": "2026 film directed by Ridley Scott",
   "article": "https://en.wikipedia.org/wiki/The_Dog_Stars_(film)",
   "genre": [
-   "drama film",
    "science fiction film",
+   "drama film",
    "post-apocalyptic film"
   ],
   "director": [
@@ -12068,11 +12316,11 @@
   ],
   "cast": [
    "Josh Brolin",
-   "Allison Janney",
    "Guy Pearce",
-   "Jacob Elordi",
+   "Allison Janney",
    "Benedict Wong",
-   "Margaret Qualley"
+   "Margaret Qualley",
+   "Jacob Elordi"
   ],
   "country": [
    "United Kingdom",
@@ -12083,7 +12331,7 @@
   ],
   "date": "2026-08-26",
   "year": 2026,
-  "lastUpdated": "2026-12-31T09:25:25+00:00",
+  "lastUpdated": "2027-01-01T09:46:23+00:00",
   "sourceUrl": "https://en.wikipedia.org/wiki/The_Dog_Stars_(film)"
  },
  {
@@ -12095,8 +12343,8 @@
   "article": "https://en.wikipedia.org/wiki/Toxic_(2026_film)",
   "genre": [
    "drama film",
-   "comedy film",
    "action film",
+   "comedy film",
    "crime film"
   ],
   "director": [
@@ -12106,13 +12354,13 @@
    "India"
   ],
   "language": [
-   "Hindi",
    "German",
+   "Hindi",
    "English"
   ],
   "date": "2026-08-26",
   "year": 2026,
-  "lastUpdated": "2026-12-31T09:25:25+00:00",
+  "lastUpdated": "2027-01-01T09:46:23+00:00",
   "sourceUrl": "https://en.wikipedia.org/wiki/Toxic_(2026_film)"
  },
  {
@@ -12132,7 +12380,7 @@
   ],
   "date": "2026-08-25",
   "year": 2026,
-  "lastUpdated": "2026-12-31T09:25:25+00:00",
+  "lastUpdated": "2027-01-01T09:46:23+00:00",
   "sourceUrl": "https://www.wikidata.org/wiki/Q141733240"
  },
  {
@@ -13028,7 +13276,7 @@
   "poster": "http://commons.wikimedia.org/wiki/Special:FilePath/Hanuman%20Ansh%20poster%20theatrical.jpg",
   "date": "2026-08-07",
   "year": 2026,
-  "lastUpdated": "2026-12-31T09:25:25+00:00",
+  "lastUpdated": "2027-01-01T09:46:23+00:00",
   "sourceUrl": "https://en.wikipedia.org/wiki/Hanuman_Ansh"
  },
  {
